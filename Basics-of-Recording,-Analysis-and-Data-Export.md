@@ -1,11 +1,12 @@
 > ## Contents
-> 1. [How does AAA manage data?](#how-does-aaa-manage-data)
-> 2. [Understanding the AAA user interface](#welcome-to-articulate-assistant-advanced)
-> 3. [How to create a new project](#creating-a-new-project)
-> 4. [How to record new data](#recording-data)
-> 5. [How to synchronize audio, ultrasound and video](#synchronizing-data)
-> 6. [How to annotate regions of data with labels](#annotating-regions-of-data)
-> 7. [How to fit splines to data](#splining-data)
+> 1. [Welcome to AAA](#welcome-to-articulate-assistant-advanced-aaa)
+> 2. [How does AAA manage data?](#how-does-aaa-manage-data)
+> 3. [Understanding the AAA user interface](#understanding-the-aaa-user-interface)
+> 4. [How to create a new project](#creating-a-new-project)
+> 5. [How to record new data](#recording-data)
+> 6. [How to synchronize audio, ultrasound and video](#synchronizing-data)
+> 7. [How to annotate regions of data with labels](#annotating-regions-of-data)
+> 8. [How to fit splines to data](#splining-data)
 >    - [Different types of Spline](#splining-data)
 >    - [How to prepare video data for splining](#splining-fan-setup)
 >    - [Fan Splines in polar coordinates](#splining-fan-splines)
@@ -13,8 +14,8 @@
 >    - [2D Splines in euclidean coordinates](#splining-2d-splines)
 >    - [Batch splining many recordings at once](#batch-splining-many-recordings)
 >    - [Editing many existing splines at once](#batch-editing-many-splines-at-once)
-> 8. [How to analyse and measure data, and create live graphs](#analysing-and-measuring-data-using-analysis-values)
-> 9. [How to export your data and analyses, and create data visualisations](#exporting-data)
+> 9. [How to analyse and measure data, and create live graphs](#analysing-and-measuring-data-using-analysis-values)
+> 10. [How to export your data and analyses, and create data visualisations](#exporting-data)
 
 -----------------------------------------
 Welcome to Articulate Assistant Advanced (AAA)!
@@ -51,9 +52,11 @@ AAA provides a powerful tool for multichannel speech analysis but we are always 
 
  
 
-**WARNING:** Don't copy parts of projects. When using AAA, data can be deleted and rewritten. The associated chunk files get deleted and can be reassigned as new annotations or analysis values. It is very risky to copy/backup only a subset of files in a project folder based on date as some chunks whose date shows as old may nevertheless have been modified. Windows has a bad habit of showing the creation date and not the modification date. The result can be a corrupted database.
+>**WARNING:** Don't copy parts of projects. When using AAA, data can be deleted and rewritten. The associated chunk files get deleted and can be reassigned as new annotations or analysis values. It is very risky to copy/backup only a subset of files in a project folder based on date as some chunks whose date shows as old may nevertheless have been modified. Windows has a bad habit of showing the creation date and not the modification date. The result can be a corrupted database.
 
-
+-----------------------------------------
+Understanding the AAA user interface
+-----------------------------------------
 When you first start AAA, it will probably look something like this:
 
 [![Image showing a common layout of AAA](Pages/Basics-of-Recording-and-Analysis/task_window_record_ultrasonic.gif)](Pages/Basics-of-Recording-and-Analysis/task_window_record_ultrasonic_alt.png)
@@ -67,11 +70,15 @@ So what are we looking at here? AAA uses a [[simple drag-and-drop system|Task Wi
 
 You can click on the image above to see labels showing each tool.
 
-[**Note:** The **_ultrasonic_** data recorded by EchoB, Micro, Ultrasonix and Art systems is held as raw scanline data in AAA and is distinct from the **_video_** stream which may contain camera images or images imported from other ultrasound systems.] 
+>[**Note:** The **_ultrasonic_** data recorded by EchoB, Micro, Ultrasonix and Art systems is held as raw scanline data in AAA and is distinct from the **_video_** stream which may contain camera images or images imported from other ultrasound systems.] 
 
 Creating a new project
 ----------------------
-Alice is just starting her new research, so she wants to create a AAA project for it. She uses the menu at the top to select `Create/Copy Project` and then fills in the project details and the details of her participants. When she creates the project it is empty and contains no prompts. In AAA you _must_ have a prompt to record. To create some prompts, Alice right-clicks the empty prompts-list and selects `Edit Prompt List...`. This process is shown below.
+AAA always starts in a demonstration project. It is not possible to record or import data into a demonstration project. A new project must be created (or a previously created project must be opened).
+
+Example
+
+Alice is just starting her new research, so she wants to create a AAA project for it. She uses the menu at the top to select `File` → `Create/Copy Project` and then fills in the project details and the details of her participants. When she creates the project it is empty and contains no prompts. In AAA you _must_ have a prompt to record. To create some prompts, Alice right-clicks the empty prompts-list and selects `Edit` → `Edit Prompt List...`. This process is shown below.
 
 [![Animation showing creating a project and creating a prompt](Pages/Basics-of-Recording-and-Analysis/create_project.gif)](Pages/Basics-of-Recording-and-Analysis/create_project.gif)
 
@@ -81,7 +88,9 @@ Recording Data
 [![Image showing the six most used buttons which control the recording of data](Pages/Basics-of-Recording-and-Analysis/record_buttons.png)](Pages/Basics-of-Recording-and-Analysis/record_buttons.png)
 Alice is ready to record her participant. Using the prompt-list she clicks on the prompt she wishes to record and tells her participant to start speaking when they hear a beep-sound; she then presses the [![record](Pages/Basics-of-Recording-and-Analysis/record_button.png)](Pages/Basics-of-Recording-and-Analysis/record_button.png) button at the bottom of the screen, and AAA plays a beep as it begins. The recording can then be stopped by pressing the same button again, or it will stop automatically after a time has elapsed: this automatic timeout can be set in the menu bar at the top, `Options` → `Settings` → `Utterances`.
 
-If Alice does not select a different prompt, she can press the record button again immediately to begin a second recording which will be stored in addition to previous recordings. All recordings she has made are displayed as filled checkboxes with an [![X](Pages/Prompts/Checkbox_filled.png)](Pages/Prompts/Checkbox_filled.png) to the left of each prompt. She can click on each of them to load the corresponding recording for feedback to the participant or for analysis. After Alice has shown the recordings to her participant, she clicks on the text of a prompt to prepare AAA for a new recording.
+>[**Hint:** It is also possible to specify a different auto-stop time for each prompt. Simply add '/\<time in seconds\>' to the end of the prompt in the prompt editor.]
+
+If Alice does not select a different prompt, she can press the record button again immediately to begin a second recording which will be stored in addition to previous recordings. All recordings she has made are displayed as filled checkboxes with an [![X](Pages/Prompts/Checkbox_filled.png)](Pages/Prompts/Checkbox_filled.png) to the left of each prompt. She can click on each of them to load the corresponding recording for review or for analysis. After Alice has shown the recordings to her participant, she clicks on the text of a prompt to prepare AAA for a new recording.
 
 Alice decides to move on to her next plan, which is to record simultaneous ultrasound, audio and camera data; she has [[all 3 recording devices correctly set up|Hardware Setup Guide]] but AAA is not showing any camera data. This is because AAA does not currently have any camera video related tools and displays visible, so Alice changes to a different [[task-window|Task Windows]] by using the horizontal row of Task Windows at the top of the screen and choosing `Record Ultrasonic plus Video`.
 
@@ -435,34 +444,41 @@ The `Background` color is used in areas where the aspect ratio of images (eg. yo
 
 
 ### **Export Data**:
-> You can access this from the menu bar at the top of the screen by clicking `File` → `Export` → `Data...`
+You can access this from the menu bar at the top of the screen by clicking `File` → `Export` → `Data...`
+
+This dialogue creates a tab separated ascii file where each row is a time point and each column contains a data value.
 
 [![Animation showing an overview of the Export Data dialog](Pages/Basics-of-Recording-and-Analysis/ExportData_DialogOverview_Small.gif)](Pages/Basics-of-Recording-and-Analysis/ExportData_DialogOverview.gif)
 
 The data export dialog is divided into 4 main tabs at the top.
 First, use the `Export File` tab to choose the name and location of the .csv file to create which will contain the exported data and analysis values. For .csv export, ensure that the checkbox `Export to file` is ticked.
+> Note : the `Columns` tab will only appear if the `Export to file` checkbox is ticked.
 
-Next, go to the `Filter` tab: you can choose to either `Export Recordings` for whole recordings or `Export Annotations` to export only the data within the timespan of specified animations, then click `Change Filter` and specify the conditions a recording or annotation must meet to be exported.
+Next, go to the `Filter` tab: you can choose to either `Export Recordings` for whole recordings or `Export Annotations` to export only the data within the timespan of specified annotations, then click `Change Filter` and specify the conditions a recording or annotation must meet to be exported.
 
-Next, in the `Rows` tab you must specify which data points should be included within each of the previously specified recordings or annotations. Raw data, and any values derived directly from it, exist only at data frames _(for example, if you recorded video at 22Hz, then there would be 22 video data frames per second in your recording)_. This defines what data points can be exported.
+Next, in the `Rows` tab you must specify which time points should be included within each of the previously specified recordings or annotations. Recorded data are sampled at discrete timepoints referred to as samples or frames. In between the frame sample times, values are interpolated linearly by the software. By selecting to export every sample of your primary data type (ultrasonic, video, EPG etc) you avoid interpolated values. It is often desired to export the midpoint or N equally spaced points derived from an annotated segment. It is also possible to export the timepoint within each annotaed segment that has the maximum value of a specified variable (e.g. a distance value derived from tongue splines or palatal contact derived from EPG). 
 
-> If you wanted to export every raw data point, you would choose `All Video Frames` or `All Ultrasonic Frames`, but this might include many raw data points which do not have a corresponding Analysis Value or Spline keyframe. If you wish to export only the data from your Analysis Values, you may wish to select `All Spline Keyframes` to avoid data frames which have no corresponding spline or which contain extrapolated values.
+> If you wanted to export a row for every frame of a particular type, you would choose `All Video Frames` or `All Ultrasonic Frames`. If you wish to export only the data from your spline-based Analysis Values, you may wish to select `All Spline Keyframes` to avoid data frames which have no corresponding spline or which contain interpolated values.
 
 The `Data Summary` sub-tab lets you choose if you want to add some simple statistics to your exported data file. If you are planning to use tools external to AAA to analyse your data after export, it is probably better to choose `Just write data`.
 
 
 ### **Export Files**:
-> You can access this from the menu bar at the top of the screen by clicking `File` → `Export` → `Files...`
+You can access this from the menu bar at the top of the screen by clicking `File` → `Export` → `Files...`
+
+This dialog lets you choose one or more types of data stored in AAA to be saved as files on your computer in common standard file formats, making them easy to import into other software or backup. Any type of data you can record using AAA can be exported like this.
+
+> Note: This method exports the entire recording. To export only annotated regions, use the [Export Data](#Export_Data) dialogue.
 
 [![Animation showing the Export Files dialog being used to export audio, ultrasound, video and annotation data](Pages/Basics-of-Recording-and-Analysis/ExportFiles_Dialog_Small.gif)](Pages/Basics-of-Recording-and-Analysis/ExportFiles_Dialog.gif)
-
-This dialog lets you choose one or more types of your raw data to be saved as files on your computer in common standard file formats, making them easy to import into other software or backup. Any type of data you can record using AAA can be exported like this.
 
 [![Image showing the tabs at the top of the Export Files dialog, which you can use to select data types for export](Pages/Basics-of-Recording-and-Analysis/ExportFiles_Tabs.png)](Pages/Basics-of-Recording-and-Analysis/ExportFiles_Tabs.png)
 
 The tabs along the top of the dialog each correspond to a type of data, and you can visit each tab to choose whether or not to export that type of data. Each tab also has settings you can use specify data formatting, or choose a subset to export, if desired.
 
-To export, you must choose a folder as the location to save your exported data to by using the `Browse` button or typing in a file path. You **must** also click the button `Select Clients/Sessions to Export' and tick the checkboxes for every client you want to export the data for. _(If you select only one client and that client has more than one recording associated with it then you can also specify a subset of those recordings to export)_.
+>Files
+
+ To export, you must choose a folder as the location to save your exported data to by using the `Browse` button or typing in a file path. You **must** also click the button `Select Clients/Sessions to Export' and tick the checkboxes for every client you want to export the data for. _(If you select the current client and that client has more than one recording associated with it then you can also specify a subset of those recordings to export)_.
 
 For naming your exported files, you have two options:
  1. You can type a file name 'stem' which will prefix all exported file names, and will automatically increment a counter for every recording exported. You can choose the number it will start at and how many digits should be used.
