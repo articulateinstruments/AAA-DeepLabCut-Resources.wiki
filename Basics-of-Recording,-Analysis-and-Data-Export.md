@@ -1,5 +1,5 @@
 > ## Contents
-> 1. [[Setting up your equipment|Hardware Setup Guide]]
+> 1. [How does AAA manage data?](#how-does-aaa-manage-data)
 > 2. [Understanding the AAA user interface](#welcome-to-articulate-assistant-advanced)
 > 3. [How to create a new project](#creating-a-new-project)
 > 4. [How to record new data](#recording-data)
@@ -17,11 +17,42 @@
 > 9. [How to export your data and analyses, and create data visualisations](#exporting-data)
 
 -----------------------------------------
-Welcome to Articulate Assistant Advanced!
+Welcome to Articulate Assistant Advanced (AAA)!
 -----------------------------------------
-This friendly guide will walk you through making your first recording and analysing it. For examples, we will follow Alice as she uses AAA with an ultrasound probe, camera and microphone to record a participant speaking some sentences, then analyses her data using splines and exports her results.
+This guide will walk you through making your first recording and analysing it. For examples, we will follow Alice as she uses AAA with an ultrasound system, camera and microphone to record a participant speaking some sentences, then analyses her data using splines and exports her results.
 
-If you are using equipment supplied by _Articulate Instruments_, you can read this [[guide on how to set up your hardware correctly|Hardware Setup Guide]] before you begin.
+If you are using equipment supplied by _Articulate Instruments_, you can read this [[guide on how to set up your hardware correctly|Hardware Setup Guide](https://www.dropbox.com/s/mufpd36m25tt1x3/Installation%20manual%20for%20Micro%20Ultrasound%20system%20Rev%207.pdf?dl=0)] before you begin.
+
+-----------------------------------------
+How does AAA manage data?
+-----------------------------------------
+To cope with many different data streams (audio, ultrasound, video, EPG, EMA, MRI, VICON, Glottograph) recorded at different sample rates and to permit fast annotation queries and data analysis, a proprietary database forms the foundation of the software. Data can be analysed within AAA or exported in many common file formats for analysis by other software.
+
+AAA can load any number of databases (referred to from now on as **_projects_**), one at a time. Each project is located in a separate folder and consists of a core database file (Data.aa0) containing the records and small pieces of data such as annotations, prompts, client details etc and holds references to larger chunks of data held in separate files (Chunk_1.aa0, Chunk_2.aa0, etc) such as audio, video and EPG data. Every frame or sample of data is time stamped to the nearest 100,000th of a second (10microseconds). AAA can even cope with data that does not have a regular sample rate.  The only exception to this is audio data; audio data is the ground truth for all other data streams. Audio data must have regular sample intervals and has a sample rate associated with it which is taken from the recording device. Even it this rate is inaccurate, it becomes the clock to which all the other streams are synchronised. A recording must have an audio track. i.e. other data streams cannot be recorded by AAA without audio.
+
+[![Image showing the structure of AAA software](Pages/Basics-of-Recording-and-Analysis/AAA_structure.png)](Pages/Basics-of-Recording-and-Analysis/AAA_structure.png)
+
+The AAA software allows you to 
+-	create as many _projects_ as you wish
+-	transfer data between _projects_
+-	import data in standard file formats  (*.wav, *.epg, PRAAT textgrid, *.avi, etc)
+-	export data to standard file formats
+-	calculate values from data and export them and/or plot them.
+-	create publishable quality graphics from the data.
+
+All data within a project can be compared and analysed as a group.  Each recorded data channel can be filtered, smoothed, differentiated, combined with other data channels, etc. Key features like peaks, valleys, midpoints etc can be found automatically and labelled. 
+
+Data values, durations of labelled regions and many other pieces of information can be exported to Excel or R for charting and statistical analysis. Sophisticated queries can be carried out within AAA on labelled data to extract only the information that is required.
+
+Movies of articulatory data can be created for use in presentations and played in slow motion if required. High quality charts suitable for 600dpi journal and book publication can be generated from the various displays.
+
+AAA provides a powerful tool for multichannel speech analysis but we are always on the lookout to improve the utility of the software. So if you have ideas for new features please get in touch and we’ll see what we can do.
+
+
+ 
+
+**WARNING:** Don't copy parts of projects. When using AAA, data can be deleted and rewritten. The associated chunk files get deleted and can be reassigned as new annotations or analysis values. It is very risky to copy/backup only a subset of files in a project folder based on date as some chunks whose date shows as old may nevertheless have been modified. Windows has a bad habit of showing the creation date and not the modification date. The result can be a corrupted database.
+
 
 When you first start AAA, it will probably look something like this:
 
@@ -29,13 +60,14 @@ When you first start AAA, it will probably look something like this:
 
 So what are we looking at here? AAA uses a [[simple drag-and-drop system|Task Windows]] to clip together useful tools and displays into one big window we can work with easily. In the above image there are 5 tools present:
  - **Prompt List** _(Used to create and curate prompts and load recordings)_
- - **Ultrasound Display** _(Shows a live readout of the ultrasound or the recorded ultrasound data)_
+ - **Ultrasonic Display** _(Shows a live readout of the ultrasound or the recorded ultrasound data)_
  - **Audio Timeline** _(Shows a live readout of the audio waveform or the recorded audio data, which you can click in to navigate)_
- - **Ultrasound Timeline** _(As above, you can click and drag in this timeline to navigate a recording)_
+ - **Ultrasonic Timeline** _(As above, you can click and drag in this timeline to navigate a recording)_
  - **Menu Bar** _(provides access to many functions and tools, and shows a list of [[task-windows|Task Windows]])_
 
 You can click on the image above to see labels showing each tool.
 
+[**Note:** The **_ultrasonic_** data recorded by EchoB, Micro, Ultrasonix and Art systems is held as raw scanline data in AAA and is distinct from the **_video_** stream which may contain camera images or images imported from other ultrasound systems.] 
 
 Creating a new project
 ----------------------
