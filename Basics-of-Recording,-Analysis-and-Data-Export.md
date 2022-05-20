@@ -146,29 +146,42 @@ Alice wants to investigate tongue shape during specific phonemes, so she needs a
 
 Splines are useful for many kinds of analysis: they can interact with many features of AAA. There are three types of spline, and choosing the right one to use depends on what you want to measure:
  - **Fan Splines** = These use polar coordinates originating from the ultrasound probe: measurements are in angle and distance from the probe.
-   > - A fan spline can **NOT** double-back on itself, such as occurs for the shape of the tongue surface in a retroflex `ɻ`, but a 2D spline can.
-   > - Fan splines can be used with the Spline Workspace _(a suite of tools for comparing and analysing tongue-surface splines)_ but 2D splines cannot.
-   > - Fan splines can be manually fit to tongues very quickly.
-   > - Can be automatically batch fit to the tongue surface quickly with built-in tools in AAA.
-   > - The built-in analysis tools for polar coordinates can only be performed on fan splines, such as measuring how the closest point between the tongue     surface and the mouth roof changes over time.
+   > - A fan spline can **NOT** double-back on itself, such as may occurs at the tongue root or for the shape of the tongue tip in a retroflex `ɻ`, but a 2D spline can.
+   > - Fan splines can be used with the Spline Workspace _(a suite of tools for comparing and analysing tongue-surface splines)_.
+   > - Fan splines can be manually drawn on the tongue surface very easily and quickly.
+   > - Can be automatically batch fitted to the tongue surface quickly with built-in tools in AAA edge tracker.
+   > - The built-in analysis tools for polar coordinates can be performed on fan splines, such as measuring how the closest point between the tongue surface and the roof changes over time.
+   > can be exported in polar or Euclidean co-ordinates for analysis in other software
  - **2D Splines** = These use euclidian coordinates: measurements are in _x_, _y_ and pythagorean distances relative to the visible area.
    > - 2D splines allow for any shape, including looping back and intersecting itself.
-   > - The built-in analysis tools for euclidian coordinates can only be performed on 2D splines, such as measuring euclidian distances and angles between the knots of two splines or calculating mean-square-distance.
-   > - 2D splines can be used for some polar analysis from a different origin, for example approximating Genioglossus muscles relative to the short-tendon.
+   > - Built-in analysis tools for euclidian coordinates can be performed on 2D splines, such as measuring euclidian distances and angles between the knots of two splines or calculating mean-sum-of-distances to measure similarity of groups of splines.
+   > - 2D splines can be used for some polar-type analysis from a moving origin, for example approximating Genioglossus muscle lengths relative to the short-tendon origin.
    > - 2D splines can be used to track and compare lateral movement of objects whereas Fan splines can only track movement towards and away from the probe origin.
    > - Can be automatically batch fit to tongue anatomy with built-in tools that interface with DeepLabCut and other machine learning; such tools can only fit 2D splines and cannot fit fan splines.
-   > - Splining of video camera data, such as in analysis of lip position/shape, must be done with 2D splines.
+   > - Splining of video camera data, such as in analysis of lip position/shape, is best done with 2D splines.
 
-Both types of spline can be used for shape-based analysis, for example calculating the dorsum excursion index or the number of inflections, and both types of spline can be manually adjusted at any time.
+Both types of spline can be used for shape-based analysis, for example calculating the dorsum excursion index (DEI) or the number of inflections (NINFL), and both types of spline can be manually adjusted at any time.
  - **Fiducial Splines** = These use euclidian coordinates like 2D splines, but a fiducial only has 2 points, so is always a single straight line.
    > - Fiducials are usually used as references for measurements involving other splines, for example acting as a ruler against which to measure something, a boundary to be crossed, or to define a frame of reference.
+   > - A fiducial can be set to the bite-plane and used to rotate exported co-ordinates so that the x-axis is set to the Fiducial and the origin is set to the fiducial origin.  
 
 **You can convert Fan Splines into 2D Splines, and convert 2D splines into Fan Splines, but doing can be partially destructive to your data**. 2D splines can double-back on themselves but Fan splines cannot: converting 2D to Fan will preserve only the closest spline surface to the probe origin. Furthermore, there cannot be more or less knots than fan lines, so additional knots may need to be created at arbitrary radii, and knots beyond the range of the fan will be removed. Fan splines always have a number of knots equal to the number of fan lines, which is a fixed value of 42, but 2D splines can have any number of knots from 2 to 50. When converting Fan to 2D you will be prompted to choose the number of knots: if the number of knots you choose differs from the number of fan lines, the knot positions will be calculated as intelligently as possible, but choosing fewer knots than fan lines will still be fundamentally destructive to the resolution of your data. Because of all these reasons, it is recommended that you carefully consider the data analysis you wish to perform **before** choosing whether to use Fan Splines or 2D Splines.
+
+We recommend using DeepLabCut to fit 2D splines.  More tools for 2D spline analysis will be available soon.
 
 
 Splining: Fan Setup
 -------------------
-If you are using an ultrasound system which connects to AAA by video input _(for example a Mindray 6600 ultrasound system)_, you will first need to set up a **Fan**. This is how you inform AAA where the probe origin is relative to the image, and what the field of view of the recorded data is. If you are using an ultrasound system which sends raw ultrasound data to AAA _(for example a Micro ultrasound system)_ then you do not need to perform this step because AAA knows the information automatically, and you can [skip to the next section of this tutorial here](#splining-fan-splines).
+Fan grids have two main functions 
+- Defining the origin and angular extent of the polar grid
+- Setting the scaling from pixels to real-world co-ordinates (mm)
+
+If you have recorded your data with a Micro, EchoB or Art system then the fan grid and origin extent and scaling are automatically calculated. When you add a new set of fan splines to a recording simply select the fan setup with a tick next to it. You can [skip to the next section of this tutorial here](#splining-fan-splines).
+[![Image showing the Edit splines dialogue fan selection menu](Pages/Basics-of-Recording-and-Analysis/selecting_correct_fan.png)](Pages/Basics-of-Recording-and-Analysis/selecting_correct_fan.png)
+
+
+
+If you are using an ultrasound system which connects to AAA by video input _(for example a Mindray 6600 ultrasound system)_ or you have imported *.avi files of ultrasound data then you will need to set up a **Fan** manually. This is how you inform AAA where the probe origin is relative to the image, and what the field of view of the recorded data is. 
 
 First, check if a fan already exists and is invisible: right-click on the video display and you will see an option called `Show Fan`. If that does **not** have a tick to the left of it, then click it to make any existing Fans visible. If there is no Fan present, you can proceed to set one up: right-click on the video display and select `Fan Setups`. Click on `Load`: many different ultrasound systems have presets present here, and you may find your ultrasound system already listed, which you can then click to set up the fan for it instantly.
  - D = Depth _(eg. `D90` = 90mm depth)_.
@@ -188,7 +201,7 @@ The Fan Setup display shows the ultrasound image with a fan overlaid on the imag
 
 Splining: Fan Splines
 ---------------------
-All splines can be created and edited using the `Edit Splines` dialog, which you can open by right-clicking anywhere on an ultrasound or video display and clicking `Edit Splines...`. Splines are always specific to each recording, so if you create a spline for one recording it will only be present on that recording, but there are many tools to create, edit and fit splines to many recordings at once, and those tools will be discussed later in this tutorial.
+Splines are be created and edited using the `Edit Splines` dialog, which you can open by right-clicking anywhere on an ultrasound or video display and clicking `Edit Splines...`. Splines are always specific to each recording, so if you create a spline for one recording it will only be present on that recording, but there are tools to create, edit and fit splines to many recordings with a single key click, and those tools will be discussed later in this tutorial.
 
 The `Splines` tab at the top left of the dialog shows the page where you can create new splines or change the appearance of existing splines.
 
@@ -234,7 +247,7 @@ You can create a `Hyoid` label and a `Mandible` label using the same button to c
 
 [![Animation showing how to automatically track the hyoid and mandible using the Edit Splines dialog](Pages/Basics-of-Recording-and-Analysis/Spline_HyoidMandible_Track.gif)](Pages/Basics-of-Recording-and-Analysis/Spline_HyoidMandible_Track.gif)
 
-Alice reconsiders the analysis she wishes to perform on her data and decides to use 2D splines instead. She doesn't want to destroy the splines she's made so far so on the `Splines` tab she selects each of her existing Splines one-at-a-time and unchecks the `Visible` box to temporarily hide them from view.
+Alice reconsiders the analysis she wishes to perform on her data and decides to use 2D splines instead. She doesn't want to destroy the splines she's made so far. To tidy the image she temporarily hides the fan splines from view. On the `Splines` tab she selects each of her existing Splines one-at-a-time and unchecks the `Visible` box .
 
 [![Image showing the spline formatting tools, including the checkbox to toggle spline visibility](Pages/Basics-of-Recording-and-Analysis/SplineFormatting.png)](Pages/Basics-of-Recording-and-Analysis/SplineFormatting.png)
 
@@ -243,7 +256,7 @@ Splining: 2D Splines
 --------------------
 In AAA you can automatically fit 2D splines using powerful external tools. AAA natively supports DeepLabCut, a state-of-the-art machine learning tool, allowing you to fit splines using DeepLabCut entirely within AAA.
 
-### [An easy, simple tutorial on how to use DeepLabCut in AAA can be found here](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources#readme).
+### [A simple tutorial on how to use DeepLabCut in AAA can be found here](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources#readme).
 
 You can also fit 2D splines using any other external tool of your choice and easily [[import them into your AAA project|Import Data]].
 
@@ -252,11 +265,11 @@ Batch splining many recordings
 ------------------------------
 Once you are familiar with how to manually and automatically fit splines for individual recordings, you can try Batch Splining.
 
-Batch Splining does the same process as you did to fit a spline for one recording, but repeats it automatically for as many recordings or annotations as you want across an arbitrary number of Clients. This means you only have to choose the splining settings once at the start, then it will fit all the specified splines according to those settings.
+Batch Splining does the same process as you did to fit a spline for one recording, but repeats it automatically for as many recordings or annotations as you want across any number of Clients within a project. This means you only have to choose the splining settings once at the start, then it will fit all the specified splines according to those settings.
 
 You can use this with either Fan Splines or 2D Splines; the process of using each is a bit different. To learn how to batch fit 2D Splines _(which can be done using cutting-edge machine learning for more accurate results)_, [please read this short tutorial](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources#readme). For Fan Splines, continue reading below.
 
-Batch Splining works by you defining one or more splines to act as a template: you only do this once, and then when you run the batch process each of these template splines will be automatically duplicated once for every recording being processed. Each of these sets of duplicated splines will then be used as the starting point from which to run the chosen tracking algorithm within each recording. So each time the batch process loads a new recording, it will paste the copied splines once, and then use them as the initial state of the splines when it runs the tracking algorithm for the recording.
+Batch Fan Splining works by first defining one or more splines to act as a template: you only do this once, and then when you run the batch process each of these template splines will be automatically duplicated once for every recording being processed. Each of these sets of duplicated splines will then be used as the starting point from which to run the chosen tracking algorithm within each recording. So each time the batch process loads a new recording, it will paste the copied splines once, and then use them as the initial state of the splines when it runs the tracking algorithm for the recording.
 
 The special splines called `Roof` and `Min Tongue`, as explained earlier, define the upper and lower limits within which the algorithms will try to search for the tongue. This is especially important here because we want the spline to fit the tongue surface most correctly in each recording, and to do that those upper and lower limits need to include the full range of tongue movements but also exclude as many bright areas as possible which aren't part of the tongue surface. The challenge is that we need to create **one** position/shape of `Roof` and `Min Tongue` which will be used as the limits for **every** recording. _(You can make exceptions where you use a different `Roof` and `Min Tongue` for individual recordings in your batch, and this will be explained next.)_
 
