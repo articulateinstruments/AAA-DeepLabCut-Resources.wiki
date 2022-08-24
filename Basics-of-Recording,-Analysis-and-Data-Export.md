@@ -17,46 +17,45 @@
 > 9. [How to analyse and measure data, and create live graphs](#analysing-and-measuring-data-using-analysis-values)
 > 10. [How to export your data and analyses, and create data visualisations](#exporting-data)
 
------------------------------------------
+-----------------------------------------------
 Welcome to Articulate Assistant Advanced (AAA)!
------------------------------------------
+-----------------------------------------------
 This guide will walk you through making your first recording and analysing it. For examples, we will follow Alice as she uses AAA with an ultrasound system, camera and microphone to record a participant speaking some sentences, then analyses her data using splines and exports her results.
 
-If you are using equipment supplied by _Articulate Instruments_, you can read this [[guide on how to set up your hardware correctly|Hardware Setup Guide](https://www.dropbox.com/s/mufpd36m25tt1x3/Installation%20manual%20for%20Micro%20Ultrasound%20system%20Rev%207.pdf?dl=0)] before you begin.
+If you are using equipment supplied by _Articulate Instruments_, you can read this [guide on how to set up your hardware correctly](https://www.dropbox.com/s/mufpd36m25tt1x3/Installation%20manual%20for%20Micro%20Ultrasound%20system%20Rev%207.pdf?dl=0) before you begin.
 
------------------------------------------
 How does AAA manage data?
------------------------------------------
+-------------------------
 To cope with many different data streams (audio, ultrasound, video, EPG, EMA, MRI, VICON, Glottograph) recorded at different sample rates and to permit fast annotation queries and data analysis, a proprietary database forms the foundation of the software. Data can be analysed within AAA or exported in many common file formats for analysis by other software.
 
-AAA can load any number of databases (referred to from now on as **_projects_**), one at a time. Each project is located in a separate folder and consists of a core database file (Data.aa0) containing the records and small pieces of data such as annotations, prompts, client details etc and holds references to larger chunks of data held in separate files (Chunk_1.aa0, Chunk_2.aa0, etc) such as audio, video and EPG data. Every frame or sample of data is time stamped to the nearest 100,000th of a second (10microseconds). AAA can even cope with data that does not have a regular sample rate.  The only exception to this is audio data; audio data is the ground truth for all other data streams. Audio data must have regular sample intervals and has a sample rate associated with it which is taken from the recording device. Even it this rate is inaccurate, it becomes the clock to which all the other streams are synchronised. A recording must have an audio track. i.e. other data streams cannot be recorded by AAA without audio.
+AAA can load any number of databases (referred to hereafter as **_projects_**), one at a time. Each project is located in a separate folder and consists of a core database file (_Data.aa0_) and a sequence of Chunk files (_Chunk_1.aa0, Chunk_2.aa0,_ etc.). The _Data.aa0_ file contains most (but not all) of the data associated with the project. Some data such as audio, video and EPG data is too large for the computer to handle as one big file, so it is instead stored separately as Chunk files. **Chunks must NOT be separated from their Data.aa0 file!** The _Data.aa0_ file keeps a list of all the Chunk files it expects to see, so if you rename, delete or move Chunk files it will corrupt your entire project and make it unusable.
+
+>**WARNING:** Don't copy parts of projects! If you want to move or back-up your work, you must back-up everything in the project folder together at the same time. You must **NOT** modify or back-up a subset of the files in a project folder or it will corrupt your project and you won't be able to use it. When you use AAA, all the Chunk files get regularly modified and reassigned with new names. Microsoft Windows can sometimes fail to correctly show the date a Chunk file has been modified, and this can mislead people into thinking they can back up only a subset of their data.
+>
+> Version-control software such as _Git_ is a much safer and more effective way to back-up incremental changes to AAA projects, but you must **always commit every change** that AAA makes to the files. If you only commit a subset of changed files then you will create a corrupt commit.
+
+Every frame or sample of data is time stamped to the nearest 100,000th of a second (10 microseconds). AAA can even cope with data that does not have a regular sample rate.  The only exception to this is audio data; audio data is the ground truth for all other data streams. Audio data must have regular sample intervals and has a sample rate associated with it which is taken from the recording device. Even it this rate is inaccurate, it becomes the clock to which all the other streams are synchronised. A recording must have an audio track: other data streams cannot be recorded by AAA without audio.
 
 [![Image showing the structure of AAA software](Pages/Basics-of-Recording-and-Analysis/AAA_structure.png)](Pages/Basics-of-Recording-and-Analysis/AAA_structure.png)
 
-The AAA software allows you to 
--	create as many _projects_ as you wish
--	transfer data between _projects_
--	import data in standard file formats  (*.wav, *.epg, PRAAT textgrid, *.avi, etc)
--	export data to standard file formats
--	calculate values from data and export them and/or plot them.
--	create publishable quality graphics from the data.
+The AAA software allows you to
+-	Create as many _projects_ as you wish.
+-	Transfer data between _projects_.
+-	Import data in standard file formats.  (*.wav, *.epg, PRAAT textgrid, *.avi, etc)
+-	Export data to standard file formats.
+-	Calculate values from data and export them and/or plot them.
+-	Create publishable quality graphics from the data.
 
-All data within a project can be compared and analysed as a group.  Each recorded data channel can be filtered, smoothed, differentiated, combined with other data channels, etc. Key features like peaks, valleys, midpoints etc can be found automatically and labelled. 
+All data within a project can be compared and analysed as a group.  Each recorded data channel can be filtered, smoothed, differentiated, combined with other data channels, etc. Key features like peaks, valleys, midpoints etc can be found automatically and labelled.
 
 Data values, durations of labelled regions and many other pieces of information can be exported to Excel or R for charting and statistical analysis. Sophisticated queries can be carried out within AAA on labelled data to extract only the information that is required.
 
 Movies of articulatory data can be created for use in presentations and played in slow motion if required. High quality charts suitable for 600dpi journal and book publication can be generated from the various displays.
 
-AAA provides a powerful tool for multichannel speech analysis but we are always on the lookout to improve the utility of the software. So if you have ideas for new features please get in touch and we’ll see what we can do.
+AAA provides a powerful tool for multichannel speech analysis but we are always on the lookout to improve the utility of the software. So if you have ideas for new features please get in touch and we'll see what we can do.
 
-
- 
-
->**WARNING:** Don't copy parts of projects. When using AAA, data can be deleted and rewritten. The associated chunk files get deleted and can be reassigned as new annotations or analysis values. It is very risky to copy/backup only a subset of files in a project folder based on date as some chunks whose date shows as old may nevertheless have been modified. Windows has a bad habit of showing the creation date and not the modification date. The result can be a corrupted database.
-
------------------------------------------
 Understanding the AAA user interface
------------------------------------------
+------------------------------------
 When you first start AAA, it will probably look something like this:
 
 [![Image showing a common layout of AAA](Pages/Basics-of-Recording-and-Analysis/task_window_record_ultrasonic.gif)](Pages/Basics-of-Recording-and-Analysis/task_window_record_ultrasonic_alt.png)
@@ -70,7 +69,7 @@ So what are we looking at here? AAA uses a [[simple drag-and-drop system|Task Wi
 
 You can click on the image above to see labels showing each tool.
 
->[**Note:** The **_ultrasonic_** data recorded by EchoB, Micro, Ultrasonix and Art systems is held as raw scanline data in AAA and is distinct from the **_video_** stream which may contain camera images or images imported from other ultrasound systems.] 
+>[**Note:** The **_ultrasonic_** data recorded by EchoB, Micro, Ultrasonix and Art systems is held as raw scanline data in AAA and is distinct from the **_video_** stream which may contain camera images or images imported from other ultrasound systems.]
 
 Creating a new project
 ----------------------
@@ -163,7 +162,7 @@ Splines are useful for many kinds of analysis: they can interact with many featu
 Both types of spline can be used for shape-based analysis, for example calculating the dorsum excursion index (DEI) or the number of inflections (NINFL), and both types of spline can be manually adjusted at any time.
  - **Fiducial Splines** = These use euclidian coordinates like 2D splines, but a fiducial only has 2 points, so is always a single straight line.
    > - Fiducials are usually used as references for measurements involving other splines, for example acting as a ruler against which to measure something, a boundary to be crossed, or to define a frame of reference.
-   > - A fiducial can be set to the bite-plane and used to rotate exported co-ordinates so that the x-axis is set to the Fiducial and the origin is set to the fiducial origin.  
+   > - A fiducial can be set to the bite-plane and used to rotate exported co-ordinates so that the x-axis is set to the Fiducial and the origin is set to the fiducial origin.
 
 **You can convert Fan Splines into 2D Splines, and convert 2D splines into Fan Splines, but doing can be partially destructive to your data**. 2D splines can double-back on themselves but Fan splines cannot: converting 2D to Fan will preserve only the closest spline surface to the probe origin. Furthermore, there cannot be more or less knots than fan lines, so additional knots may need to be created at arbitrary radii, and knots beyond the range of the fan will be removed. Fan splines always have a number of knots equal to the number of fan lines, which is a fixed value of 42, but 2D splines can have any number of knots from 2 to 50. When converting Fan to 2D you will be prompted to choose the number of knots: if the number of knots you choose differs from the number of fan lines, the knot positions will be calculated as intelligently as possible, but choosing fewer knots than fan lines will still be fundamentally destructive to the resolution of your data. Because of all these reasons, it is recommended that you carefully consider the data analysis you wish to perform **before** choosing whether to use Fan Splines or 2D Splines.
 
@@ -172,7 +171,7 @@ We recommend using DeepLabCut to fit 2D splines.  More tools for 2D spline analy
 
 Splining: Fan Setup
 -------------------
-Fan grids have two main functions 
+Fan grids have two main functions
 - Defining the origin and angular extent of the polar grid
 - Setting the scaling from pixels to real-world co-ordinates (mm)
 
@@ -181,7 +180,7 @@ If you have recorded your data with a Micro, EchoB or Art system then the fan gr
 
 
 
-If you are using an ultrasound system which connects to AAA by video input _(for example a Mindray 6600 ultrasound system)_ or you have imported *.avi files of ultrasound data then you will need to set up a **Fan** manually. This is how you inform AAA where the probe origin is relative to the image, and what the field of view of the recorded data is. 
+If you are using an ultrasound system which connects to AAA by video input _(for example a Mindray 6600 ultrasound system)_ or you have imported *.avi files of ultrasound data then you will need to set up a **Fan** manually. This is how you inform AAA where the probe origin is relative to the image, and what the field of view of the recorded data is.
 
 First, check if a fan already exists and is invisible: right-click on the video display and you will see an option called `Show Fan`. If that does **not** have a tick to the left of it, then click it to make any existing Fans visible. If there is no Fan present, you can proceed to set one up: right-click on the video display and select `Fan Setups`. Click on `Load`: many different ultrasound systems have presets present here, and you may find your ultrasound system already listed, which you can then click to set up the fan for it instantly.
  - D = Depth _(eg. `D90` = 90mm depth)_.
@@ -469,7 +468,7 @@ First, use the `Export File` tab to choose the name and location of the .csv fil
 
 Next, go to the `Filter` tab: you can choose to either `Export Recordings` for whole recordings or `Export Annotations` to export only the data within the timespan of specified annotations, then click `Change Filter` and specify the conditions a recording or annotation must meet to be exported.
 
-Next, in the `Rows` tab you must specify which time points should be included within each of the previously specified recordings or annotations. Recorded data are sampled at discrete timepoints referred to as samples or frames. In between the frame sample times, values are interpolated linearly by the software. By selecting to export every sample of your primary data type (ultrasonic, video, EPG etc) you avoid interpolated values. It is often desired to export the midpoint or N equally spaced points derived from an annotated segment. It is also possible to export the timepoint within each annotaed segment that has the maximum value of a specified variable (e.g. a distance value derived from tongue splines or palatal contact derived from EPG). 
+Next, in the `Rows` tab you must specify which time points should be included within each of the previously specified recordings or annotations. Recorded data are sampled at discrete timepoints referred to as samples or frames. In between the frame sample times, values are interpolated linearly by the software. By selecting to export every sample of your primary data type (ultrasonic, video, EPG etc) you avoid interpolated values. It is often desired to export the midpoint or N equally spaced points derived from an annotated segment. It is also possible to export the timepoint within each annotaed segment that has the maximum value of a specified variable (e.g. a distance value derived from tongue splines or palatal contact derived from EPG).
 
 > If you wanted to export a row for every frame of a particular type, you would choose `All Video Frames` or `All Ultrasonic Frames`. If you wish to export only the data from your spline-based Analysis Values, you may wish to select `All Spline Keyframes` to avoid data frames which have no corresponding spline or which contain interpolated values.
 
