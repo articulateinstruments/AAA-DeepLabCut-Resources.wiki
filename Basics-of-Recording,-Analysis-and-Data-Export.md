@@ -144,20 +144,22 @@ Alice wants to investigate tongue shape during specific phonemes, so she needs a
 [![Animation showing a spline which has been automatically fit to the tongue surface, as well as tracking the hyoid, mandible and short-tendon](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)
 
 Splines are useful for many kinds of analysis: they can interact with many features of AAA. There are three types of spline, and choosing the right one to use depends on what you want to measure:
- - **Fan Splines** = These use polar coordinates originating from the ultrasound probe: measurements are in angle and distance from the probe.
-   > - A fan spline can **NOT** double-back on itself, such as may occurs at the tongue root or for the shape of the tongue tip in a retroflex `ɻ`, but a 2D spline can.
-   > - Fan splines can be used with the Spline Workspace _(a suite of tools for comparing and analysing tongue-surface splines)_.
-   > - Fan splines can be manually drawn on the tongue surface very easily and quickly.
-   > - Can be automatically batch fitted to the tongue surface quickly with built-in tools in AAA edge tracker.
-   > - The built-in analysis tools for polar coordinates can be performed on fan splines, such as measuring how the closest point between the tongue surface and the roof changes over time.
-   > can be exported in polar or Euclidean co-ordinates for analysis in other software
  - **2D Splines** = These use euclidian coordinates: measurements are in _x_, _y_ and pythagorean distances relative to the visible area.
+   > - 2D splines currently offer the best automatic spline fitting. It uses machine learning to avoid bright ultrasound artefacts, and estimate the tongue's position in regions shadowed by bone or where the probe has lost contact.
    > - 2D splines allow for any shape, including looping back and intersecting itself.
    > - Built-in analysis tools for euclidian coordinates can be performed on 2D splines, such as measuring euclidian distances and angles between the knots of two splines or calculating mean-sum-of-distances to measure similarity of groups of splines.
    > - 2D splines can be used for some polar-type analysis from a moving origin, for example approximating Genioglossus muscle lengths relative to the short-tendon origin.
    > - 2D splines can be used to track and compare lateral movement of objects whereas Fan splines can only track movement towards and away from the probe origin.
    > - Can be automatically batch fit to tongue anatomy with built-in tools that interface with DeepLabCut and other machine learning; such tools can only fit 2D splines and cannot fit fan splines.
    > - Splining of video camera data, such as in analysis of lip position/shape, is best done with 2D splines.
+ - **Fan Splines** = These use polar coordinates originating from the ultrasound probe: measurements are in angle and distance from the probe.
+   > - Fan splines can also be automatially fitted, but this is done using an older technique that is faster but significantly less accurate than automated 2D spline fitting.
+   > - A fan spline can **NOT** double-back on itself, such as can occur at the tongue root or for the shape of the tongue tip in a retroflex `ɻ`, but a 2D spline can.
+   > - Fan splines can be used with the Spline Workspace _(a suite of tools for comparing and analysing tongue-surface splines)_.
+   > - Fan splines can be manually drawn on the tongue surface very easily and quickly.
+   > - Can be automatically batch fitted to the tongue surface quickly with built-in tools in AAA edge tracker.
+   > - The built-in analysis tools for polar coordinates can be performed on fan splines, such as measuring how the closest point between the tongue surface and the roof changes over time.
+   > can be exported in polar or Euclidean co-ordinates for analysis in other software
 
 Both types of spline can be used for shape-based analysis, for example calculating the dorsum excursion index (DEI) or the number of inflections (NINFL), and both types of spline can be manually adjusted at any time.
  - **Fiducial Splines** = These use euclidian coordinates like 2D splines, but a fiducial only has 2 points, so is always a single straight line.
@@ -166,7 +168,14 @@ Both types of spline can be used for shape-based analysis, for example calculati
 
 **You can convert Fan Splines into 2D Splines, and convert 2D splines into Fan Splines, but doing can be partially destructive to your data**. 2D splines can double-back on themselves but Fan splines cannot: converting 2D to Fan will preserve only the closest spline surface to the probe origin. Furthermore, there cannot be more or less knots than fan lines, so additional knots may need to be created at arbitrary radii, and knots beyond the range of the fan will be removed. Fan splines always have a number of knots equal to the number of fan lines, which is a fixed value of 42, but 2D splines can have any number of knots from 2 to 50. When converting Fan to 2D you will be prompted to choose the number of knots: if the number of knots you choose differs from the number of fan lines, the knot positions will be calculated as intelligently as possible, but choosing fewer knots than fan lines will still be fundamentally destructive to the resolution of your data. Because of all these reasons, it is recommended that you carefully consider the data analysis you wish to perform **before** choosing whether to use Fan Splines or 2D Splines.
 
-We recommend using DeepLabCut to fit 2D splines.  More tools for 2D spline analysis will be available soon.
+
+Splining: 2D Splines
+--------------------
+In AAA you can automatically fit 2D splines using powerful external tools. AAA natively supports DeepLabCut, a free open-source state-of-the-art machine learning tool, which can automatically fit splines using DeepLabCut entirely within AAA.
+
+### 🡒 [A simple tutorial on how to use DeepLabCut in AAA can be found here](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources#readme) 🡐
+
+You can also fit 2D splines using any other external tool of your choice and easily [[import them into your AAA project|Import Data]].
 
 
 Splining: Fan Setup
@@ -175,7 +184,8 @@ Fan grids have two main functions
 - Defining the origin and angular extent of the polar grid
 - Setting the scaling from pixels to real-world co-ordinates (mm)
 
-If you have recorded your data with a Micro, EchoB or Art system then the fan grid and origin extent and scaling are automatically calculated. When you add a new set of fan splines to a recording simply select the fan setup with a tick next to it. You can [skip to the next section of this tutorial here](#splining-fan-splines).
+> If you have recorded your data with a Micro, EchoB or Art system then the fan grid and origin extent and scaling are automatically calculated. When you add a new set of fan splines to a recording simply select the fan setup with a tick next to it. You can [skip to the next section of this tutorial here](#splining-fan-splines).
+
 [![Image showing the Edit splines dialogue fan selection menu](Pages/Basics-of-Recording-and-Analysis/selecting_correct_fan.png)](Pages/Basics-of-Recording-and-Analysis/selecting_correct_fan.png)
 
 
@@ -249,15 +259,6 @@ You can create a `Hyoid` label and a `Mandible` label using the same button to c
 Alice reconsiders the analysis she wishes to perform on her data and decides to use 2D splines instead. She doesn't want to destroy the splines she's made so far. To tidy the image she temporarily hides the fan splines from view. On the `Splines` tab she selects each of her existing Splines one-at-a-time and unchecks the `Visible` box .
 
 [![Image showing the spline formatting tools, including the checkbox to toggle spline visibility](Pages/Basics-of-Recording-and-Analysis/SplineFormatting.png)](Pages/Basics-of-Recording-and-Analysis/SplineFormatting.png)
-
-
-Splining: 2D Splines
---------------------
-In AAA you can automatically fit 2D splines using powerful external tools. AAA natively supports DeepLabCut, a state-of-the-art machine learning tool, allowing you to fit splines using DeepLabCut entirely within AAA.
-
-### [A simple tutorial on how to use DeepLabCut in AAA can be found here](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources#readme).
-
-You can also fit 2D splines using any other external tool of your choice and easily [[import them into your AAA project|Import Data]].
 
 
 Batch splining many recordings
