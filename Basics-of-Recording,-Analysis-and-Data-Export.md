@@ -106,15 +106,15 @@ Alice has finished some recordings of simultaneous ultrasound, audio and camera 
 
 Ultrasound data will be automatically synchronised the first time a recording is loaded using the threshold and channel settings in the Ultrasonix setup / synchronise dialogue (found by right-click on ultrasonic display). These settings default to channel 2 and threshold 4000. Proper synchronisation relies on the PStretch pulses being present and easily visible on channel 2.  If they are on a different channel or if the recording gain was low and the pulses are barely visible in the waveform display, then the channel setting may need to be changed or the threshold value lowered. An appropriate threshold level can be checked by clicking the `sync` button and observing if ultrasound frames line up with the audio sync pulses. However, Alice wants to export the ultrasonic data without loading each recording manually. To ensure all the recordings are synchronised she uses the batch synchronisation process in the synchronisation dialogue. She selects the date or range of dates of the recordings to be synchronised. She selects either the current client or all clients in the current project and clicks the `Batch Sync` button.
 
-![Image of the ultrasonic synchronisation dialogue](Pages/Basics-of-Recording-and-Analysis/ultrasonic synchronisation dialogue.png)
+![Ultrasonic Synchronisation dialogue](https://user-images.githubusercontent.com/86958613/224995682-ea8d54f3-5140-4e66-9707-20a796beb30b.png)
 
 If the video sync signal is also recorded at the start of channel 2 then the `ignore the first X ms of the sync signal` should be set to X = 800.
 
 If an ultrasonic sync signal is not present at the time of recording, the `Synchronisation signal is missing` checkbox can be checked and AAA will assign the ultrasound frames times according to when they are acquired.  Note that soundcards usually introduce a lag which can be as much as 100ms so ideally this lag should be estimated by a tap test and then the `Sync Parameters - Offset` set accordingly. 
 
+
 To synchronize video, Alice selects the first recording that she wishes to sync to load it, then she right-clicks on the video display and chooses `Video Setup`. In the tab `Sync Hardware`, she ensures it is set to `Sync-Bright-up` and the `channel number` is set to the audio channel with the video sync pulses. Then in the `Sync New Recording` tab she sets the `rate` to 29.97 and then clicks `Sync and offset`. She closes the dialog, and clicks and drags within one of the three timelines _(ultrasound / audio / video)_ to observe that the audio beep occurs at the exact same time as the white square appears in the corner of the video. The audio timeline may only be displaying one of multiple audio channels, so you can switch the visible audio channel using the buttons on the status bar at the very bottom of the screen. 
 
-![Ultrasonic Synchronisation dialogue](https://user-images.githubusercontent.com/86958613/224995682-ea8d54f3-5140-4e66-9707-20a796beb30b.png)
 
 [![Animation showing synchronization of video and ultrasound](Pages/Basics-of-Recording-and-Analysis/sync_video_ultrasound.gif)](Pages/Basics-of-Recording-and-Analysis/sync_video_ultrasound.gif)
 
