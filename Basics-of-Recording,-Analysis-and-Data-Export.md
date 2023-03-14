@@ -128,6 +128,7 @@ A synchronized video should briefly show a white square in the top-left corner o
 >  - The synchronization matches the starting beep to the white square, and then matches the ultrasound to the tone.
 
 Batch Video synchronisation
+
 Most often, Alice will use the `Batch sync` option to synchronise all the video recordings with a single click of the `sync/offset/set rate` button. Before she clicks this button she sets the date of the recording session or range of dates of a set of sessions and whether to process the current client only or all clients in the project. She selects the `De-interlace` option to separate each frame into two separate images, doubling the frame rate from 29.97 to 59.94. She sets the `rate to 59.94 in accordance with this choice. Then she clicks the `sync/offset/set rate` button.
 
 ![Video Synchronisation dialogue](https://user-images.githubusercontent.com/86958613/225008374-4413d4b7-099b-4406-ade3-7b93a6a49cd1.png)
