@@ -127,6 +127,15 @@ A synchronized video should briefly show a white square in the top-left corner o
 >  - The video contains a small white square that appears in a corner for a few frames.
 >  - The synchronization matches the starting beep to the white square, and then matches the ultrasound to the tone.
 
+Batch Video synchronisation
+Most often, Alice will use the `Batch sync` option to synchronise all the video recordings with a single click of the `sync/offset/set rate` button. Before she clicks this button she sets the date of the recording session or range of dates of a set of sessions and whether to process the current client only or all clients in the project. She selects the `De-interlace` option to separate each frame into two separate images, doubling the frame rate from 29.97 to 59.94. She sets the `rate to 59.94 in accordance with this choice. Then she clicks the `sync/offset/set rate` button.
+
+![Video Synchronisation dialogue](https://user-images.githubusercontent.com/86958613/225008374-4413d4b7-099b-4406-ade3-7b93a6a49cd1.png)
+
+Occasionally, the synchronisation will not align the white square with the audio pulses. This may be because the sync process is restricted to looking in only the first 500ms for the sync signal.  This limit can be extended by clicking the `Advanced` checkbox in the `Sync Hardware` tab and editing the `Flash must be within X ms of the start` setting X to perhaps 1000
+
+![Video Synchronisation dialogue advanced](https://user-images.githubusercontent.com/86958613/225009995-e2592ff4-94f0-4871-8bcc-798b6317e1db.png)
+
 
 Annotating Regions of Data
 --------------------------
