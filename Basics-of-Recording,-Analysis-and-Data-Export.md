@@ -134,7 +134,7 @@ Most often, Alice will use the `Batch sync` option to synchronise all the video 
 
 Occasionally, the synchronisation will not align the white square with the audio pulses. This may be because the sync process is restricted to looking in only the first 500ms for the sync signal.  This limit can be extended by clicking the `Advanced` checkbox in the `Sync Hardware` tab and editing the `Flash must be within X ms of the start` setting X to perhaps 1000
 
-![Video Synchronisation dialogue advanced](https://user-images.githubusercontent.com/86958613/225009995-e2592ff4-94f0-4871-8bcc-798b6317e1db.png)
+![Video Synchronisation dialogue advanced](https://user-images.githubusercontent.com/86958613/225011420-4fd52711-d4fe-4929-9a89-5cdc68725c8d.png)
 
 
 Annotating Regions of Data
