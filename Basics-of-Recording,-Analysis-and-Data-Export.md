@@ -1,12 +1,11 @@
 > ## Contents
 > 1. [Welcome to AAA](#welcome-to-articulate-assistant-advanced-aaa)
-> 2. [How does AAA manage data?](#how-does-aaa-manage-data)
-> 3. [Understanding the AAA user interface](#understanding-the-aaa-user-interface)
-> 4. [How to create a new project](#creating-a-new-project)
-> 5. [How to record new data](#recording-data)
-> 6. [How to synchronize audio, ultrasound and video](#synchronizing-data)
-> 7. [How to annotate regions of data with labels](#annotating-regions-of-data)
-> 8. [How to fit splines to data](#splining-data)
+> 2. [Understanding the AAA user interface](#understanding-the-aaa-user-interface)
+> 3. [How to create a new project](#creating-a-new-project)
+> 4. [How to record new data](#recording-data)
+> 5. [How to synchronize audio, ultrasound and video](#synchronizing-data)
+> 6. [How to annotate regions of data with labels](#annotating-regions-of-data)
+> 7. [How to fit splines to data](#splining-data)
 >    - [Different types of Spline](#splining-data)
 >    - [How to prepare video data for splining](#splining-fan-setup)
 >    - [Fan Splines in polar coordinates](#splining-fan-splines)
@@ -14,8 +13,9 @@
 >    - [2D Splines in euclidean coordinates](#splining-2d-splines)
 >    - [Batch splining many recordings at once](#batch-splining-many-recordings)
 >    - [Editing many existing splines at once](#batch-editing-many-splines-at-once)
-> 9. [How to analyse and measure data, and create live graphs](#analysing-and-measuring-data-using-analysis-values)
-> 10. [How to export your data and analyses, and create data visualisations](#exporting-data)
+> 8. [How to analyse and measure data, and create live graphs](#analysing-and-measuring-data-using-analysis-values)
+> 9. [How to export your data and analyses, and create data visualisations](#exporting-data)
+> 10. [How does AAA manage data?](#how-does-aaa-manage-data)
 
 -----------------------------------------------
 Welcome to Articulate Assistant Advanced (AAA)!
@@ -23,36 +23,6 @@ Welcome to Articulate Assistant Advanced (AAA)!
 This guide will walk you through making your first recording and analysing it. For examples, we will follow Alice as she uses AAA with an ultrasound system, camera and microphone to record a participant speaking some sentences, then analyses her data using splines and exports her results.
 
 If you are using equipment supplied by _Articulate Instruments_, you can read this [guide on how to set up your hardware correctly](https://www.dropbox.com/s/mufpd36m25tt1x3/Installation%20manual%20for%20Micro%20Ultrasound%20system%20Rev%207.pdf?dl=0) before you begin.
-
-How does AAA manage data?
--------------------------
-To cope with many different data streams (audio, ultrasound, video, EPG, EMA, MRI, VICON, Glottograph) recorded at different sample rates and to permit fast annotation queries and data analysis, a proprietary database forms the foundation of the software. Data can be analysed within AAA or exported in many common file formats for analysis by other software.
-
-AAA can load any number of databases (referred to hereafter as **_projects_**), one at a time. Each project is located in a separate folder and consists of a core database file (_Data.aa0_) and a sequence of Chunk files (_Chunk_1.aa0, Chunk_2.aa0,_ etc.). The _Data.aa0_ file contains most (but not all) of the data associated with the project. Some data such as audio, video and EPG data is too large for the computer to handle as one big file, so it is instead stored separately as Chunk files. **Chunks must NOT be separated from their Data.aa0 file!** The _Data.aa0_ file keeps a list of all the Chunk files it expects to see, so if you rename, delete or move Chunk files it will corrupt your entire project and make it unusable.
-
->**WARNING:** Don't copy parts of projects! If you want to move or back-up your work, you must back-up everything in the project folder together at the same time. You must **NOT** modify or back-up a subset of the files in a project folder or it will corrupt your project and you won't be able to use it. When you use AAA, all the Chunk files get regularly modified and reassigned with new names. Microsoft Windows can sometimes fail to correctly show the date a Chunk file has been modified, and this can mislead people into thinking they can back up only a subset of their data.
->
-> Version-control software such as _Git_ is a much safer and more effective way to back-up incremental changes to AAA projects, but you must **always commit every change** that AAA makes to the files. If you only commit a subset of changed files then you will create a corrupt commit.
-
-Every frame or sample of data is time stamped to the nearest 100,000th of a second (10 microseconds). AAA can even cope with data that does not have a regular sample rate.  The only exception to this is audio data; audio data is the ground truth for all other data streams. Audio data must have regular sample intervals and has a sample rate associated with it which is taken from the recording device. Even it this rate is inaccurate, it becomes the clock to which all the other streams are synchronised. A recording must have an audio track: other data streams cannot be recorded by AAA without audio.
-
-[![Image showing the structure of AAA software](Pages/Basics-of-Recording-and-Analysis/AAA_structure.png)](Pages/Basics-of-Recording-and-Analysis/AAA_structure.png)
-
-The AAA software allows you to
--	Create as many _projects_ as you wish.
--	Transfer data between _projects_.
--	Import data in standard file formats.  (*.wav, *.epg, PRAAT textgrid, *.avi, etc)
--	Export data to standard file formats.
--	Calculate values from data and export them and/or plot them.
--	Create publishable quality graphics from the data.
-
-All data within a project can be compared and analysed as a group.  Each recorded data channel can be filtered, smoothed, differentiated, combined with other data channels, etc. Key features like peaks, valleys, midpoints etc can be found automatically and labelled.
-
-Data values, durations of labelled regions and many other pieces of information can be exported to Excel or R for charting and statistical analysis. Sophisticated queries can be carried out within AAA on labelled data to extract only the information that is required.
-
-Movies of articulatory data can be created for use in presentations and played in slow motion if required. High quality charts suitable for 600dpi journal and book publication can be generated from the various displays.
-
-AAA provides a powerful tool for multichannel speech analysis but we are always on the lookout to improve the utility of the software. So if you have ideas for new features please get in touch and we'll see what we can do.
 
 Understanding the AAA user interface
 ------------------------------------
@@ -91,7 +61,7 @@ Alice is ready to record her participant. Using the prompt-list she clicks on th
 
 If Alice does not select a different prompt, she can press the record button again immediately to begin a second recording which will be stored in addition to previous recordings. All recordings she has made are displayed as filled checkboxes with an [![X](Pages/Prompts/Checkbox_filled.png)](Pages/Prompts/Checkbox_filled.png) to the left of each prompt. She can click on each of them to load the corresponding recording for review or for analysis. After Alice has shown the recordings to her participant, she clicks on the text of a prompt to prepare AAA for a new recording.
 
-Alice decides to move on to her next plan, which is to record simultaneous ultrasound, audio and camera data; she has [[all 3 recording devices correctly set up|Hardware Setup Guide]] but AAA is not showing any camera data. This is because AAA does not currently have any camera video related tools and displays visible, so Alice changes to a different [[task-window|Task Windows]] by using the horizontal row of Task Windows at the top of the screen and choosing `Record Ultrasonic plus Video`.
+Alice decides to move on to her next plan, which is to record simultaneous ultrasound, audio and camera data; she has [all 3 recording devices correctly set up](https://www.dropbox.com/s/mufpd36m25tt1x3/Installation%20manual%20for%20Micro%20Ultrasound%20system%20Rev%207.pdf?dl=0) but AAA is not showing any camera data. This is because AAA does not currently have any camera video related tools and displays visible, so Alice changes to a different [[task-window|Task Windows]] by using the horizontal row of Task Windows at the top of the screen and choosing `Record Ultrasonic plus Video`.
 
 [![Image showing the row of task window presets at the top of the screen](Pages/Basics-of-Recording-and-Analysis/task_window_selection_row.png)](Pages/Basics-of-Recording-and-Analysis/task_window_selection_row.png)
 
@@ -110,10 +80,10 @@ Ultrasound data will be automatically synchronised the first time a recording is
 
 If the video sync signal is also recorded at the start of channel 2 then the `ignore the first X ms of the sync signal` should be set to X = 800.
 
-If an ultrasonic sync signal is not present at the time of recording, the `Synchronisation signal is missing` checkbox can be checked and AAA will assign the ultrasound frames times according to when they are acquired.  Note that soundcards usually introduce a lag which can be as much as 100ms so ideally this lag should be estimated by a tap test and then the `Sync Parameters - Offset` set accordingly. 
+If an ultrasonic sync signal is not present at the time of recording, the `Synchronisation signal is missing` checkbox can be checked and AAA will assign the ultrasound frames times according to when they are acquired.  Note that soundcards usually introduce a lag which can be as much as 100ms so ideally this lag should be estimated by a tap test and then the `Sync Parameters - Offset` set accordingly.
 
 
-To synchronize video, Alice selects the first recording that she wishes to sync to load it, then she right-clicks on the video display and chooses `Video Setup`. In the tab `Sync Hardware`, she ensures it is set to `Sync-Bright-up` and the `channel number` is set to the audio channel with the video sync pulses. Then in the `Sync New Recording` tab she sets the `rate` to 29.97 and then clicks `Sync and offset`. She closes the dialog, and clicks and drags within one of the three timelines _(ultrasound / audio / video)_ to observe that the audio beep occurs at the exact same time as the white square appears in the corner of the video. The audio timeline may only be displaying one of multiple audio channels, so you can switch the visible audio channel using the buttons on the status bar at the very bottom of the screen. 
+To synchronize video, Alice selects the first recording that she wishes to sync to load it, then she right-clicks on the video display and chooses `Video Setup`. In the tab `Sync Hardware`, she ensures it is set to `Sync-Bright-up` and the `channel number` is set to the audio channel with the video sync pulses. Then in the `Sync New Recording` tab she sets the `rate` to 29.97 and then clicks `Sync and offset`. She closes the dialog, and clicks and drags within one of the three timelines _(ultrasound / audio / video)_ to observe that the audio beep occurs at the exact same time as the white square appears in the corner of the video. The audio timeline may only be displaying one of multiple audio channels, so you can switch the visible audio channel using the buttons on the status bar at the very bottom of the screen.
 
 
 [![Animation showing synchronization of video and ultrasound](Pages/Basics-of-Recording-and-Analysis/sync_video_ultrasound.gif)](Pages/Basics-of-Recording-and-Analysis/sync_video_ultrasound.gif)
@@ -548,3 +518,33 @@ Thus it would be ordered like:
     Prompt2-Rep2
 
 If, alternatively, you want to export multiple clients at once, then the order the files will be exported in will just be whatever order they were recorded in chronologically. For this reason it is advisable to check the box `Use Prompt` to name each exported file according to its prompt.
+
+How does AAA manage data?
+-------------------------
+To cope with many different data streams (audio, ultrasound, video, EPG, EMA, MRI, VICON, Glottograph) recorded at different sample rates and to permit fast annotation queries and data analysis, a proprietary database forms the foundation of the software. Data can be analysed within AAA or exported in many common file formats for analysis by other software.
+
+AAA can load any number of databases (referred to hereafter as **_projects_**), one at a time. Each project is located in a separate folder and consists of a core database file (_Data.aa0_) and a sequence of Chunk files (_Chunk_1.aa0, Chunk_2.aa0,_ etc.). The _Data.aa0_ file contains most (but not all) of the data associated with the project. Some data such as audio, video and EPG data is too large for the computer to handle as one big file, so it is instead stored separately as Chunk files. **Chunks must NOT be separated from their Data.aa0 file!** The _Data.aa0_ file keeps a list of all the Chunk files it expects to see, so if you rename, delete or move Chunk files it will corrupt your entire project and make it unusable.
+
+>**WARNING:** Don't copy parts of projects! If you want to move or back-up your work, you must back-up everything in the project folder together at the same time. You must **NOT** modify or back-up a subset of the files in a project folder or it will corrupt your project and you won't be able to use it. When you use AAA, all the Chunk files get regularly modified and reassigned with new names. Microsoft Windows can sometimes fail to correctly show the date a Chunk file has been modified, and this can mislead people into thinking they can back up only a subset of their data.
+>
+> Version-control software such as _Git_ is a much safer and more effective way to back-up incremental changes to AAA projects, but you must **always commit every change** that AAA makes to the files. If you only commit a subset of changed files then you will create a corrupt commit.
+
+Every frame or sample of data is time stamped to the nearest 100,000th of a second (10 microseconds). AAA can even cope with data that does not have a regular sample rate.  The only exception to this is audio data; audio data is the ground truth for all other data streams. Audio data must have regular sample intervals and has a sample rate associated with it which is taken from the recording device. Even it this rate is inaccurate, it becomes the clock to which all the other streams are synchronised. A recording must have an audio track: other data streams cannot be recorded by AAA without audio.
+
+[![Image showing the structure of AAA software](Pages/Basics-of-Recording-and-Analysis/AAA_structure.png)](Pages/Basics-of-Recording-and-Analysis/AAA_structure.png)
+
+The AAA software allows you to
+-	Create as many _projects_ as you wish.
+-	Transfer data between _projects_.
+-	Import data in standard file formats.  (*.wav, *.epg, PRAAT textgrid, *.avi, etc)
+-	Export data to standard file formats.
+-	Calculate values from data and export them and/or plot them.
+-	Create publishable quality graphics from the data.
+
+All data within a project can be compared and analysed as a group.  Each recorded data channel can be filtered, smoothed, differentiated, combined with other data channels, etc. Key features like peaks, valleys, midpoints etc can be found automatically and labelled.
+
+Data values, durations of labelled regions and many other pieces of information can be exported to Excel or R for charting and statistical analysis. Sophisticated queries can be carried out within AAA on labelled data to extract only the information that is required.
+
+Movies of articulatory data can be created for use in presentations and played in slow motion if required. High quality charts suitable for 600dpi journal and book publication can be generated from the various displays.
+
+AAA provides a powerful tool for multichannel speech analysis but we are always on the lookout to improve the utility of the software. So if you have ideas for new features please get in touch and we'll see what we can do.
