@@ -3,7 +3,7 @@
 > 2. [Understanding the AAA user interface](#understanding-the-aaa-user-interface)
 > 3. [How to create a new project](#creating-a-new-project)
 > 4. [How to record new data](#recording-data)
-> 5. [How to synchronize audio, ultrasound and video](#synchronizing-data)
+> 5. [How to synchronise audio, ultrasound and video](#synchronising-data)
 > 6. [How to annotate regions of data with labels](#annotating-regions-of-data)
 > 7. [How to fit splines to data](#splining-data)
 >    - [Different types of Spline](#splining-data)
@@ -67,12 +67,12 @@ Alice decides to move on to her next plan, which is to record simultaneous ultra
 
 This `Record Ultrasonic plus Video` task-window contains tools and displays we are familiar with from before: the prompt list, prompt display, ultrasound display and timelines are present as before, but now in addition we have a video display and a video timeline too. AAA could show every available tool and display simultaneously but there are so many that it would be very cluttered and hard to use, so by using task-windows we can show only the tools and displays we need for the task we want to do. If you ever want to make your own task-window because you're not satisfied with the existing ones, or if you just want to modify an existing one to suit your needs better, you can do so easily using the [[task-window designer|Window Designer]].
 
-Alice's recordings from earlier are still present in the prompt list. To keep things organized, Alice decides to make a separate prompt list for her simultaneous ultrasound, audio and video data, so she edits the [[prompt-list|Prompts]] again by right-clicking it and this time she uses the menu at the top to select `List`→`New...` and creates a new empty list. She then uses the text box to the right to type in her new prompts, with each prompt on a new line, and presses `OK` when done. The recordings from earlier are still present, because those recordings are attached to this client _(participant)_. Alice now selects a new prompt in the list by clicking on its text, and presses [![record](Pages/Basics-of-Recording-and-Analysis/record_button.png)](Pages/Basics-of-Recording-and-Analysis/record_button.png).
+Alice's recordings from earlier are still present in the prompt list. To keep things organised, Alice decides to make a separate prompt list for her simultaneous ultrasound, audio and video data, so she edits the [[prompt-list|Prompts]] again by right-clicking it and this time she uses the menu at the top to select `List`→`New...` and creates a new empty list. She then uses the text box to the right to type in her new prompts, with each prompt on a new line, and presses `OK` when done. The recordings from earlier are still present, because those recordings are attached to this client _(participant)_. Alice now selects a new prompt in the list by clicking on its text, and presses [![record](Pages/Basics-of-Recording-and-Analysis/record_button.png)](Pages/Basics-of-Recording-and-Analysis/record_button.png).
 
 
-Synchronizing data
+Synchronising data
 ------------------
-Alice has finished some recordings of simultaneous ultrasound, audio and camera video data, and now she wants to synchronize them exactly. Because she has been using the Micro research system to record the data, she has her recording hardware wired up with a SyncBrightup and a PStretch: these send signals to AAA which allow it to respectively synchronize video and ultrasound data to the audio recording. Options for configuring the hardware and software settings are explained in [Micro Setup Guide](https://www.dropbox.com/s/mufpd36m25tt1x3/Installation%20manual%20for%20Micro%20Ultrasound%20system%20Rev%207.pdf?dl=0)
+Alice has finished some recordings of simultaneous ultrasound, audio and camera video data, and now she wants to synchronise them exactly. Because she has been using the Micro research system to record the data, she has her recording hardware wired up with a SyncBrightup and a PStretch: these send signals to AAA which allow it to respectively synchronise video and ultrasound data to the audio recording. Options for configuring the hardware and software settings are explained in [Micro Setup Guide](https://www.dropbox.com/s/mufpd36m25tt1x3/Installation%20manual%20for%20Micro%20Ultrasound%20system%20Rev%207.pdf?dl=0)
 
 Ultrasound data will be automatically synchronised the first time a recording is loaded using the threshold and channel settings in the Ultrasonix setup / synchronise dialogue (found by right-click on ultrasonic display). These settings default to channel 2 and threshold 4000. Proper synchronisation relies on the PStretch pulses being present and easily visible on channel 2.  If they are on a different channel or if the recording gain was low and the pulses are barely visible in the waveform display, then the channel setting may need to be changed or the threshold value lowered. An appropriate threshold level can be checked by clicking the `sync` button and observing if ultrasound frames line up with the audio sync pulses. However, Alice wants to export the ultrasonic data without loading each recording manually. To ensure all the recordings are synchronised she uses the batch synchronisation process in the synchronisation dialogue. She selects the date or range of dates of the recordings to be synchronised. She selects either the current client or all clients in the current project and clicks the `Batch Sync` button.
 
@@ -83,19 +83,19 @@ If the video sync signal is also recorded at the start of channel 2 then the `ig
 If an ultrasonic sync signal is not present at the time of recording, the `Synchronisation signal is missing` checkbox can be checked and AAA will assign the ultrasound frames times according to when they are acquired.  Note that soundcards usually introduce a lag which can be as much as 100ms so ideally this lag should be estimated by a tap test and then the `Sync Parameters - Offset` set accordingly.
 
 
-To synchronize video, Alice selects the first recording that she wishes to sync to load it, then she right-clicks on the video display and chooses `Video Setup`. In the tab `Sync Hardware`, she ensures it is set to `Sync-Bright-up` and the `channel number` is set to the audio channel with the video sync pulses. Then in the `Sync New Recording` tab she sets the `rate` to 29.97 and then clicks `Sync and offset`. She closes the dialog, and clicks and drags within one of the three timelines _(ultrasound / audio / video)_ to observe that the audio beep occurs at the exact same time as the white square appears in the corner of the video. The audio timeline may only be displaying one of multiple audio channels, so you can switch the visible audio channel using the buttons on the status bar at the very bottom of the screen.
+To synchronise video, Alice selects the first recording that she wishes to sync to load it, then she right-clicks on the video display and chooses `Video Setup`. In the tab `Sync Hardware`, she ensures it is set to `Sync-Bright-up` and the `channel number` is set to the audio channel with the video sync pulses. Then in the `Sync New Recording` tab she sets the `rate` to 29.97 and then clicks `Sync and offset`. She closes the dialog, and clicks and drags within one of the three timelines _(ultrasound / audio / video)_ to observe that the audio beep occurs at the exact same time as the white square appears in the corner of the video. The audio timeline may only be displaying one of multiple audio channels, so you can switch the visible audio channel using the buttons on the status bar at the very bottom of the screen.
 
 
-[![Animation showing synchronization of video and ultrasound](Pages/Basics-of-Recording-and-Analysis/sync_video_ultrasound.gif)](Pages/Basics-of-Recording-and-Analysis/sync_video_ultrasound.gif)
+[![Animation showing synchronisation of video and ultrasound](Pages/Basics-of-Recording-and-Analysis/sync_video_ultrasound.gif)](Pages/Basics-of-Recording-and-Analysis/sync_video_ultrasound.gif)
 
-A synchronized video should briefly show a white square in the top-left corner of the video for the duration of the large pulse on the audio sync channel (one of the two sound channels), as shown below:
+A synchronised video should briefly show a white square in the top-left corner of the video for the duration of the large pulse on the audio sync channel (one of the two sound channels), as shown below:
 [![Animation showing the sync pulse and white sync square](Pages/Basics-of-Recording-and-Analysis/sync_square.gif)](Pages/Basics-of-Recording-and-Analysis/sync_square.gif)
 
 > How does it work?
 >  - One of the two audio channels records the microphone, and the other has an electronic signal on it.
 >  - The signal starts with a beep, then after a pause it starts a tone.
 >  - The video contains a small white square that appears in a corner for a few frames.
->  - The synchronization matches the starting beep to the white square, and then matches the ultrasound to the tone.
+>  - The synchronisation matches the starting beep to the white square, and then matches the ultrasound to the tone.
 
 Batch Video synchronisation
 
@@ -132,16 +132,16 @@ Alice wants to investigate tongue shape during specific phonemes, so she needs a
 [![Animation showing a spline which has been automatically fit to the tongue surface, as well as tracking the hyoid, mandible and short-tendon](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)
 
 Splines are useful for many kinds of analysis: they can interact with many features of AAA. There are three types of spline, and choosing the right one to use depends on what you want to measure:
- - **2D Splines** = These use euclidian coordinates: measurements are in _x_, _y_ and pythagorean distances relative to the visible area.
+ - **2D Splines** = These use euclidean coordinates: measurements are in _x_, _y_ and pythagorean distances relative to the visible area.
    > - 2D splines currently offer the best automatic spline fitting. It uses machine learning to avoid bright ultrasound artefacts, and estimate the tongue's position in regions shadowed by bone or where the probe has lost contact.
    > - 2D splines allow for any shape, including looping back and intersecting itself.
-   > - Built-in analysis tools for euclidian coordinates can be performed on 2D splines, such as measuring euclidian distances and angles between the knots of two splines or calculating mean-sum-of-distances to measure similarity of groups of splines.
+   > - Built-in analysis tools for euclidean coordinates can be performed on 2D splines, such as measuring euclidean distances and angles between the knots of two splines or calculating mean-sum-of-distances to measure similarity of groups of splines.
    > - 2D splines can be used for some polar-type analysis from a moving origin, for example approximating Genioglossus muscle lengths relative to the short-tendon origin.
    > - 2D splines can be used to track and compare lateral movement of objects whereas Fan splines can only track movement towards and away from the probe origin.
    > - Can be automatically batch fit to tongue anatomy with built-in tools that interface with DeepLabCut and other machine learning; such tools can only fit 2D splines and cannot fit fan splines.
    > - Splining of video camera data, such as in analysis of lip position/shape, is best done with 2D splines.
  - **Fan Splines** = These use polar coordinates originating from the ultrasound probe: measurements are in angle and distance from the probe.
-   > - Fan splines can also be automatially fitted, but this is done using an older technique that is faster but significantly less accurate than automated 2D spline fitting.
+   > - Fan splines can also be automatically fitted, but this is done using an older technique that is faster but significantly less accurate than automated 2D spline fitting.
    > - A fan spline can **NOT** double-back on itself, such as can occur at the tongue root or for the shape of the tongue tip in a retroflex `ɻ`, but a 2D spline can.
    > - Fan splines can be used with the Spline Workspace _(a suite of tools for comparing and analysing tongue-surface splines)_.
    > - Fan splines can be manually drawn on the tongue surface very easily and quickly.
@@ -150,7 +150,7 @@ Splines are useful for many kinds of analysis: they can interact with many featu
    > can be exported in polar or Euclidean co-ordinates for analysis in other software
 
 Both types of spline can be used for shape-based analysis, for example calculating the dorsum excursion index (DEI) or the number of inflections (NINFL), and both types of spline can be manually adjusted at any time.
- - **Fiducial Splines** = These use euclidian coordinates like 2D splines, but a fiducial only has 2 points, so is always a single straight line.
+ - **Fiducial Splines** = These use euclidean coordinates like 2D splines, but a fiducial only has 2 points, so is always a single straight line.
    > - Fiducials are usually used as references for measurements involving other splines, for example acting as a ruler against which to measure something, a boundary to be crossed, or to define a frame of reference.
    > - A fiducial can be set to the bite-plane and used to rotate exported co-ordinates so that the x-axis is set to the Fiducial and the origin is set to the fiducial origin.
 
@@ -326,7 +326,7 @@ The **Analysis Values** system is a powerful suite of data analysis tools in AAA
  - `Analyse Video Ultrasound` _(also contains Audio and Video displays)_
  - `Analyse` _(also contains an Audio display)_
  - `Analyse Ultrasonic plus Video` _(also contains Audio, Ultrasound and Video displays)_
- - `2-Screen Ultarsound and Video` _(also contains Audio, Ultrasound and Video displays)_
+ - `2-Screen Ultrasound and Video` _(also contains Audio, Ultrasound and Video displays)_
 
 Next, in the menu bar at the top of the screen, click `Options` → `Analysis Values...` → `Edit...`
 
@@ -358,10 +358,10 @@ You can easily improve the appearance of the chart. Right-click on the Analysis 
 [![Animation showing the chart formatting options you can edit](Pages/Basics-of-Recording-and-Analysis/AnaVar_ChartSettings_Small.gif)](Pages/Basics-of-Recording-and-Analysis/AnaVar_ChartSettings.gif)
 
 - The `Axis` tab at the bottom allows you to fine-tune the vertical axis. _(The horizontal axis is always tied to the visible region of the recording, which you can change by clicking and dragging the mouse cursor in the audio timeline, then right-clicking within your selection and clicking `Zoom`; you can then drag the sides of the selected region around to expand or contract them)._
-- The `Line` tab at the bottom lets you change the appearance of the selected Analysis Value in the chart, for example changing its color, style and thickness.
+- The `Line` tab at the bottom lets you change the appearance of the selected Analysis Value in the chart, for example changing its colour, style and thickness.
 - The `Chart` tab lets you name the current chart, and also create a new chart with the `Add` button. New charts will be visible adjacent to your other chart(s), which allows you to split your Analysis Values across multiple charts for clearer visualisation and comparison.
 
-When Alice finishes making changes, she closes the dialog then refreshes the chart to ensure her latest changes are visible: You can click `Options` → `Analysis Values...` → `Re-Calc Current Recording` to make AAA recalculate every Analysis Value to incorprate any changes that's been made. Then, right-click on the Analysis Value chart and click `Zoom` and choose an option. Alice is more interested in relative comparisons than absolute ones, so she clicks `Zoom` → `Zoom each to fit` which normalises every line on the graph show its minimum as the lowest value within the visible graph area, and show its maximum as the highest value within the visible graph area.
+When Alice finishes making changes, she closes the dialog then refreshes the chart to ensure her latest changes are visible: You can click `Options` → `Analysis Values...` → `Re-Calc Current Recording` to make AAA recalculate every Analysis Value to incorporate any changes that's been made. Then, right-click on the Analysis Value chart and click `Zoom` and choose an option. Alice is more interested in relative comparisons than absolute ones, so she clicks `Zoom` → `Zoom each to fit` which normalises every line on the graph show its minimum as the lowest value within the visible graph area, and show its maximum as the highest value within the visible graph area.
 
 [![Image showing a formatted Analysis Value chart using SavGol smoothing](Pages/Basics-of-Recording-and-Analysis/AnaVar_ChartFormattedRaw.png)](Pages/Basics-of-Recording-and-Analysis/AnaVar_ChartFormattedRaw.png)
 > It's good practice to make a habit of recalculating and zooming any time you make a significant change to an Analysis Value.
@@ -387,9 +387,9 @@ Next, Alice wishes to create a metric that describes the degree of retroflection
 [![Animation showing the creation of an equation that uses other Analysis Values as variables](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionCreation.gif)](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionCreation.gif)
 
 In the chart editor, she uses the `Chart` tab at the bottom to `Add` a new chart, and checks the box for her new Analysis Value "Retroflection" to load it into the chart. By using multiple charts and
-[distinct](https://spectrum.adobe.com/page/color-for-data-visualization/)
+[distinct](https://spectrum.adobe.com/page/colour-for-data-visualization/)
 [readable](https://en.wikipedia.org/wiki/Color_appearance_model)
-[formatting](http://www.workwithcolor.com/mm-color-blender-01.htm),
+[formatting](http://www.workwithcolour.com/mm-colour-blender-01.htm),
 Alice can keep specific Analysis Values overlaid for visual comparison while keeping others separate.
 
 [![Animation showing multiple charts of analysis values which each show changing ultrasonic data over time](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionDemo.gif)](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionDemo.gif)
@@ -412,7 +412,7 @@ So far, Alice has used many tools in AAA to help her find interesting patterns i
 When you first open the publisher it might initially look confusing, but its controls are simple and consistently laid out.
  - At the top is a row of menus you can use to load in new Elements such as data plots, labels, etc.
  - On the left of the Publisher is a list of all Elements you've added to your canvas. When you first start you won't have any Elements yet so the list will be empty.
- - At the bottom of the Publisher is a gray region where information and settings for your currently selected Element will be displayed. This will also be blank while you have no Elements.
+ - At the bottom of the Publisher is a grey region where information and settings for your currently selected Element will be displayed. This will also be blank while you have no Elements.
 
 The publisher lets you plot data and analyses over time, such as audio spectrograms and Analysis Values. For these plots, you must first select a region of interest in your recording's audio timeline _(outside the Publisher)_ by clicking-and-dragging within the timeline with your mouse cursor. You can then add the appropriate element _(eg. Analysis plot)_ from the Publisher menu.
 
@@ -425,7 +425,7 @@ Alice also adds an audio spectrogram, and ties it to the same axis as the other 
 
 Axes can be rescaled and renamed by selecting them and using the settings panel at the bottom of the Publisher window. Any changes you make to an axis will affect all Elements tied to it _(eg. Analysis plots and audio waveforms)_ since they share the same axis.
 
-You can also format many elements such as the appearance of lines in a line graph _(eg. color, font, text size, or rename then Element)_ by selecting the Element in the list on the left and then using the `Plot` menu at the top.
+You can also format many elements such as the appearance of lines in a line graph _(eg. colour, font, text size, or rename then Element)_ by selecting the Element in the list on the left and then using the `Plot` menu at the top.
 
 Alice is satisfied with her plot and wants to import it into other software outside AAA. She clicks `File` → `Save Bitmap...` and chooses a resolution to save her canvas to as a raster image. If you want to copy your canvas as an image to your Windows clipboard, you can click `Edit` → `Copy` and choose a resolution; you can then paste it into 3rd-party software such as a _Microsoft Word_ document or an image editing program.
 
@@ -435,13 +435,13 @@ Alice is satisfied with her plot and wants to import it into other software outs
 
 [![Animation showing how to re=arrange desired elements of a movie by clicking and dragging elements the mouse in the Make Movie dialog](Pages/Basics-of-Recording-and-Analysis/MakeMovie_Arrangement_Small.gif)](Pages/Basics-of-Recording-and-Analysis/MakeMovie_Arrangement.gif)
 
-You can design a video of your data by arranging several different types of data visualisation into a layout of your choice. You can click-and-drag elements from the list on the right to arrange in the window display in the left. Each element is a visualisation of data that changes over time in your recording: in your movie, they will always be synchronized as long as your data is synchronised, and as such will be shown changing concurrently.
+You can design a video of your data by arranging several different types of data visualisation into a layout of your choice. You can click-and-drag elements from the list on the right to arrange in the window display in the left. Each element is a visualisation of data that changes over time in your recording: in your movie, they will always be synchronised as long as your data is synchronised, and as such will be shown changing concurrently.
 
-> [Click here to see how to easily synchronize data.](#synchronizing-data)
+> [Click here to see how to easily synchronise data.](#synchronising-data)
 
 You can choose the location to save your movie by clicking `Browse` at the top-right of the dialog, or by typing a file-path at the top. You can also select playback speed, and video dimensions, and frame-rate _(higher values result in smoother looking video but also much larger file-size)_.
 
-The `Background` color is used in areas where the aspect ratio of images (eg. your recorded video) differs from the space you've given it in your chosen layout.
+The `Background` colour is used in areas where the aspect ratio of images (eg. your recorded video) differs from the space you've given it in your chosen layout.
 
 > _Here is an example movie made using the layout and settings shown above:_ [![An example movie made using the layout shown above](Pages/Basics-of-Recording-and-Analysis/MakeMovie_Example.gif)](Pages/Basics-of-Recording-and-Analysis/MakeMovie_Example.gif)
 
@@ -459,7 +459,7 @@ First, use the `Export File` tab to choose the name and location of the .csv fil
 
 Next, go to the `Filter` tab: you can choose to either `Export Recordings` for whole recordings or `Export Annotations` to export only the data within the timespan of specified annotations, then click `Change Filter` and specify the conditions a recording or annotation must meet to be exported.
 
-Next, in the `Rows` tab you must specify which time points should be included within each of the previously specified recordings or annotations. Recorded data are sampled at discrete timepoints referred to as samples or frames. In between the frame sample times, values are interpolated linearly by the software. By selecting to export every sample of your primary data type (ultrasonic, video, EPG etc) you avoid interpolated values. It is often desired to export the midpoint or N equally spaced points derived from an annotated segment. It is also possible to export the timepoint within each annotaed segment that has the maximum value of a specified variable (e.g. a distance value derived from tongue splines or palatal contact derived from EPG).
+Next, in the `Rows` tab you must specify which time points should be included within each of the previously specified recordings or annotations. Recorded data are sampled at discrete timepoints referred to as samples or frames. In between the frame sample times, values are interpolated linearly by the software. By selecting to export every sample of your primary data type (ultrasonic, video, EPG etc) you avoid interpolated values. It is often desired to export the midpoint or N equally spaced points derived from an annotated segment. It is also possible to export the timepoint within each annotated segment that has the maximum value of a specified variable (e.g. a distance value derived from tongue splines or palatal contact derived from EPG).
 
 > If you wanted to export a row for every frame of a particular type, you would choose `All Video Frames` or `All Ultrasonic Frames`. If you wish to export only the data from your spline-based Analysis Values, you may wish to select `All Spline Keyframes` to avoid data frames which have no corresponding spline or which contain interpolated values.
 
