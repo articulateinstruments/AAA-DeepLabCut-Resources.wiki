@@ -2,7 +2,12 @@
 
 ![image](https://github.com/user-attachments/assets/ed8d2d4b-3469-4adb-a553-c4d832132691)
 ![image](https://github.com/user-attachments/assets/0e4dba45-6d5d-4d3c-ba58-ebe1ebd4d85b)
-![image](https://github.com/user-attachments/assets/c8081cdb-86d2-4950-9ec3-548b799ea8ae)
+<details><summary><img src=
+"https://github.com/user-attachments/assets/c8081cdb-86d2-4950-9ec3-548b799ea8ae"
+></summary><sup>
+Rode SmartLav+ Microphone. Focusrite Scarlett Solo Pre-amplifier/Soundcard. Rode VXLR. Rode SC3 TRRS to TRS adapter. ¼” jack plug to phono cable. BNC to phono adapter. BNC to SMA cable. Micro ultrasound. Pulse Stretch Unit (also known as a PStretch). Connect active speaker to rear phono/RCA sockets. Female-female mini-jack adapter. Speaker (NOT SUPPLIED). Ultrasound Probe (also known as a Transducer).
+</sup></details>
+
 
 > [Your Micro ultrasound system is ![image](https://github.com/user-attachments/assets/76c89d21-cf88-4fa3-97c8-d32be3e3e8cb) in the diagram.](#installing-the-Micro-ultrasound-system)
 
@@ -18,7 +23,8 @@ _(If your computer has USB3 ports then skip to step 3, below)_
 
 2. If your computer has USB2 ports then **connect the power supply provided to the Micro ultrasound system but don’t switch it on**. 
 
-> ❗ **Important**! Your Micro is provided with a medical grade power supply. Do not use any other supply!
+<details><summary><img src="https://github.com/user-attachments/assets/8a8281ea-cd78-4039-a1c6-500ecd1aaaaa"></summary><sup>Your Micro is provided with a medical grade power supply. Do not use any other supply!</sup></details>
+
 
 ***
 3. **Connect the Micro to the PC using the USB lead provided**. 
@@ -87,7 +93,11 @@ From now on, you only need to run AAA.
 
    It should light up red when successfully switched on.
 
-![image](https://github.com/user-attachments/assets/2030de45-6543-44b2-a674-2cbad85b2962)
+<details><summary><img src=
+"https://github.com/user-attachments/assets/2030de45-6543-44b2-a674-2cbad85b2962"
+></summary><sup>
+This should be red
+</sup></details>
 
 ***
 6. **Connect some speakers to the Focusrite using the Line Outputs on the back**. 
@@ -108,26 +118,25 @@ From now on, you only need to run AAA.
 
    In Windows 10, you can do this by opening the Start Menu and searching for “Sound output device properties”. Use the drop-down menu at the top to choose the “Scarlett Solo”.
 
-***
-> > ❗ **Important!** 
-> 
-> **You must use an external soundcard such as the Focusrite Scarlett Solo**. 
-> 
-> **If you use your PC’s internal soundcard then AAA cannot synchronise any data recorded like that**. It causes dropped audio samples while Windows switches from recording with the Scarlett to playing back with the onboard soundcard.
+<details><summary><img src=
+"https://github.com/user-attachments/assets/e9fc3b57-6700-4e80-bb44-d093f8b49ad5"
+></summary><sup>
+You must use an external soundcard such as the Focusrite Scarlett Solo. 
+If you use your PC’s internal soundcard then AAA cannot synchronise any data recorded like that. It causes dropped audio samples while Windows switches from recording with the Scarlett to playing back with the onboard soundcard.
+</sup></details>
 
-***
-> > 🌿 **Help**
-> 
-> When AAA records data it automatically synchronises it with the recorded audio. It records a line-level microphone signal on one audio channel and an ultrasound synchronisation signal on the other channel. **The sync signal** (aka. “frame strobe” signal) **comes from the rightmost gold connector on the rear of the Micro**. 
-> 
-> **You need a Pulse Stretch** (aka. "PStretch") or else your PC can't see the sync signal. 
-The PStretch output signal is line level audio, so **you must amplify the microphone signal to line level**. You must provide a microphone and pre-amp to do this. 
-**You also need an audio capture card** (**a soundcard**). You must **connect the amplified microphone signal and the stretched “frame strobe” signal to the stereo line-level inputs** on it.
->
-> The VXLR adapter converts the Focusrite Scarlett Solo’s 48V phantom power to lower level consumer phantom power. This powers the Rode SmartLav+ when the SC3 adapter cable is used.
+<details><summary><img src=
+"https://github.com/user-attachments/assets/735044df-a4cb-4599-9d63-fa40ea117b9b"
+></summary><sup>
+When AAA records data it automatically synchronises it with the recorded audio. It records a line-level microphone signal on one audio channel and an ultrasound synchronisation signal on the other channel. The sync signal (aka. “frame strobe” signal) comes from the rightmost gold connector on the rear of the Micro. 
+You need a Pulse Stretch (aka. "PStretch") or else your PC can't see the sync signal. 
+The PStretch output signal is line level audio, so you must amplify the microphone signal to line level. You must provide a microphone and pre-amp to do this. 
+You also need an audio capture card (a soundcard). You must connect the amplified microphone signal and the stretched “frame strobe” signal to the stereo line-level inputs on it.
+The VXLR adapter converts the Focusrite Scarlett Solo’s 48V phantom power to lower level consumer phantom power. This powers the Rode SmartLav+ when the SC3 adapter cable is used.
+</sup></details>
 
-***
-> > 💡 **Hint**
-> 
-> If you don’t want to use the Focusrite, you can use your own PC soundcard and pre-amp instead.
-***
+<details><summary><img src=
+"https://github.com/user-attachments/assets/6bb2ec74-ad30-4f05-ad00-a161a1d0a8ea"
+></summary><sup>
+If you don’t want to use the Focusrite, you can use your own PC soundcard and pre-amp instead.
+</sup></details>
