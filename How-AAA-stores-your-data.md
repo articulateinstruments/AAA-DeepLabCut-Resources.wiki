@@ -2,7 +2,7 @@
 
 **A database is always stored inside one folder in _Windows_**. It consists of:
 
-* A core database file (Data.aa0) which contains every bit of information smaller than 4 bytes. This includes annotations, prompts, client details, and other small pieces of information.
+* A core database file (_Data.aa0_) which contains every bit of information smaller than 4 bytes. This includes annotations, prompts, client details, and other small pieces of information.
 * Each single unit of information larger than 4 bytes is a separate file. This includes audio, video, ultrasonic and EPG data. These files are called "_Chunk_" files (for example _Chunk_1.aa0_, _Chunk_2.aa0_, etc.).
 
 ![image](https://github.com/user-attachments/assets/cbf71795-66f4-4426-a796-075fc6e6bf35)<details><summary><sup></sup></summary><sup>Never copy, move or backup files inside project/database folders, only copy, move or backup the whole folder. If you change any files inside a folder you will corrupt all your data. We cannot rescue your data if you destroy it like this.</sup></details>
