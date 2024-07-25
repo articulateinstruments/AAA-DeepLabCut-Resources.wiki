@@ -30,6 +30,14 @@
 
    **You can buy a License Key by emailing us** at [purchasing@articulateinstruments.com](mailto:purchasing@articulateinstruments.com).
 
-![image](https://github.com/user-attachments/assets/0c16c15a-4f88-4f31-9675-621485ee3342)<details><summary><sup></sup></summary><sup>Your USB Licence Key is valuable! Don’t lose it! Keep it safe when you’re not using it!</sup></details>
+<details><summary><img src=
+"https://github.com/user-attachments/assets/0c16c15a-4f88-4f31-9675-621485ee3342"
+></summary><sup>
+Your USB Licence Key is valuable! Don’t lose it! Keep it safe when you’re not using it!
+</sup></details>
 
-![image](https://github.com/user-attachments/assets/5cd93577-ee34-42b6-9b98-89038f684e8f)<details><summary><sup></sup></summary><sup>If Windows asks you for drivers for a new device, this is likely because you put in the USB Licence Key before the installation was done. Just remove the USB Licence Key, then install AAA, then restart your computer.</sup></details>
+<details><summary><img src=
+"https://github.com/user-attachments/assets/5cd93577-ee34-42b6-9b98-89038f684e8f"
+></summary><sup>
+If Windows asks you for drivers for a new device, this is likely because you put in the USB Licence Key before the installation was done. Just remove the USB Licence Key, then install AAA, then restart your computer.
+</sup></details>
