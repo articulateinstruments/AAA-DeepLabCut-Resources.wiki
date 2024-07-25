@@ -31,12 +31,11 @@
    **You can buy a License Key by emailing us** at [purchasing@articulateinstruments.com](mailto:purchasing@articulateinstruments.com).
 
 ***
-> ❗ **Important**! 
-> Your USB Licence Key is valuable! Don’t lose it! Keep it safe when you’re not using it!
-
-> 🌿 **Help**! 
+> > ❗ **Important**! 
+> 
+> **Your USB Licence Key is valuable! Don’t lose it!** Keep it safe when you’re not using it!
+***
+> > 🌿 **Help** 
+>
 > If _Windows_ asks you for drivers for a new device, this is likely because you put in the USB Licence Key before the installation was done. Just remove the USB Licence Key, then install AAA, then restart your computer.
-
-
-
-
+***
