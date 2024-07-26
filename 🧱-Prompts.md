@@ -31,6 +31,11 @@ You can click on a prompt list from the column on the left to select it and edit
 
 You can add an image, video or audio recording to any prompt, which will then be visible to the participant when you make a recording. You can do this in any prompt list by clicking on a prompt in the middle column and then using the menu at the top to import or record media.
 
+<details><summary><img src=
+"https://github.com/user-attachments/assets/73e97449-9b57-4932-b988-8663928271e9"
+></summary><sup>
+Optionally, you can add a number in square brackets at the end of the prompt. AAA will stop the recording automatically after this number of seconds. e.g. The following prompt will stop recording after 3 seconds. I always seem to follow my instincts rather than reason. [3] The [3] overrides a default duration for stopping recording which is set in Options|Settings|Utterances.
+</sup></details>
 
 How can I find it?
 ------------------
