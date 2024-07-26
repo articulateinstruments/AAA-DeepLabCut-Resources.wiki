@@ -168,11 +168,11 @@ To rearrange the modules in a Task Window, click and drag the ![image](https://g
 
 ![image](https://github.com/user-attachments/assets/8105ebf1-fb7a-4dbe-bbf8-76ef37a078d6)
 
-A grey outline that will move about the screen and ‘dock’ in positions relative to other modules. When you are happy with the position release the mouse button. The relative size of the module can be adjusted as described just above.
+A grey outline that will move about the screen and ‘dock’ in positions relative to other modules. When you are happy with the position release the mouse button. The relative size of the module can be adjusted [as described above](#Adjust-an-existing-Task-window). 
 
 ![image](https://github.com/user-attachments/assets/be6b3047-f068-403c-89eb-428d26ce7010)
 
-It is also possible to move a module so that it exists in a separate window on its own. In fact this is the state of a new module created by selecting a menu option from the ‘Design Dialogue’. To get a module to be separate from the main window , click and drag until the grey outline is not aligned with the other modules (as shown above) then release the mouse button.
+It is also possible to move a module so that it exists in a separate window on its own. In fact this is the state of a new module created by selecting a menu option from the ‘Design Dialogue’. To get a module to be separate from the main window, click and drag until the grey outline is not aligned with the other modules (as shown above) then release the mouse button.
 
 Repositioning modules is an art that improves with practice.
 
