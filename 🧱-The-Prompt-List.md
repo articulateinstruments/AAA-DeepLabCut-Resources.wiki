@@ -1,16 +1,3 @@
-**A prompt is a line of text, an image or a sample of recorded audio which is shown to the client when a recording begins**.
-
-At minimum, a prompt consists of a line of text terminated in a carriage return linefeed. It may be a single word or a passage of text. 
-
-![image](https://github.com/user-attachments/assets/c4c30a50-c628-460e-8f7b-3469037a21fc)
-
-
-<details><summary><img src=
-"https://github.com/user-attachments/assets/73e97449-9b57-4932-b988-8663928271e9"
-></summary><sup>
-Optionally, you can add a number in square brackets at the end of the prompt. AAA will stop the recording automatically after this number of seconds. e.g. The following prompt will stop recording after 3 seconds. I always seem to follow my instincts rather than reason. [3] The [3] overrides a default duration for stopping recording which is set in Options|Settings|Utterances.
-</sup></details>
-
 Since version 220, AAA has been able to read and display Unicode prompts. In previous versions it was necessary to use fonts or present pictures of prompt texts in languages unrepresented in the basic ASCII character set.
 
 ![image](https://github.com/user-attachments/assets/cb3bc475-24d6-4c47-a372-ce6e993e51bc)
@@ -179,4 +166,8 @@ If these options are blank they will be ignored.
 ### The prompt window
 The prompt will appear in the prompt window.
 
-
+<details><summary><img src=
+"https://github.com/user-attachments/assets/21265e10-c228-4095-bc57-35c93ee9632e"
+></summary><sup>
+If the delay prompt option is selected then the prompt won’t be visible in this window until the specified period after recording starts.
+</sup></details>
