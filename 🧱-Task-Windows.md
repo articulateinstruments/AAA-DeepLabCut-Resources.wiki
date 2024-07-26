@@ -8,7 +8,7 @@ By default, you can select Task Windows from a row of Task Window titles list at
 
 [![Task Window list](Pages/Task-Window/task_window_list.gif)](Pages/Task-Window/task_window_list.gif)
 
-If you can't find the row of Task Window titles, it might not be present on the current Task Window! To add one, open the [[Task Window designer|Window Designer]] and right-click the menu bar, then select `Show Setups`, or if a menu bar is also absent you can create one (New Bar -> Menu).
+If you can't find the row of Task Window titles, it might not be present on the current Task Window! To add one, open the [Task Window designer](#design-your-own-task-window) and right-click the menu bar, then select `Show Setups`, or if a menu bar is also absent you can create one (New Bar -> Menu).
 
 What can it do?
 ---------------
