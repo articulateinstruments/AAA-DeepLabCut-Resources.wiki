@@ -98,6 +98,6 @@ To exit design mode without saving any changes simply close the ‘Design Dialog
 
 How can I find it?
 ------------------
-Several Task Windows are provided by default with a new installation of AAA, which you can select from a row of Task Window titles at the top of the AAA main window. You can freely edit these, create new ones, and move individual Task Window setups around as files on your computer. For info on how to edit and create Task Windows, [[please read this page about the Task Window designer|Window Designer]].
+Several Task Windows are provided by default with a new installation of AAA, which you can select from a row of Task Window titles at the top of the AAA main window. You can freely edit these, create new ones, and move individual Task Window setups around as files on your computer. For info on how to edit and create Task Windows, [please read the section above about the Task Window designer](#design-your-own-task-window).
 
 ***
