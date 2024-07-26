@@ -3,9 +3,10 @@
 
 What is it?
 -----------
-The Prompt List is very important: it is the main way you create, edit and view recordings of data. You must create at least one prompt in your prompt list to be able to record data.
+**A prompt is a line of text, an image or a sample of recorded audio which is shown to the client when a recording begins**.
 
 In AAA, every recording you make must be associated with a prompt, which is text, audio or video stimulus that you can optionally show to a participant to inform them what to say or do. You can also use prompts names/identifiers for your own use in your data recording, eg. _"Cough x3, Sitting Upright"_.
+You must create at least one prompt to be able to record data.
 
 Every prompt for the client is shown in the list with a row of checkboxes to the left of each one: A cross in a checkbox means that a recording is present there. For example, in the image below 4 recordings have been made for the prompt _"Lorem ipsum"_.
 
