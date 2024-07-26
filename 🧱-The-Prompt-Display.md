@@ -1,4 +1,4 @@
-**The currently selected prompt appears in the Prompt Display**. It is designed for showing to your client so they know what to do. 
+**The currently selected [Prompt](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B1-Prompts) appears in the Prompt Display**. It is designed for showing to your client so they know what to do. 
 
 If you are viewing a recording you made, it will show the prompt used in that recording.
 
