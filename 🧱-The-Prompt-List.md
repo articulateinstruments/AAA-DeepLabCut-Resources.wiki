@@ -1,8 +1,3 @@
-Since version 220, AAA has been able to read and display Unicode prompts. In previous versions it was necessary to use fonts or present pictures of prompt texts in languages unrepresented in the basic ASCII character set.
-
-![image](https://github.com/user-attachments/assets/cb3bc475-24d6-4c47-a372-ce6e993e51bc)
-
-***
 ### Create a List of Prompts
 The list of prompts can be changed with the **Edit**|**Prompt List…** dialogue. 
 
@@ -163,11 +158,8 @@ Select Options|Settings from the main menu. Select the Utterances tab and the de
 If these options are blank they will be ignored.
 
 ***
-### The prompt window
-The prompt will appear in the prompt window.
 
-<details><summary><img src=
-"https://github.com/user-attachments/assets/21265e10-c228-4095-bc57-35c93ee9632e"
-></summary><sup>
-If the delay prompt option is selected then the prompt won’t be visible in this window until the specified period after recording starts.
-</sup></details>
+
+Since version 220, AAA has been able to read and display Unicode prompts. In previous versions it was necessary to use fonts or present pictures of prompt texts in languages unrepresented in the basic ASCII character set.
+
+![image](https://github.com/user-attachments/assets/cb3bc475-24d6-4c47-a372-ce6e993e51bc)
