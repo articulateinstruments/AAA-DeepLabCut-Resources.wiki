@@ -33,3 +33,22 @@ By default the Autofit method should be set to **DeepLabCut** and the keyframes 
 The ![image](https://github.com/user-attachments/assets/b44e13ae-2334-4566-90f9-23d144a5bc15) button will take you to a dialog to select the appropriate model.  It defaults to the best tongue model so if you want to estimate lips you need to click this and change the model. Click ![image](https://github.com/user-attachments/assets/e160abe1-fb30-437e-a22e-65a63da1e13f) or click the Batch tab.
 
 3. Under the ![image](https://github.com/user-attachments/assets/f8bf7db0-19e8-4112-8891-b752cbbd3631) subtab make sure the ![image](https://github.com/user-attachments/assets/5a4907fe-a46b-4390-84a4-1d14a04048e5) button is selected and click the ![image](https://github.com/user-attachments/assets/905424f9-fb28-43be-90a7-090965bce3a6) button. Then set the filter to Current client and **All recordings**. The box will then show all the recordings for the current client.
+
+![image](https://github.com/user-attachments/assets/c81b06e6-17b7-4a3a-bf1d-5d68fcf145a4)
+
+![image](https://github.com/user-attachments/assets/510ef328-6a21-4ca9-a9f8-d87acae0b3c5)
+
+4. Select the ![image](https://github.com/user-attachments/assets/4f722585-bdaa-4a77-a57f-b5e30688b48e) subtab.
+
+![image](https://github.com/user-attachments/assets/8bc57f37-c1ae-4df6-b367-e7ab42ad414e)
+
+Check that the specification at the top confirms: 
+* You are using the DeepLabCut method.
+* You are using the Tongue model if ultrasonic or Lip model if lip video.
+* It is set to spline every ultrasound frame.
+
+If you have recorded the ultrasonic data with the tongue tip pointing left then change the radio button ![image](https://github.com/user-attachments/assets/f2829cbd-6f42-4baa-874d-838bd92d7316). Check all the spline options DLC_Tongue, DLC_HyoidMandible, DLC_ShorttendonMandible.
+
+If you check ![image](https://github.com/user-attachments/assets/408ab999-a9d3-4457-95d3-981b36f3a780) The ultrasonic display will show the estimate for every frame as it is calculated.  This will slow down the splining hugely but you can switch this off while the splining is in progress so it can be useful to check that the estimation is working as you expect.
+
+Click ![image](https://github.com/user-attachments/assets/721f27cb-f877-433b-ba0e-36e0739334b3) to start the automatic fitting.
