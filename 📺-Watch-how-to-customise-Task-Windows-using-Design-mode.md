@@ -1,0 +1,8 @@
+## Click on the video below to watch it on YouTube.
+
+[![YouTube Video](http://img.youtube.com/vi/Lsabix-ob-8/0.jpg)](http://www.youtube.com/watch?v=Lsabix-ob-8)
+
+<details><summary>The above video was recorded in AAA version 219 on 21st October 2020</summary><sup>
+it is possible to change the configuration of the aaa display if you go to the top caption bar the application and right click you get this option to go into design mode here we can add and remove different types of panels and displays there's little grab bars in the top left hand corner of each sub window if you click on that and drag you can either position it in a different location you can see the grey box showing where it's going to position it or you can have it completely separate like this and this might be useful for instance if you wanted a version of the record task window where you can move this separate prompt display into a new screen that the participant is looking at and once you've finished making changes you can also change the size of existing windows once you've finished making your changes if you right click on the wind task window that you've just modified a range of options you can either save the current task window or you can create a new setup recommend creating a new setup if you're changing one of the default task windows and here we can do my record ultrasonic and this will create a a new task window on the right hand end if you want to move that along so that it's the first option that comes up the default option on the left you need to right click and you need to move that task window left and finally just close the design box
+</sup></details>
+
