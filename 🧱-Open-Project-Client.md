@@ -3,7 +3,7 @@ What is it?
 This is for loading another existing client _(ie. participant)_ and loading any prompts and recordings associated with them. In AAA you must load a client to record, analyse and edit data. For example, to access any recording you must load the client from whom that recording was made. 
 
 > **Technical information:**
-> Clients are the fundamental container of data in _AAA_. All recordings and prompts are stored within a client, and a project is just a collection of clients stored inside one [[database|The Database]].
+> Clients are the fundamental container of data in _AAA_. All recordings and prompts are stored within a client, and a project is just a collection of clients stored inside one [database](https://github.com/search?q=org%3Aarticulateinstruments+Database&type=wikis).
 
 [![Image showing the Open Project Client dialog](Pages/Open-Project-Client/openProjectClient_dialog_small.png)](Pages/Open-Project-Client/openProjectClient_dialog_large.png)
 
