@@ -1,3 +1,5 @@
+[![Animation showing a spline which has been automatically fit to the tongue surface, as well as tracking the hyoid, mandible and short-tendon](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)
+
 Appearance and functions associated with the ultrasonic display are accessed via a ![Right-Click](https://github.com/user-attachments/assets/ee27277a-1278-414c-b71e-f964ca5fd0fb) right-click popup menu. It looks very slightly different depending on whether a recording is loaded or it is in live mode ready to record. In live mode the Mean Image and Optical flow  settings are not present.
 
 ![image](https://github.com/user-attachments/assets/d57395dd-864c-4f16-b6e9-60ac098f10f1)
