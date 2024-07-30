@@ -2,18 +2,18 @@ _(Wherever "client" is referred to, this refers to the recorded individual in a 
 
 Navigating the User Interface
 -----------------------------
- - [[Change the layout of the user-interface (Task Windows)|Task Windows]]
- - [[Change which tools and displays are visible|Task Windows]]
+ - [[Change the layout of the user-interface (Task Windows)|🧱-Task-Windows]]
+ - [[Change which tools and displays are visible|🧱-Task-Windows]]
  - [[Access the features and settings of a tool or display|Context Menus]]
- - [[Open a different client in a project|Open Project Client]]
- - [[Open a different recording for a client|Prompts]]
+ - [[Open a different client in a project|🧱-Open-Project-Client]]
+ - [[Open a different recording for a client|🧱-Prompts]]
  - [[Change general options and settings|General Settings]]
  - [[Change general audio settings|Audio Settings]]
  - [[Change the colours of coloured user-interface elements|Colors]]
 
 Creating Things from Scratch
 ----------------------------
- - [[Create a new Project from scratch, or by copying an existing project|Create-Copy-Project]]
+ - [[Create a new Project from scratch, or by copying an existing project|🧱-Create-Copy-Project]]
  - [[Create a new client for an existing project|Clients]]
  - [[Create prompts/labels to record|Prompts]]
 
