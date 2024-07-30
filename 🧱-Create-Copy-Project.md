@@ -1,6 +1,6 @@
 What is it?
 -----------
-This is for creating new projects, either from scratch or by copying all or part of an existing project. It presents the options and required information for creating the new project, and the option to create the new project with a copied subset of the clients in the currently loaded project.
+This is for creating new [Projects](https://github.com/search?q=org%3Aarticulateinstruments+Project+Client+Prompt+Date+Time&type=wikis), either from scratch or by copying all or part of an existing project. It presents the options and required information for creating the new project, and the option to create the new project with a copied subset of the [Clients](https://github.com/search?q=org%3Aarticulateinstruments+Client&type=wikis) in the currently loaded project.
 
 [![Image showing the create copy project dialog with example data](Pages/Create-Copy-Project/createCopyProject_dialog_small.png)](Pages/Create-Copy-Project/createCopyProject_dialog_large.png)
 
