@@ -1,6 +1,6 @@
 What is it?
 -----------
-The Window Designer, also known as the "Designer" or "Task Window editor" is a tool that allows you to edit, create, duplicate, delete and rename [[task-windows|Task Windows]].
+The Window Designer, also known as the "Designer" or "Task Window editor" is a tool that allows you to edit, create, duplicate, delete and rename [[task-windows|🧱-Task-Windows]].
 
 What can it do?
 ---------------
