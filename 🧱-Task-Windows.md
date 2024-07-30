@@ -70,6 +70,6 @@ The size of each subwindow can be adjusted by clicking and dragging on the bound
 
 How can I find Task Windows?
 ----------------------------
-Several Task Windows are provided by default with a new installation of AAA, which you can select from a row of Task Window titles at the top of the AAA main window. You can freely edit these, create new ones, and move individual Task Window setups around as files on your computer. For info on how to edit and create Task Windows, [please read the section above about the Task Window designer](#design-your-own-task-window).
+Several Task Windows are provided by default with a new installation of AAA, which you can select from a row of Task Window titles at the top of the AAA main window. You can freely edit these, create new ones, and move individual Task Window setups around as files on your computer. For info on how to edit and create Task Windows, [[please click here to read about the Task Window designer|🧱-Window-Designer]].
 
 ***
