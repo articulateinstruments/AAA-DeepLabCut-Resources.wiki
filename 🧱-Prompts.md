@@ -41,7 +41,7 @@ Optionally, you can add a number in square brackets at the end of the prompt. AA
 
 How can I find it?
 ------------------
-- Every [[Task Window|Task Windows]] in AAA has a prompt list on it somewhere by default, and it will always look the same.
+- Every [[Task Window|🧱-Task-Windows]] in AAA has a prompt list on it somewhere by default, and it will always look the same.
 - If you want to create a prompt or recording, right-click anywhere in the prompt list and select `Edit Prompt List...`.
 - If you expect recordings or prompts to exist but you can't see them, they might not be visible. Right-click anywhere inside the prompt list and select each in turn of `Show Prompt list`, `Show Recordings` and `Show Both`. If none of them reveal any prompts or recordings, then no prompts or recordings exist for this client.
 [![](Pages/Prompts/PromptList_ViewModes.gif)](Pages/Prompts/PromptList_ViewModes.gif)
