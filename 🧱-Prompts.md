@@ -1,4 +1,4 @@
-##### (In the [[Task Window Designer|Window Designer]] this is called "Prompts")
+##### (In the [[Task Window Designer|🧱-Window-Designer]] this is called "Prompts")
 
 
 What is it?
