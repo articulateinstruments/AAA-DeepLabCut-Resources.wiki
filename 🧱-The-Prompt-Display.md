@@ -23,3 +23,6 @@ If the delay prompt option is selected then the prompt won’t be visible in thi
 ‘**Font size**’ – Font size can be fixed. By default the font size adjusts automatically to fill the prompt screen.
 
 ![image](https://github.com/user-attachments/assets/e1502e8b-aef4-49dc-a80d-ca0d1597c4a9)
+
+***
+You can edit all your Prompts using the [[Prompt List editor|🧱-The-Prompt-List]].
