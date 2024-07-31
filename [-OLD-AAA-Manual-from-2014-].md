@@ -2,7 +2,7 @@
 ### We are working to make modern up-to-date documentation, but it's not complete yet. 
 ### This old 2014 manual is provided until the new documentation is ready.
 
-<a href="Manual/Installation_EchoB_Ultrasound_system.pdf" class="image fit"><img src="ArticLogo2_Small.png" alt=""></a>
+<a href="Manuals/Installation_EchoB_Ultrasound_system.pdf" class="image fit"><img src="ArticLogo2_Small.png" alt=""></a>
 
 <details><summary></summary>
 
