@@ -1,6 +1,6 @@
-# This is old out-of-date documentation from 2019. 
-### We are working to make modern up-to-date documentation, but it's not complete yet. 
-### This old documentation is provided to help you until the new documentation is ready.
+# This is documentation from 2019. 
+### We are working to provide as much help as possible here on this Wiki, but it's not finished yet. 
+### This PDF documentation is here to help you with anything you can't find on this Wiki.
 ## Click on the image below to read the documentation.
 
 | [![Installation_EchoB_Ultrasound_system](https://github.com/user-attachments/assets/31bc88c5-2850-4e0f-a541-7914a782d68d)](Manuals/Installation_EchoB_Ultrasound_system.pdf) |
