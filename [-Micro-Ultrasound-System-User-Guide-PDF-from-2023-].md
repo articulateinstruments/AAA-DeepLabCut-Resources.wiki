@@ -1,5 +1,4 @@
 # This is documentation from 2023. 
-## This documentation was written by the ultrasound system manufacturer. 
 ### We are working to provide as much help as possible here on this Wiki, but it's not finished yet. 
 ### This PDF documentation is here to help you with anything you can't find on this Wiki.
 ## Click on the image below to read the documentation.
