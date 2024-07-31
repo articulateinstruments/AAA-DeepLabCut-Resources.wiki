@@ -1,8 +1,8 @@
-# This is an old out-of-date manual from 2014. 
+# This is old out-of-date documentation from 2019. 
 ### We are working to make modern up-to-date documentation, but it's not complete yet. 
-### This old 2014 manual is provided until the new documentation is ready.
+### This old documentation is provided to help you until the new documentation is ready.
 
-<a href="Manuals/Installation_EchoB_Ultrasound_system.pdf" class="image fit"><img src="ArticLogo2_Small.png" alt=""></a>
+# \> [Click to read this old documentation](Manuals/Installation_EchoB_Ultrasound_system.pdf) <
 
 <details><summary></summary>
 
