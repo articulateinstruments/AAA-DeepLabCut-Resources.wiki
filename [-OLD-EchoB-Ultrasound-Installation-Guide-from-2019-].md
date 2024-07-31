@@ -1,8 +1,12 @@
 # This is old out-of-date documentation from 2019. 
 ### We are working to make modern up-to-date documentation, but it's not complete yet. 
 ### This old documentation is provided to help you until the new documentation is ready.
+## Click on the image below to read the documentation.
 
-# \> [Click to read this old documentation](Manuals/Installation_EchoB_Ultrasound_system.pdf) <
+| [![Installation_EchoB_Ultrasound_system](https://github.com/user-attachments/assets/31bc88c5-2850-4e0f-a541-7914a782d68d)](Manuals/Installation_EchoB_Ultrasound_system.pdf) |
+| --- |
+
+
 
 <details><summary></summary>
 
