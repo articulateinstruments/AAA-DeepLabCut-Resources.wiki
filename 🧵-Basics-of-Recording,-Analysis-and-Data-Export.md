@@ -30,12 +30,12 @@ When you first start AAA, it will probably look something like this:
 
 [![Image showing a common layout of AAA](Pages/Basics-of-Recording-and-Analysis/task_window_record_ultrasonic.gif)](Pages/Basics-of-Recording-and-Analysis/task_window_record_ultrasonic_alt.png)
 
-So what are we looking at here? AAA uses a [[simple drag-and-drop system|Task Windows]] to clip together useful tools and displays into one big window we can work with easily. In the above image there are 5 tools present:
+So what are we looking at here? AAA uses a [[simple drag-and-drop system|🧱 Task Windows]] to clip together useful tools and displays into one big window we can work with easily. In the above image there are 5 tools present:
  - **Prompt List** _(Used to create and curate prompts and load recordings)_
  - **Ultrasonic Display** _(Shows a live readout of the ultrasound or the recorded ultrasound data)_
  - **Audio Timeline** _(Shows a live readout of the audio waveform or the recorded audio data, which you can click in to navigate)_
  - **Ultrasonic Timeline** _(As above, you can click and drag in this timeline to navigate a recording)_
- - **Menu Bar** _(provides access to many functions and tools, and shows a list of [[task-windows|Task Windows]])_
+ - **Menu Bar** _(provides access to many functions and tools, and shows a list of [[task-windows|🧱 Task Windows]])_
 
 You can click on the image above to see labels showing each tool.
 
@@ -61,11 +61,11 @@ Alice is ready to record her participant. Using the prompt-list she clicks on th
 
 If Alice does not select a different prompt, she can press the record button again immediately to begin a second recording which will be stored in addition to previous recordings. All recordings she has made are displayed as filled checkboxes with an [![X](Pages/Prompts/Checkbox_filled.png)](Pages/Prompts/Checkbox_filled.png) to the left of each prompt. She can click on each of them to load the corresponding recording for review or for analysis. After Alice has shown the recordings to her participant, she clicks on the text of a prompt to prepare AAA for a new recording.
 
-Alice decides to move on to her next plan, which is to record simultaneous ultrasound, audio and camera data; she has [all 3 recording devices correctly set up](https://www.dropbox.com/s/mufpd36m25tt1x3/Installation%20manual%20for%20Micro%20Ultrasound%20system%20Rev%207.pdf?dl=0) but AAA is not showing any camera data. This is because AAA does not currently have any camera video related tools and displays visible, so Alice changes to a different [[task-window|Task Windows]] by using the horizontal row of Task Windows at the top of the screen and choosing `Record Ultrasonic plus Video`.
+Alice decides to move on to her next plan, which is to record simultaneous ultrasound, audio and camera data; she has [all 3 recording devices correctly set up](https://www.dropbox.com/s/mufpd36m25tt1x3/Installation%20manual%20for%20Micro%20Ultrasound%20system%20Rev%207.pdf?dl=0) but AAA is not showing any camera data. This is because AAA does not currently have any camera video related tools and displays visible, so Alice changes to a different [[task-window|🧱 Task Windows]] by using the horizontal row of Task Windows at the top of the screen and choosing `Record Ultrasonic plus Video`.
 
 [![Image showing the row of task window presets at the top of the screen](Pages/Basics-of-Recording-and-Analysis/task_window_selection_row.png)](Pages/Basics-of-Recording-and-Analysis/task_window_selection_row.png)
 
-This `Record Ultrasonic plus Video` task-window contains tools and displays we are familiar with from before: the prompt list, prompt display, ultrasound display and timelines are present as before, but now in addition we have a video display and a video timeline too. AAA could show every available tool and display simultaneously but there are so many that it would be very cluttered and hard to use, so by using task-windows we can show only the tools and displays we need for the task we want to do. If you ever want to make your own task-window because you're not satisfied with the existing ones, or if you just want to modify an existing one to suit your needs better, you can do so easily using the [[task-window designer|Window Designer]].
+This `Record Ultrasonic plus Video` task-window contains tools and displays we are familiar with from before: the prompt list, prompt display, ultrasound display and timelines are present as before, but now in addition we have a video display and a video timeline too. AAA could show every available tool and display simultaneously but there are so many that it would be very cluttered and hard to use, so by using task-windows we can show only the tools and displays we need for the task we want to do. If you ever want to make your own task-window because you're not satisfied with the existing ones, or if you just want to modify an existing one to suit your needs better, you can do so easily using the [[task-window designer|🧱 Window Designer]].
 
 Alice's recordings from earlier are still present in the prompt list. To keep things organised, Alice decides to make a separate prompt list for her simultaneous ultrasound, audio and video data, so she edits the [[prompt-list|Prompts]] again by right-clicking it and this time she uses the menu at the top to select `List`→`New...` and creates a new empty list. She then uses the text box to the right to type in her new prompts, with each prompt on a new line, and presses `OK` when done. The recordings from earlier are still present, because those recordings are attached to this client _(participant)_. Alice now selects a new prompt in the list by clicking on its text, and presses [![record](Pages/Basics-of-Recording-and-Analysis/record_button.png)](Pages/Basics-of-Recording-and-Analysis/record_button.png).
 
@@ -114,7 +114,7 @@ Alice wants to investigate phonemes for her research, so she wishes to annotate 
 
 [![Image showing an example of annotations](Pages/Basics-of-Recording-and-Analysis/annotation_example.png)](Pages/Basics-of-Recording-and-Analysis/annotation_example.png)
 
-First, Alice chooses a [[task-window|Task Windows]] which contains the Annotation tool, such as `Analyse Ultrasonic plus Video`. The annotation tool lists all annotations for your current project, which you can filter and edit.
+First, Alice chooses a [[task-window|🧱 Task Windows]] which contains the Annotation tool, such as `Analyse Ultrasonic plus Video`. The annotation tool lists all annotations for your current project, which you can filter and edit.
 
 [![Image showing the annotation tool](Pages/Basics-of-Recording-and-Analysis/annotation_tool.png)](Pages/Basics-of-Recording-and-Analysis/annotation_tool.png)
 
@@ -321,7 +321,7 @@ Analysing and measuring data using Analysis Values
 --------------------------------------------------
 The **Analysis Values** system is a powerful suite of data analysis tools in AAA. It allows you to create many different measurements of recorded data and their relationships to each other. You can create and format graphs of Analysis Values and create your own mathematical formulae to modify Analysis Values or combine them.
 
-[[Task Windows|Task Windows]] each contain only some of the tools and displays available in AAA. Before you start working with Analysis Values, it is recommended that you move to a Task Window that contains Analysis Value displays and graphs, by clicking on one in the menu bar at the top of the screen. All of the following Task Windows contain Analysis Value tools and displays by default and can be used to analyse any type of data:
+[[Task Windows|🧱 Task Windows]] each contain only some of the tools and displays available in AAA. Before you start working with Analysis Values, it is recommended that you move to a Task Window that contains Analysis Value displays and graphs, by clicking on one in the menu bar at the top of the screen. All of the following Task Windows contain Analysis Value tools and displays by default and can be used to analyse any type of data:
  - `Analyse Ultrasonic` _(also contains Audio and Ultrasound displays)_
  - `Analyse Video Ultrasound` _(also contains Audio and Video displays)_
  - `Analyse` _(also contains an Audio display)_
