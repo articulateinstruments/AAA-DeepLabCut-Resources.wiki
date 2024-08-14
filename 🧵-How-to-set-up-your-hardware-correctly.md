@@ -119,7 +119,7 @@ This should be red
    In Windows 10, you can do this by opening the Start Menu and searching for “Sound output device properties”. Use the drop-down menu at the top to choose the “Scarlett Solo”.
 
 <details><summary><img src=
-"https://github.com/user-attachments/assets/e9fc3b57-6700-4e80-bb44-d093f8b49ad5"
+"https://github.com/user-attachments/assets/e9fc3b57-6700-4e80-bb44-d093f8b49ad5" width="800"
 ></summary><sup>
 You must use an external soundcard such as the Focusrite Scarlett Solo. 
 If you use your PC’s internal soundcard then AAA cannot synchronise any data recorded like that. It causes dropped audio samples while Windows switches from recording with the Scarlett to playing back with the onboard soundcard.
@@ -127,7 +127,7 @@ If you use your PC’s internal soundcard then AAA cannot synchronise any data r
 
 
 <details><summary><img src=
-"https://github.com/user-attachments/assets/735044df-a4cb-4599-9d63-fa40ea117b9b"
+"https://github.com/user-attachments/assets/735044df-a4cb-4599-9d63-fa40ea117b9b" width="800"
 ></summary><sup>
 When AAA records data it automatically synchronises it with the recorded audio. It records a line-level microphone signal on one audio channel and an ultrasound synchronisation signal on the other channel. The sync signal (aka. “frame strobe” signal) comes from the rightmost gold connector on the rear of the Micro. 
 You need a Pulse Stretch (aka. "PStretch") or else your PC can't see the sync signal. 
@@ -136,9 +136,8 @@ You also need an audio capture card (a soundcard). You must connect the amplifie
 The VXLR adapter converts the Focusrite Scarlett Solo’s 48V phantom power to lower level consumer phantom power. This powers the Rode SmartLav+ when the SC3 adapter cable is used.
 </sup></details>
 
-
 <details><summary><img src=
-"https://github.com/user-attachments/assets/7a2fec0a-d632-4af9-81c6-ecc27e7675e8"
+"https://github.com/user-attachments/assets/7a2fec0a-d632-4af9-81c6-ecc27e7675e8" width="800"
 ></summary><sup>
 If you don’t want to use the Focusrite, you can use your own soundcard and pre-amp instead.
 However, if you use your own hardware then we may not be able to help you if you have problems.
