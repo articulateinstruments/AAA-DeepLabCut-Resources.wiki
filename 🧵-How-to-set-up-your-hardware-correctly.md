@@ -125,6 +125,7 @@ You must use an external soundcard such as the Focusrite Scarlett Solo.
 If you use your PC’s internal soundcard then AAA cannot synchronise any data recorded like that. It causes dropped audio samples while Windows switches from recording with the Scarlett to playing back with the onboard soundcard.
 </sup></details>
 
+
 <details><summary><img src=
 "https://github.com/user-attachments/assets/735044df-a4cb-4599-9d63-fa40ea117b9b"
 ></summary><sup>
@@ -135,8 +136,10 @@ You also need an audio capture card (a soundcard). You must connect the amplifie
 The VXLR adapter converts the Focusrite Scarlett Solo’s 48V phantom power to lower level consumer phantom power. This powers the Rode SmartLav+ when the SC3 adapter cable is used.
 </sup></details>
 
+
 <details><summary><img src=
-"https://github.com/user-attachments/assets/6bb2ec74-ad30-4f05-ad00-a161a1d0a8ea"
+"https://github.com/user-attachments/assets/7a2fec0a-d632-4af9-81c6-ecc27e7675e8"
 ></summary><sup>
-If you don’t want to use the Focusrite, you can use your own PC soundcard and pre-amp instead.
+If you don’t want to use the Focusrite, you can use your own soundcard and pre-amp instead.
+However, if you use your own hardware then we may not be able to help you if you have problems.
 </sup></details>
