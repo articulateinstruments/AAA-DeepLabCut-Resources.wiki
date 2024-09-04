@@ -5,7 +5,7 @@
 <details><summary><img src="https://github.com/user-attachments/assets/2e602b9b-fe14-41e0-a8dd-0328d9515fd5"></summary><sup>Click on the headings above to see a diagram of correct hardware setup!</sup></details>
 
 
-###
+***
 # Installing the Micro ultrasound system
 
 ![image](https://github.com/user-attachments/assets/ed8d2d4b-3469-4adb-a553-c4d832132691)
@@ -150,3 +150,6 @@ The VXLR adapter converts the Focusrite Scarlett Solo’s 48V phantom power to l
 If you don’t want to use the Focusrite, you can use your own soundcard and pre-amp instead.
 However, if you use your own hardware then we may not be able to help you if you have problems.
 </sup></details>
+
+***
+## For further help, you can [read more about setting up your hardware by clicking here](https://www.dropbox.com/scl/fi/rzlnhr9133nejjz9cf7uc/Installation-manual-for-Micro-Ultrasound-system-Rev-8.pdf?rlkey=y2ubi3kjq7jeiwcb2qhcdh9a2&dl=0).
