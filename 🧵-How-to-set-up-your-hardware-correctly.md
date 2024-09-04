@@ -5,12 +5,6 @@
 <details><summary><img src="https://github.com/user-attachments/assets/2e602b9b-fe14-41e0-a8dd-0328d9515fd5"></summary><sup>Click on the headings above to see a diagram of correct hardware setup!</sup></details>
 
 
-
-<p style="position: relative;">
-  <img src="https://github.com/user-attachments/assets/35444c02-f9c1-4927-b325-cda1deed652a">
-  <a style="position: absolute; top: 0%; left: 0%; width: 50%; height: 50%" href="https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-How-to-set-up-your-hardware-correctly"></a>
-</p>
-
 ***
 # Installing the Micro ultrasound system
 
