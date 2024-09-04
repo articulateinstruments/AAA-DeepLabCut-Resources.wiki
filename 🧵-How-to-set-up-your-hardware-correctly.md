@@ -1,3 +1,13 @@
+# Diagrams of correct setup
+(Please click on the headings below to see the diagrams)
+## <details><summary>Click here for Research System with Ultrasound + Audio Bundle</summary><img src="https://github.com/user-attachments/assets/35444c02-f9c1-4927-b325-cda1deed652a"></details>
+## <details><summary>Click here for Research System with Ultrasound + Audio Bundle + Video + SyncBrightUp</summary><img src="https://github.com/user-attachments/assets/b6b1127a-3357-4f18-89f9-ab68b1afeea8"></details>
+
+<details><summary><img src="https://github.com/user-attachments/assets/2e602b9b-fe14-41e0-a8dd-0328d9515fd5"></summary><sup>Click on the headings above to see a diagram of correct hardware setup!</sup></details>
+
+Continue reading for more detailed explanation.
+
+###
 # Installing the Micro ultrasound system
 
 ![image](https://github.com/user-attachments/assets/ed8d2d4b-3469-4adb-a553-c4d832132691)
