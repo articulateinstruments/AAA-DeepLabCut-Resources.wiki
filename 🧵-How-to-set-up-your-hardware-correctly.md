@@ -27,28 +27,26 @@ Rode SmartLav+ Microphone. Focusrite Scarlett Solo Pre-amplifier/Soundcard. Rode
    You can also get them at http://materials.articulateinstruments.com/EchoB-Micro-SonoSpeech/
 
 ***
-_(If your computer has USB3 ports then skip to step 3, below)_ 
+2. **Connect an ultrasound probe to the front panel of the Micro**. 
 
-2. If your computer has USB2 ports then **connect the power supply provided to the Micro ultrasound system but don’t switch it on**. 
+   ([this is ![image](https://github.com/user-attachments/assets/89d336a6-2932-4193-9b27-5699d06c0a90) in the diagram](#installing-the-Micro-ultrasound-system))
+
+***
+_(If your computer has USB3 ports then skip to step 4, below)_ 
+
+3. If your computer has USB2 ports then **connect the power supply provided to the Micro ultrasound system and switch it on**. 
 
 <details><summary><img src="https://github.com/user-attachments/assets/8a8281ea-cd78-4039-a1c6-500ecd1aaaaa"></summary><sup>Your Micro is provided with a medical grade power supply. Do not use any other supply!</sup></details>
 
 
 ***
-3. **Connect the Micro to the PC using the USB lead provided**. 
+4. **Connect the Micro to the PC using the USB cable provided**. 
 
    It must go straight into the PC or into a USB-C hub. 
 
    Do **not** plug it into a hub that connects to the PC using USB-A.
 
-   Do **not** use the short power-only length of the cable.
-
-***
-4. **Connect an ultrasound probe to the front panel of the Micro**. 
-
-   ([this is ![image](https://github.com/user-attachments/assets/89d336a6-2932-4193-9b27-5699d06c0a90) in the diagram](#installing-the-Micro-ultrasound-system))
-
-   If Step 2 was required then switch on the power to the Micro.
+   **IF** the USB forks into 2 ends then do **not** use the short power-only length of the cable. _(Newer versions use a single USB cable that does not fork.)_
 
 ***
 5. **Run the Telemed Echowave II software as administrator**. 
