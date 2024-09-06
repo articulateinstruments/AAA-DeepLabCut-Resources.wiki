@@ -10,7 +10,7 @@ If the delay prompt option is selected then the prompt won’t be visible in thi
 
 ![image](https://github.com/user-attachments/assets/54fbfc2a-5c30-4167-9d48-cab241bad22a)
 
-![Right-Click](https://github.com/user-attachments/assets/ee27277a-1278-414c-b71e-f964ca5fd0fb) Right-click for Promt display options.
+![Right-Click](https://github.com/user-attachments/assets/ee27277a-1278-414c-b71e-f964ca5fd0fb) Right-click for Prompt display options.
 
 ‘**Show text**’ – show or hide the prompt text. By default the text is shown.
 
