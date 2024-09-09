@@ -387,9 +387,9 @@ Next, Alice wishes to create a metric that describes the degree of retroflection
 [![Animation showing the creation of an equation that uses other Analysis Values as variables](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionCreation.gif)](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionCreation.gif)
 
 In the chart editor, she uses the `Chart` tab at the bottom to `Add` a new chart, and checks the box for her new Analysis Value "Retroflection" to load it into the chart. By using multiple charts and
-[distinct](https://spectrum.adobe.com/page/colour-for-data-visualization/)
-[readable](https://en.wikipedia.org/wiki/Color_appearance_model)
-[formatting](http://www.workwithcolour.com/mm-colour-blender-01.htm),
+[distinct](https://medialab.github.io/iwanthue/)
+[readable](https://www.data-to-viz.com/)
+[formatting](https://en.wikipedia.org/wiki/Color_appearance_model),
 Alice can keep specific Analysis Values overlaid for visual comparison while keeping others separate.
 
 [![Animation showing multiple charts of analysis values which each show changing ultrasonic data over time](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionDemo.gif)](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionDemo.gif)
