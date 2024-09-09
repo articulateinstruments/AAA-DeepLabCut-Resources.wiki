@@ -387,8 +387,8 @@ Next, Alice wishes to create a metric that describes the degree of retroflection
 [![Animation showing the creation of an equation that uses other Analysis Values as variables](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionCreation.gif)](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionCreation.gif)
 
 In the chart editor, she uses the `Chart` tab at the bottom to `Add` a new chart, and checks the box for her new Analysis Value "Retroflection" to load it into the chart. By using multiple charts and
-[distinct](https://medialab.github.io/iwanthue/)
-[readable](https://www.data-to-viz.com/)
+[distinct](https://blog.datawrapper.de/colors/)
+[readable](https://medialab.github.io/iwanthue/)
 [formatting](https://en.wikipedia.org/wiki/Color_appearance_model),
 Alice can keep specific Analysis Values overlaid for visual comparison while keeping others separate.
 
