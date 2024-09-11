@@ -16,6 +16,60 @@
 
    You need [Windows administrator privileges](https://en.wikipedia.org/wiki/User_Account_Control); you may need to talk to your IT services if it’s not your own computer.
 
+
+
+
+
+
+
+   <details>
+     <summary>Click here for more detailed instructions on how to use the installer.</summary>
+  
+     #### Run the installer as an administrator
+     If you own the computer, you can right-click on the installer and select "Run as Administrator".
+  
+     ![image](https://github.com/user-attachments/assets/ca8751e5-4510-4af0-8d6a-db8578b6835f)
+  
+     If your computer is owned by your university or employer, please ask whoever manages your computer for help (for example your university's IT services).
+
+     #### Read the license agreement. If you agree to it, click "I accept the agreement", and then click "Next".
+     ![image](https://github.com/user-attachments/assets/781d434b-d714-466a-a3fd-40454795d639)
+
+     #### Choose the location on your computer that you want to install AAA. 
+     Please choose a location that is inside your User folder, for example in your "Documents" folder. 
+
+     _(This is because AAA always needs permission to write and edit files inside its own folder at runtime.)_
+
+     You can use the "Browse" button to choose a location on your computer.
+
+     ![Image](https://github.com/user-attachments/assets/19952a15-62bd-452f-a2e3-3af114f63c9b)
+
+     Once you have chosen a location, please click "Next".
+
+     #### Choose what features you would like to install. 
+
+     If this is your first time installing AAA then you **MUST** choose "**Full install of AAA**", or tick every box.
+
+     ![image](https://github.com/user-attachments/assets/2ace72c3-99d2-4146-82ce-d74f0922403b)
+
+     After you have done this, please click "Next".
+
+     #### Choose if you would like a shortcut to AAA to be placed on your desktop. 
+
+     ![image](https://github.com/user-attachments/assets/f6776b0b-8af8-4d68-be85-6361490a6d17)
+
+     After you have chosen, please click "Next".
+
+  
+   </details>
+
+
+
+
+
+
+
+
 ***
 3. **Run AAA**:
 
