@@ -5,7 +5,12 @@ Please click on any of the images below to begin.
 [<img src="https://github.com/user-attachments/assets/1b6a459d-c81b-4273-b8e6-48a5987cf51c" width="225" height="300">](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-Basics-of-Recording%2C-Analysis-and-Data-Export#welcome-to-articulate-assistant-advanced-aaa)
 <br>
 [<img src="https://github.com/user-attachments/assets/7eeb03e6-8651-4b80-9cf2-1811a04ce29b" width="225" height="300">](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-Basics-of-Recording%2C-Analysis-and-Data-Export#annotating-regions-of-data)
+[<img src="https://github.com/user-attachments/assets/c1fbe838-ce73-497a-b6ec-53e3432d59d3" width="225" height="300">](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-Basics-of-Recording%2C-Analysis-and-Data-Export#exporting-data)
+<br>
 [<img src="https://github.com/user-attachments/assets/1511d224-b5c4-4ff2-a963-e0aa059fa46e" width="225" height="300">](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-Basics-of-Recording%2C-Analysis-and-Data-Export#exporting-data)
+[<img src="https://github.com/user-attachments/assets/b30ffd03-e83a-46db-af70-08b8c861e91c" width="225" height="300">](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%5B-AAA-Ultrasound-User-Manual-PDF-from-2017-%5D)
+
+
 
 
 ---
