@@ -1,7 +1,7 @@
 #### Welcome to the help information and documentation for _Articulate Assistant Advanced_!
 Please click on any of the images below to begin.
 
-[<img src="https://github.com/user-attachments/assets/cfd6507f-9c10-420a-8be7-37bcd9eae3f5" width="225" height="300">](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-How-to-set-up-your-hardware-correctly)
+[<img src="https://github.com/user-attachments/assets/cfd6507f-9c10-420a-8be7-37bcd9eae3f5" width="225" height="300">](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-First-time-setup)
 [<img src="https://github.com/user-attachments/assets/1b6a459d-c81b-4273-b8e6-48a5987cf51c" width="225" height="300">](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-Basics-of-Recording%2C-Analysis-and-Data-Export#welcome-to-articulate-assistant-advanced-aaa)
 [<img src="https://github.com/user-attachments/assets/7eeb03e6-8651-4b80-9cf2-1811a04ce29b" width="225" height="300">](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-Basics-of-Recording%2C-Analysis-and-Data-Export#annotating-regions-of-data)
 <br>
