@@ -10,6 +10,6 @@ Getting everything set up is easy!
 <img src="https://github.com/user-attachments/assets/0cca8e3b-018d-4ab4-8bca-2b9a64305d5b" height="150">
 [<img src="https://github.com/user-attachments/assets/5f8b5f1c-9bb5-46fa-bf83-89ca50e29c3a" height="150">](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%5B-Micro-Ultrasound-Installation-Guide-PDF-from-2024-%5D)
 <img src="https://github.com/user-attachments/assets/0cca8e3b-018d-4ab4-8bca-2b9a64305d5b" height="150">
-[<img src="https://github.com/user-attachments/assets/3c678f68-d7d7-4fdd-8c09-8dd153f84a3c" height="150">](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-Basics-of-Recording%2C-Analysis-and-Data-Export#contents)
+[<img src="https://github.com/user-attachments/assets/3c678f68-d7d7-4fdd-8c09-8dd153f84a3c" height="150">](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-Basics-of-Recording%2C-Analysis-and-Data-Export#welcome-to-articulate-assistant-advanced-aaa)
 
 
