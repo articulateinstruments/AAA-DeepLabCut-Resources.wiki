@@ -23,7 +23,7 @@
 
 
    <details>
-     <summary>Click here for more detailed instructions on how to use the installer.</summary>
+     <summary>Click here for more help about using the installer.</summary>
   
      #### Run the installer as an administrator
      If you own the computer, you can right-click on the installer and select "Run as Administrator".
@@ -54,13 +54,27 @@
 
      After you have done this, please click "Next".
 
-     #### Choose if you would like a shortcut to AAA to be placed on your desktop. 
+     #### Choose if you would like a shortcut to AAA to be placed on your desktop.
+
+     This will overwrite any shortcut called "AAA" that is already on your desktop! 
 
      ![image](https://github.com/user-attachments/assets/f6776b0b-8af8-4d68-be85-6361490a6d17)
 
      After you have chosen, please click "Next".
+     
+     #### Your choices are now shown. Please check them to ensure they are correct. If they are correct, click "Install".
+     If you wish to modify any of your choices, you can either click the "Back" button or close the installer and begin again from the start.
 
-  
+     ![image](https://github.com/user-attachments/assets/62f42c9b-94f0-4b8d-bdef-4e3900d13995)
+
+     #### If you see the following error message, it means that you chose to install AAA in a location which you don't have permission to modify.
+
+     ![image](https://github.com/user-attachments/assets/59c2f478-a9cd-4696-9c13-62cf71876864)
+
+     If this happens then please choose a different location, check that your antivirus isn't preventing it, and try again. 
+
+     If the issue persists, please contact your IT services. If it's your own computer, check which usergroups have ownership of the folder. You might need to call the CMD command "takeown" and/or "icacls" on the folder that you wish to write to.
+
    </details>
 
 
