@@ -180,6 +180,8 @@
 
    **a**. Double-click the shortcut on your _Windows_ desktop.
 
+   ![image](https://github.com/user-attachments/assets/afe83492-c77c-4301-afad-66a14fd7aa47)
+
    **OR**
 
    **b**. Open the _Windows_ Start Menu and search for AAA, or look in the “ArticAsst” folder in the Start Menu.
