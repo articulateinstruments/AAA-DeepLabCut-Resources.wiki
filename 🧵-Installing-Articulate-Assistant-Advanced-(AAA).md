@@ -49,6 +49,8 @@
 
      ![image](https://github.com/user-attachments/assets/2ace72c3-99d2-4146-82ce-d74f0922403b)
 
+     The exception to this is if you already have Anaconda installed on this computer. AAA can use an existing installation of Anaconda. _(However, if you later encounter problems with Anaconda or DeepLabCut, try redoing this entire installation process, but install Miniconda in addition to Anaconda.)_
+
      After you have done this, please click "Next".
 
      If you have already installed AAA at least once before on this computer, you can choose whatever features you want by using the drop-down list or ticking/unticking the boxes. 
@@ -165,6 +167,20 @@
      ![image](https://github.com/user-attachments/assets/7742280c-2f72-4e1a-9889-8c9a327f4e0a)
 
      Click "Finish".
+
+     ### You might see a Miniconda 3 installer. 
+
+     ![image](https://github.com/user-attachments/assets/9631e43e-494f-4fbd-923e-f61b8350c634)![image](https://github.com/user-attachments/assets/da4f65f6-006c-4e5c-bb80-522184b615f8)
+
+     Click "Next". Then, read the license agreement. If you agree to it, click "I Agree".
+
+     ![image](https://github.com/user-attachments/assets/2e9d1994-c424-4ce4-a8e2-2bfe85b167fa)
+
+     ### The choice of whether you install for "Just Me" or "All Users" is important!
+
+     **If only one person will be using this computer for AAA, choose** "**Just Me**", even if you have administrator privileges. _(If IT services are doing this installation, they should please ensure that Miniconda is installed into the user folder for the person who will be using it.)_
+
+     **If IT services are installing this on a machine which will serve multiple users of AAA on different user accounts, choose** "**All Users**" **but be aware that _every_ end user will need write and execute permissions to the Miniconda folder**.
 
    </details>
 
