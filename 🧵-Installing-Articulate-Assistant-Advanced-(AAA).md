@@ -82,7 +82,8 @@
 
      ![image](https://github.com/user-attachments/assets/5ae4e6cb-3e9f-413e-a3cf-148ab1fd80a3)
 
-     ### You might see an ImagingSource installer which asks you to connect devices. 
+     <details open>
+       <summary><h3> You might see an ImagingSource installer which asks you to connect devices.</h3></summary> 
 
      ![image](https://github.com/user-attachments/assets/aa9de4cd-bc30-4d56-b8f6-e8b00720a8ab)
 
@@ -95,8 +96,10 @@
      ![image](https://github.com/user-attachments/assets/eac9d6ee-321c-4c58-af88-6f7200958310)![image](https://github.com/user-attachments/assets/1f43c9d8-4bf0-49f0-8034-a7173cbb9679)
 
      After installation is complete, click "Finish".
+     </details>
 
-     ### You might see a TELEMED Driver installer.
+     <details open>
+       <summary><h3> You might see a TELEMED Driver installer.</h3></summary>
 
      ![image](https://github.com/user-attachments/assets/1538e0f6-c656-4caa-b925-9ed4882b0fc1)
 
@@ -111,8 +114,10 @@
      ![image](https://github.com/user-attachments/assets/b1215d66-ccb5-4f05-bdc1-700f1ab7d8fe)![image](https://github.com/user-attachments/assets/7a26f627-70e0-435e-a07a-6731973f4744)
 
      After installation is finished, ensure that "Scan for hardware changes" is **ticked** and then click "Finish".
-
-     ### You might see an Echo Wave II installer. 
+     </details>
+     
+     <details open>
+       <summary><h3> You might see an Echo Wave II installer.</h3></summary>
 
      ![image](https://github.com/user-attachments/assets/da8238c5-4744-42dc-9eea-228e8a8582d1)
 
@@ -143,8 +148,10 @@
      Installation may take some time. Once installation has finished, click "Finish".
 
      ![image](https://github.com/user-attachments/assets/a797bace-f0f3-4d66-afeb-5448dea71e55)
+     </details>
 
-     ### You might see an x264vfw H.264/MPEG-4 AVC codec installer.
+     <details open>
+       <summary><h3> You might see an x264vfw H.264/MPEG-4 AVC codec installer.</h3></summary>
 
      ![image](https://github.com/user-attachments/assets/02c1bb77-23af-4f73-92be-aba41933c01c)![image](https://github.com/user-attachments/assets/00d6a2e7-87e6-4c1e-b306-74c4e5eb4995)
 
@@ -167,8 +174,10 @@
      ![image](https://github.com/user-attachments/assets/7742280c-2f72-4e1a-9889-8c9a327f4e0a)
 
      Click "Finish".
+     </details>
 
-     ### You might see a Miniconda 3 installer. 
+     <details open>
+       <summary><h3> You might see a Miniconda 3 installer.</h3></summary>
 
      ![image](https://github.com/user-attachments/assets/9631e43e-494f-4fbd-923e-f61b8350c634)![image](https://github.com/user-attachments/assets/da4f65f6-006c-4e5c-bb80-522184b615f8)
 
@@ -201,11 +210,13 @@
      ![image](https://github.com/user-attachments/assets/2a65604c-618b-4202-b8e4-ccf5c05df393)
      
      **Untick both options so they are not selected**, and then click "Finish".
+     </details>
 
-     ### You might see a AAA splash screen or DeepLabCut progress bar appear.
+     <details open>
+       <summary><h3> You might see a AAA splash screen or DeepLabCut progress bar appear.</h3></summary>
 
      <details>
-     <summary>Please wait, as this might take up to 1 minute. If it takes more than 1 minute, please click here.</summary>
+       <summary>Please wait, as this might take up to 1 minute. If it takes more than 1 minute, please click here.</summary>
 
      **Look in your Windows Taskbar at the bottom of your screen for a command prompt window, then click on it to view it**.
     
@@ -217,13 +228,14 @@
 
      If it has stopped and shows errors, please screenshot them or take a photograph of them and send them to us by email. We will help you!
 
-     ![image](https://github.com/user-attachments/assets/2fe73860-c717-4df0-a583-3c54cd355856)
-
-
+     </details>
      </details>
 
+     When installation is complete, you will see an option to launch AAA if you want to. 
 
+     ![image](https://github.com/user-attachments/assets/2fe73860-c717-4df0-a583-3c54cd355856)
 
+     Once you have made your choice, click "Finish".
    </details>
 
 
