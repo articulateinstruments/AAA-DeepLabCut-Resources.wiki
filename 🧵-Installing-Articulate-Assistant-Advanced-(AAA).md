@@ -16,7 +16,7 @@
 
    ![image](https://github.com/user-attachments/assets/ca8751e5-4510-4af0-8d6a-db8578b6835f)
 
-   [You need Windows administrator privileges](https://en.wikipedia.org/wiki/User_Account_Control); you may need to talk to your IT services if it’s not your own computer.
+   [You need Windows administrator privileges](https://en.wikipedia.org/wiki/User_Account_Control); you may need to ask for help from your IT services if it’s not your own computer.
 
 
 
@@ -26,8 +26,6 @@
 
    <details>
      <summary>Click here for more help about using the installer.</summary>
-    
-     If your computer is owned by your university or employer, please ask whoever manages your computer for help (for example your university's IT services).
 
      #### Read the license agreement. If you agree to it, click "I accept the agreement", and then click "Next".
      ![image](https://github.com/user-attachments/assets/781d434b-d714-466a-a3fd-40454795d639)
@@ -82,7 +80,7 @@
 
      ![image](https://github.com/user-attachments/assets/5ae4e6cb-3e9f-413e-a3cf-148ab1fd80a3)
 
-     #### You might see an ImagingSource installer which asks you to connect devices. 
+     ### You might see an ImagingSource installer which asks you to connect devices. 
 
      ![image](https://github.com/user-attachments/assets/aa9de4cd-bc30-4d56-b8f6-e8b00720a8ab)
 
@@ -96,7 +94,7 @@
 
      After installation is complete, click "Finish".
 
-     #### You might see a TELEMED Driver installer.
+     ### You might see a TELEMED Driver installer.
 
      ![image](https://github.com/user-attachments/assets/1538e0f6-c656-4caa-b925-9ed4882b0fc1)
 
@@ -112,7 +110,7 @@
 
      After installation is finished, ensure that "Scan for hardware changes" is **ticked** and then click "Finish".
 
-     #### You might see an Echo Wave II installer. 
+     ### You might see an Echo Wave II installer. 
 
      ![image](https://github.com/user-attachments/assets/da8238c5-4744-42dc-9eea-228e8a8582d1)
 
@@ -122,15 +120,51 @@
 
      ![image](https://github.com/user-attachments/assets/edfb45e8-36a5-4766-a7d9-a78a1226e1a4)
 
-     Click the button which says "I agree to overwrite all presets and settings". Then, click "Next".
+     Click the button which says "**I agree to overwrite all presets and settings**". Then, click "Next".
 
      ![image](https://github.com/user-attachments/assets/d68c0bef-1f14-4e6f-9292-83291b209a85)
 
-     Choose your region by clicking on the appropriate button. Then, click "Next".
+     Choose your region by clicking on the appropriate button _(This does not affect the functioning of the software)_. Then, click "Next".
 
      ![image](https://github.com/user-attachments/assets/23e03e93-c804-494b-8325-f1de442d1e0f)
 
-     You are now presented with a choice of where to install the Echo Wave II software. You can either change it to a folder of your choice by clicking the "Change" button, or leave it at the suggested default location. Once you are satisfied that it is set to a location you want, click "Next".
+     You are now presented with a choice of where to install the Echo Wave II software. You can either change it to a folder of your choice by clicking the "Change" button, or **leave it at the suggested default location**. Once you are satisfied that it is set to a location you want, click "Next".
+
+     ![image](https://github.com/user-attachments/assets/d985e9e4-3359-4fbe-87c9-9c2900a9812b)
+
+     Echo Wave II has multiple shortcuts that it wants to put in your Windows Start Menu. Here you can choose what folder in your start menu the shortcuts will be created in. You can **leave it at its suggested default location** and click "Next".
+
+     ![image](https://github.com/user-attachments/assets/9fb8cb54-d7eb-4f22-a4b2-faeec0c41956)
+
+     If you are happy to proceed with installation, click "Next".
+
+     Installation may take some time. Once installation has finished, click "Finish".
+
+     ![image](https://github.com/user-attachments/assets/a797bace-f0f3-4d66-afeb-5448dea71e55)
+
+     ### You might see an x264vfw H.264/MPEG-4 AVC codec installer.
+
+     ![image](https://github.com/user-attachments/assets/02c1bb77-23af-4f73-92be-aba41933c01c)![image](https://github.com/user-attachments/assets/00d6a2e7-87e6-4c1e-b306-74c4e5eb4995)
+
+     Please click "Next" and then read the license agreement. If you agree to it then click "I Agree".
+
+     You will be given a choice of which features to install. 
+
+     ![image](https://github.com/user-attachments/assets/ad7888b2-e249-458d-a2a0-03963868827d)
+
+     Please ensure all components are **ticked** by clicking on any that are not ticked. Then, click "Next".
+
+     ![image](https://github.com/user-attachments/assets/2fcc9733-67ae-4c9a-831e-df967ff12abf)
+
+     You can now choose what location on your computer you would like these video codecs to be installed to. You can choose a location by clicking the "Browse" button, or you can **leave it at the suggested default location**. Once you have chosen a location, click "Install".
+
+     ![image](https://github.com/user-attachments/assets/06193782-c792-4657-b89c-c8edf9d2607d)
+
+     Once it has finished installing, it will wait at the screen with the progress bar. To proceed, you must **click the** "**Next**" **button**.
+
+     ![image](https://github.com/user-attachments/assets/7742280c-2f72-4e1a-9889-8c9a327f4e0a)
+
+     Click "Finish".
 
    </details>
 
