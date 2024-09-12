@@ -182,6 +182,26 @@
 
      **If IT services are installing this on a machine which will serve multiple users of AAA on different user accounts, choose** "**All Users**" **but be aware that _every_ end user will need write and execute permissions to the Miniconda folder**.
 
+     Once you have chosen, click "Next".
+
+     ![image](https://github.com/user-attachments/assets/3ecf569b-7279-4749-be3e-64295de6b778)
+
+     You can choose what location on your computer you would like to install Miniconda to. You can use the "Browse..." button to choose a location. However, **it is strongly recommended that you leave it on the suggested default location**.
+
+     When you are ready to proceed, click "Next".
+
+     ![image](https://github.com/user-attachments/assets/1f3a2415-8ee0-4da2-a1dc-7c7814c70bc2)
+
+     **Please leave both options unticked** so that they are not selected. Then, click "Install".
+
+     Once it has finished installing, it will wait at the screen with the progress bar. To proceed, you must **click the** "**Next**" **button**.
+
+     ![image](https://github.com/user-attachments/assets/71f55482-ec5d-46c1-99ba-7d3b829c3b2b)
+
+     ![image](https://github.com/user-attachments/assets/2a65604c-618b-4202-b8e4-ccf5c05df393)
+     
+     **Untick both options so they are not selected**, and then click "Finish".
+
    </details>
 
 
