@@ -149,3 +149,7 @@ However, if you use your own hardware then we may not be able to help you if you
 
 ***
 ## For further help, you can [read more about setting up your hardware by clicking here](https://www.dropbox.com/scl/fi/rzlnhr9133nejjz9cf7uc/Installation-manual-for-Micro-Ultrasound-system-Rev-8.pdf?rlkey=y2ubi3kjq7jeiwcb2qhcdh9a2&dl=0).
+
+***
+Once your hardware is all set up, the next step is to install AAA.
+# Next: [How to install AAA..](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-Installing-Articulate-Assistant-Advanced-(AAA))
