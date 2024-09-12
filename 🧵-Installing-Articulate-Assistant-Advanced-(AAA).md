@@ -21,11 +21,8 @@
 
 
 
-
-
-
    <details>
-     <summary>Click here for more help about using the installer.</summary>
+     <summary><h4>Click here if you need more help with the installer.</h4></summary>
 
      #### Read the license agreement. If you agree to it, click "I accept the agreement", and then click "Next".
      ![image](https://github.com/user-attachments/assets/781d434b-d714-466a-a3fd-40454795d639)
@@ -235,12 +232,9 @@
 
    When the final part of installation is complete, you will see an option to launch AAA. 
 
-   **Untick** it so it is not selected, then click "Finish".
+   **Untick** it so it is **not** selected, then click "Finish".
 
    ![image](https://github.com/user-attachments/assets/d0cb4109-575e-4d64-871a-92934ef0663c)
-
-
-
 
 
 
