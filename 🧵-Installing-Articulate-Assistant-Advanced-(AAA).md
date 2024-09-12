@@ -231,11 +231,12 @@
      </details>
      </details>
 
-     When installation is complete, you will see an option to launch AAA if you want to. 
+     When installation is complete, you will see an option to launch AAA. 
 
-     ![image](https://github.com/user-attachments/assets/2fe73860-c717-4df0-a583-3c54cd355856)
+     **Untick** it so it is not selected, then click "Finish".
 
-     Once you have made your choice, click "Finish".
+     ![image](https://github.com/user-attachments/assets/d0cb4109-575e-4d64-871a-92934ef0663c)
+
    </details>
 
 
@@ -246,7 +247,16 @@
 
 
 ***
-3. **Run AAA**:
+3. **Run Echo Wave II**:
+
+   Open the _Windows_ Start Menu and search for "Echo Wave", or look in the "TELEMED" folder in the Start Menu.
+
+    ![Image_light](https://github.com/user-attachments/assets/644f5c3f-77c0-4f7e-8a02-db90edc22584#gh-light-mode-only)
+    ![Image_dark](https://github.com/user-attachments/assets/199b9a15-87a1-4d28-96ec-a0b08b2225d3#gh-dark-mode-only)
+
+
+***
+4. **Run AAA**:
 
    **a**. Double-click the shortcut on your _Windows_ desktop.
 
@@ -257,7 +267,7 @@
    **b**. Open the _Windows_ Start Menu and search for AAA, or look in the “ArticAsst” folder in the Start Menu.
 
 ***
-4. _(Optional)_ **Insert your Dongle License USB Key into the computer** _(**after** you have installed AAA, not before)._ You must do this to allow you to record and edit your own data. If you do not have a License Key, you can only play with the demo data provided in AAA. 
+5. _(Optional)_ **Insert your Dongle License USB Key into the computer** _(**after** you have installed AAA, not before)._ You must do this to allow you to record and edit your own data. If you do not have a License Key, you can only play with the demo data provided in AAA. 
 
    **You can buy a License Key by emailing us** at [purchasing@articulateinstruments.com](mailto:purchasing@articulateinstruments.com).
 
