@@ -202,6 +202,28 @@
      
      **Untick both options so they are not selected**, and then click "Finish".
 
+     ### You might see a AAA splash screen or DeepLabCut progress bar appear.
+
+     <details>
+     <summary>Please wait, as this might take up to 1 minute. If it takes more than 1 minute, please click here.</summary>
+
+     **Look in your Windows Taskbar at the bottom of your screen for a command prompt window, then click on it to view it**.
+    
+     It might look something like the image below.
+    
+     ![image](https://github.com/user-attachments/assets/099e30f6-e590-4431-9199-1f660472c7c7)
+
+     The text written in it will show what the installer has been doing. It is probably installing DeepLabCut, which is large software that can take several minutes to download. Once it is finished it will proceed automatically to the next stage of installation.
+
+     If it has stopped and shows errors, please screenshot them or take a photograph of them and send them to us by email. We will help you!
+
+     ![image](https://github.com/user-attachments/assets/2fe73860-c717-4df0-a583-3c54cd355856)
+
+
+     </details>
+
+
+
    </details>
 
 
