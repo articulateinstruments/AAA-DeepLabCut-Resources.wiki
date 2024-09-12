@@ -231,14 +231,13 @@
      </details>
      </details>
 
-     When installation is complete, you will see an option to launch AAA. 
-
-     **Untick** it so it is not selected, then click "Finish".
-
-     ![image](https://github.com/user-attachments/assets/d0cb4109-575e-4d64-871a-92934ef0663c)
-
    </details>
 
+   When the final part of installation is complete, you will see an option to launch AAA. 
+
+   **Untick** it so it is not selected, then click "Finish".
+
+   ![image](https://github.com/user-attachments/assets/d0cb4109-575e-4d64-871a-92934ef0663c)
 
 
 
@@ -249,25 +248,28 @@
 ***
 3. **Run Echo Wave II**:
 
-   Open the _Windows_ Start Menu and search for "Echo Wave", or look in the "TELEMED" folder in the Start Menu.
+   Open the _Windows_ Start Menu and search for "**Echo Wave II**", then click on it, or look in the "TELEMED" folder in the Start Menu.
 
-    ![Image_light](https://github.com/user-attachments/assets/644f5c3f-77c0-4f7e-8a02-db90edc22584#gh-light-mode-only)
-    ![Image_dark](https://github.com/user-attachments/assets/199b9a15-87a1-4d28-96ec-a0b08b2225d3#gh-dark-mode-only)
+   ![Image12](https://github.com/user-attachments/assets/e92576d6-caea-4506-bcc5-89db1d6a7725)
 
+   _If you don't run Echo Wave before running AAA then you won't see any ultrasound image in AAA!_   
 
 ***
-4. **Run AAA**:
+4. **Close Echo Wave II**.
+
+***
+5. **Run AAA**:
 
    **a**. Double-click the shortcut on your _Windows_ desktop.
 
-   ![image](https://github.com/user-attachments/assets/afe83492-c77c-4301-afad-66a14fd7aa47)
+   ![Image](https://github.com/user-attachments/assets/15001520-c68f-4598-912f-a57aae5e3d45)
 
    **OR**
 
-   **b**. Open the _Windows_ Start Menu and search for AAA, or look in the “ArticAsst” folder in the Start Menu.
+   **b**. Open the _Windows_ Start Menu and search for "**AAA**", then click on it, or look in the “ArticAsst” folder in the Start Menu.
 
 ***
-5. _(Optional)_ **Insert your Dongle License USB Key into the computer** _(**after** you have installed AAA, not before)._ You must do this to allow you to record and edit your own data. If you do not have a License Key, you can only play with the demo data provided in AAA. 
+6. _(Optional)_ **Insert your Dongle License USB Key into the computer** _(**after** you have installed AAA, not before)._ You must do this to allow you to record and edit your own data. If you do not have a License Key, you can only play with the demo data provided in AAA. 
 
    **You can buy a License Key by emailing us** at [purchasing@articulateinstruments.com](mailto:purchasing@articulateinstruments.com).
 
