@@ -12,9 +12,11 @@
 
 
 ***
-2. **Run the AAA installer** by double clicking it, and follow the instructions it shows you.
+2. **Run the AAA installer** by right-clicking it, choosing "_Run as Administrator_", and follow the instructions it shows you.
 
-   You need [Windows administrator privileges](https://en.wikipedia.org/wiki/User_Account_Control); you may need to talk to your IT services if it’s not your own computer.
+   ![image](https://github.com/user-attachments/assets/ca8751e5-4510-4af0-8d6a-db8578b6835f)
+
+   [You need Windows administrator privileges](https://en.wikipedia.org/wiki/User_Account_Control); you may need to talk to your IT services if it’s not your own computer.
 
 
 
@@ -24,12 +26,7 @@
 
    <details>
      <summary>Click here for more help about using the installer.</summary>
-  
-     #### Run the installer as an administrator
-     If you own the computer, you can right-click on the installer and select "Run as Administrator".
-  
-     ![image](https://github.com/user-attachments/assets/ca8751e5-4510-4af0-8d6a-db8578b6835f)
-  
+    
      If your computer is owned by your university or employer, please ask whoever manages your computer for help (for example your university's IT services).
 
      #### Read the license agreement. If you agree to it, click "I accept the agreement", and then click "Next".
@@ -44,15 +41,19 @@
 
      ![Image](https://github.com/user-attachments/assets/19952a15-62bd-452f-a2e3-3af114f63c9b)
 
-     Once you have chosen a location, please click "Next".
+     Once you have chosen a location, click "OK" to close the browse pop-up window, then please click "Next".
+
+     If you already have AAA installed then you can either choose to install this version of AAA to a new folder, or overwrite a previous installation of AAA by selecting its folder again as the folder you wish to install to.
 
      #### Choose what features you would like to install. 
 
-     If this is your first time installing AAA then you **MUST** choose "**Full install of AAA**", or tick every box.
+     If this is your first time installing AAA then you **MUST** choose "**Full install of AAA**", or tick every box by clicking on each one so it has a tick shown in it.
 
      ![image](https://github.com/user-attachments/assets/2ace72c3-99d2-4146-82ce-d74f0922403b)
 
      After you have done this, please click "Next".
+
+     If you have already installed AAA at least once before on this computer, you can choose whatever features you want by using the drop-down list or ticking/unticking the boxes. 
 
      #### Choose if you would like a shortcut to AAA to be placed on your desktop.
 
@@ -71,9 +72,9 @@
 
      ![image](https://github.com/user-attachments/assets/59c2f478-a9cd-4696-9c13-62cf71876864)
 
-     If this happens then please choose a different location, check that your antivirus isn't preventing it, and try again. 
+     If this happens then please choose a different location, or **check that your antivirus isn't preventing it** and try again. 
 
-     If the issue persists, please contact your IT services. If it's your own computer, check which usergroups have ownership of the folder. You might need to call the CMD command "takeown" and/or "icacls" on the folder that you wish to write to.
+     If the issue persists, please contact your IT services. If it's your own computer, check which usergroups have ownership of the folder. You might need to call the cmd/powershell commands "takeown" and/or "icacls" on the folder that you wish to write to.
 
    </details>
 
