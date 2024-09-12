@@ -76,6 +76,62 @@
 
      If the issue persists, please contact your IT services. If it's your own computer, check which usergroups have ownership of the folder. You might need to call the cmd/powershell commands "takeown" and/or "icacls" on the folder that you wish to write to.
 
+     #### After the installation is finished, new pop-up windows might appear which guide you through the next stages of setup.
+
+     You might see a message saying that Dinkey Dongle drivers have been installed. Click "OK".
+
+     ![image](https://github.com/user-attachments/assets/5ae4e6cb-3e9f-413e-a3cf-148ab1fd80a3)
+
+     #### You might see an ImagingSource installer which asks you to connect devices. 
+
+     ![image](https://github.com/user-attachments/assets/aa9de4cd-bc30-4d56-b8f6-e8b00720a8ab)
+
+     **If you purchased a lip video camera, please ensure its data connector (BNC) is correctly plugged into the ImagingSource box, the ImagingSource box is correctly plugged into your computer by USB, and ensure that your camera's power cable is plugged into the mains electrical power and switched on.** Then ensure all checkboxes are ticked and click "Next".
+
+     **If you do not have a lip video camera, click** "**Cancel**".
+
+     ![image](https://github.com/user-attachments/assets/f652fd60-2123-43c2-8d04-83e1a5c2734a)
+
+     ![image](https://github.com/user-attachments/assets/eac9d6ee-321c-4c58-af88-6f7200958310)![image](https://github.com/user-attachments/assets/1f43c9d8-4bf0-49f0-8034-a7173cbb9679)
+
+     After installation is complete, click "Finish".
+
+     #### You might see a TELEMED Driver installer.
+
+     ![image](https://github.com/user-attachments/assets/1538e0f6-c656-4caa-b925-9ed4882b0fc1)
+
+     Please ensure "Uninstall existing drivers" is **ticked**. Then, click "Next".
+
+     ![image](https://github.com/user-attachments/assets/3ce9f046-3325-4d31-8444-52baf39d4795)
+
+     Please ensure _all_ checkboxes are **ticked**. Then, click "Next".
+
+     It will then show you the settings it will use. Click "Next".
+
+     ![image](https://github.com/user-attachments/assets/b1215d66-ccb5-4f05-bdc1-700f1ab7d8fe)![image](https://github.com/user-attachments/assets/7a26f627-70e0-435e-a07a-6731973f4744)
+
+     After installation is finished, ensure that "Scan for hardware changes" is **ticked** and then click "Finish".
+
+     #### You might see an Echo Wave II installer. 
+
+     ![image](https://github.com/user-attachments/assets/da8238c5-4744-42dc-9eea-228e8a8582d1)
+
+     Click "Next".
+
+     It will ask you if you want to overwrite all presets and settings.
+
+     ![image](https://github.com/user-attachments/assets/edfb45e8-36a5-4766-a7d9-a78a1226e1a4)
+
+     Click the button which says "I agree to overwrite all presets and settings". Then, click "Next".
+
+     ![image](https://github.com/user-attachments/assets/d68c0bef-1f14-4e6f-9292-83291b209a85)
+
+     Choose your region by clicking on the appropriate button. Then, click "Next".
+
+     ![image](https://github.com/user-attachments/assets/23e03e93-c804-494b-8325-f1de442d1e0f)
+
+     You are now presented with a choice of where to install the Echo Wave II software. You can either change it to a folder of your choice by clicking the "Change" button, or leave it at the suggested default location. Once you are satisfied that it is set to a location you want, click "Next".
+
    </details>
 
 
