@@ -86,7 +86,7 @@ These controls affect the behavior of your ultrasound probe.
 > 
 > <details><summary><img src="https://github.com/user-attachments/assets/02b6be42-56a3-49db-86cd-9afc2b7d8666"></summary><sup>Using ultrasound gel makes the image look much brighter and clearer! Check that you’re using enough gel across the whole probe surface for a clear image.</sup></details>
 > 
-> **We recommend that you initially set the Gain to approximately 88% Then, adjust both the Gain and the [Dynamic Range](#Dynamic-Range) until the image looks like the one at the top of this page.**
+> **We recommend that you initially set the Gain to approximately 88% Then, adjust both the Gain and the [Dynamic Range](#Dynamic-Range) until the image looks like the [image at the top of this page](#this-brings-up-the-ultrasound-probe-settings).**
 > 
 > <details>
 >   <summary><i>(Click here for more explanation.)</i></summary>
