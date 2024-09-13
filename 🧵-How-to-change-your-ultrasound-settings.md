@@ -127,6 +127,7 @@ These controls affect the behavior of your ultrasound probe.
 > 
 > <details>
 >   <summary><i>(Click here for more explanation.)</i></summary>
->   <br>Low frequency (and thus a longer wavelength) means that each ultrasonic pulse is longer. The ultrasound system sends out many pulses very close together. Longer pulses mean it's harder to resolve reflections that come back very close together because they overlap each other. This means that lower frequency means less radial resolution, but the angular resolution stays the same. High frequency (and thus shorter wavelength) means short pulses, which means the ultrasound system can distinguish between two bits of anatomy which are very close together.
+>   <br>Frequency affects how long the sound waves are that come out of the probe. When sound waves travel through the body, they make the body vibrate. High frequency makes the body vibrate more, which causes the sound wave to lose energy as it turns into heat. This means that high frequency causes the waves to fade more quickly. 
+<br><br>The ultrasound system sends out many pulses very close together. If the pulses are long then they can overlap each other if they are too close together. This means when two bits of anatomy in the vocal tract are very close together, a low frequency will cause them to blur together into one reflection. In other words, a lower frequency means less radial resolution, but the angular resolution stays the same. 
 > </details>
 
