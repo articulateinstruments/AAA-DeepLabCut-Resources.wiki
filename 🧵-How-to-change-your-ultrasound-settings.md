@@ -61,7 +61,7 @@ These controls affect the behavior of your ultrasound probe.
 
 ***
 ### Power
-> **This is how much ultrasonic energy is being fired out of the probe into the body. It is analogous to how bright a light is: a brighter light illuminates further into darkness but is also blinding if it is too bright.**
+> **This is how much ultrasonic energy is being fired out of the probe into the body. It is analogous to how bright a flashlight is: a brighter light illuminates further into darkness but is also blinding if it is too bright.**
 > 
 > ![power](https://github.com/user-attachments/assets/23130506-5228-4796-8a4a-372b795f8a14)
 > <details><summary><img src="https://github.com/user-attachments/assets/64bdd2ac-7a17-43b2-b5a8-9a6f95a45439"></summary><sup>High ultrasound probe power is harmful. Ultrasound energy can heat tissue inside the body and cause cavitation. Please read the documentation for your specific ultrasound system before setting the power to any value above the lowest level.</sup></details>
