@@ -1,5 +1,12 @@
 [![Animation showing a spline which has been automatically fit to the tongue surface, as well as tracking the hyoid, mandible and short-tendon](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)
 
+The Ultrasonic Display is a large, approximately square region of the screen that shows an ultrasound image. By default it has a black background with ultrasound reflections shown in white. If you cannot see it in AAA, you might be in a [Task-Window](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B1-Task-Windows) that doesn't show this display. 
+
+* If you don't have a recording loaded, then the display shows live data from your ultrasound probe. 
+* If you don't have a recording loaded _and_ you don't have an ultrasound probe plugged in, then the display shows a blank rectangle. 
+* If you have a recording loaded, then the display shows a the currently selected time-point in the recording.
+* If you have a recording loaded but the recording was made _without_ an ultrasound probe plugged in, then the display shows a blank rectangle.
+
 Appearance and functions associated with the ultrasonic display are accessed via a ![Right-Click](https://github.com/user-attachments/assets/ee27277a-1278-414c-b71e-f964ca5fd0fb) right-click popup menu. It looks very slightly different depending on whether a recording is loaded or it is in live mode ready to record. In live mode the Mean Image and Optical flow  settings are not present.
 
 ![image](https://github.com/user-attachments/assets/d57395dd-864c-4f16-b6e9-60ac098f10f1)
