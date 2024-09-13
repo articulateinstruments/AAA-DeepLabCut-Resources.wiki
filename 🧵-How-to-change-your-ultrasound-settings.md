@@ -107,6 +107,6 @@ These controls affect the behavior of your ultrasound probe.
 > 
 > <details>
 >   <summary><i>(Click here for more explanation.)</i></summary>
->   <br>The ultrasound probe fires out sound waves and then listens for them to come back, like how a bat or dolphin echolocates. The <a href="#Power">Power</a> controls how loud the sound waves are that the probe fires out, similar to how loud the clicks are that a bat or dolphin make. The Gain controls how loud the echoes sound in the probe's 'ear' when they come back. The <a href="#Dynamic-Range">Dynamic Range</a> controls the 'hearing range' of the probe: what frequencies of sound it can hear, such as making low pitched sounds audible but not be able to hear high-pitched sounds.
+>   <br>The ultrasound probe fires out sound waves and then listens for them to come back, like how a bat or dolphin echolocates. The <a href="#Power">Power</a> controls how loud the sound waves are that the probe fires out, similar to how loud the clicks are that a bat or dolphin make. The <a href="#Gain">Gain</a> controls how loud the echoes sound in the probe's 'ear' when they come back. The Dynamic Range controls the 'hearing range' of the probe: what frequencies of sound it can hear, such as making low pitched sounds audible but not be able to hear high-pitched sounds.
 > </details>
 
