@@ -63,8 +63,32 @@ These controls affect the behavior of your ultrasound probe.
 ### Power
 > **This is how much ultrasonic energy is being fired out of the probe into the body. It is analogous to how bright a light is: a brighter light illuminates further into darkness but is also blinding if it is too bright.**
 > 
-> ![power](https://github.com/user-attachments/assets/6e6d7415-2932-4c68-b2ee-4b92085eded8)
-> 
+> ![power](https://github.com/user-attachments/assets/23130506-5228-4796-8a4a-372b795f8a14)
 > <details><summary><img src="https://github.com/user-attachments/assets/64bdd2ac-7a17-43b2-b5a8-9a6f95a45439"></summary><sup>High ultrasound probe power is harmful. Ultrasound energy can heat tissue inside the body and cause cavitation. Please read the documentation for your specific ultrasound system before setting the power to any value above the lowest level.</sup></details>
 > 
-> You should set the power as low as possible while still being able to get a viable ultrasound image for your research. If the image looks too dark you can use [Gain](#Gain) and [Dynamic Range](#Dynamic-Range) to make it brighter without increasing the Power.
+> Increasing Power increases the brightness of ultrasound reflections, making them more visible, but you should only increase power if you are using maximum [Gain](#Gain) and the image is still too dark.
+> 
+> Decreasing Power reduces the brightness of ultrasound reflections.
+> 
+> **You should set the Power as low as possible while still being able to get a viable ultrasound image for your research. If the image looks too dark you can use [Gain](#Gain) and [Dynamic Range](#Dynamic-Range) to make it brighter without increasing the Power.**
+
+<details><summary><img src="https://github.com/user-attachments/assets/0bbe9de0-5451-4a68-8cb2-fcac56bae779"></summary><sup>Using ultrasound gel makes the image look much clearer! Check that you’re using enough gel across the whole probe surface for a clear image.</sup></details>
+
+***
+### Gain
+> **This controls the 'brightness' of the image.**
+> 
+> ![gain](https://github.com/user-attachments/assets/0720391d-f936-4475-8593-ceec49eb8bf0)
+> 
+> Increasing Gain makes everything brighter.
+> 
+> Decreasing Gain makes everything darker.
+> 
+> **We recommend a field of view of 100% for the 2-4MHz convex probe. If you have the 5-10MHz micro-convex probe, please adjust this to an appropriate width for the anatomy you want to record. For recording speech, we recommend making it just wide enough to see the mandible shadow and the hyoid shadow at the same time.**
+> 
+> <details>
+>   <summary><i>(Click here for more explanation.)</i></summary>
+>   <br>If you are recording speech, you should try to change your field of view until you see both the mandible shadow and the hyoid shadow. 'Shadow' means a dark region of the image that stretches outwards from a bone in your participant. Bone absorbs ultrasound instead of reflecting it, so you cannot see bones. However, you can infer the position of bones based on the long black shadow they cast away from the probe. The mandible bone is underneath the tongue tip. The hyoid bone is at the base of the tongue at the back of the mouth. When you swallow, the hyoid moves.
+>   <br><br> 
+>   Think about your research question. What human anatomy do you want to observe during recordings? You can use the ultrasound probe in many ways. For example, although most researchers use the probe in the midsagittal, you could spin the probe round 90<sup>o</sup> to see a left-to-right slice through the tongue to observe how it grooves. 
+> </details>
