@@ -114,19 +114,19 @@ These controls affect the behavior of your ultrasound probe.
 <details><summary><img src="https://github.com/user-attachments/assets/4c1ad1ca-b1cc-4ad0-963a-419f295039bd"></summary><sup>Image Enhancement and Frame Averaging are features of the ultrasound system which are disabled intentionally in AAA. Image Enhancement slows down the sample rate significantly, which can cause loss of data. Speckle Reduction (PureView) provides image smoothing without loss of sample rate. Frame Averaging by the ultrasound system causes significant data loss. An identical feature that does not cause data loss is provided by AAA: you can find it in Ultrasonic Setup → Display Options → Filter.</sup></details>
 
 ***
-### Dynamic Range
-> **This controls the 'contrast' of the image.**
+### Probe Frequency
+> **This controls how far into the body the ultrasound can travel, and how grainy the image is.**
 > 
-> ![dynamic range](https://github.com/user-attachments/assets/fabd05a6-ef51-41e1-883b-3cbc8231bf97)
+> ![frequency](https://github.com/user-attachments/assets/260c8233-e41f-49be-8f9c-6fb359f4a7e8)
 >
-> Increasing Dynamic Range reduces 'contrast'. It lets you see smaller reflections that would otherwise be invisible.
+> Increasing Probe Frequency makes the whole image clearer and more distinct, but the image gets darker and more faded further from the probe.
 > 
-> Decreasing Dynamic Range increases 'contrast'. It hides smaller reflections so you only see the biggest reflections.
+> Decreasing Probe Frequency makes it brighter further from the probe, but the whole image becomes grainier. 
 > 
-> **We recommend that you initially set the Dynamic Range to approximately 56dB. Then, adjust both the Dynamic Range and the [Gain](#Gain) until the image looks like the [image at the top of this page](#this-brings-up-the-ultrasound-probe-settings).**
+> **We recommend that you set the Probe Frequency to 2 or 3 Mhz for adults and 4 or 5 MHz for small children. Larger participants need lower probe frequency because their vocal tracts are bigger. Small participants have smaller vocal tracts, so you can make the image clearer by increasing the probe frequency.**
 > 
 > <details>
 >   <summary><i>(Click here for more explanation.)</i></summary>
->   <br>The ultrasound probe fires out sound waves and then listens for them to come back, like how a bat or dolphin echolocates. The <a href="#Power">Power</a> controls how loud the sound waves are that the probe fires out, similar to how loud the clicks are that a bat or dolphin make. The <a href="#Gain">Gain</a> controls how loud the echoes sound in the probe's 'ear' when they come back. The Dynamic Range controls the 'hearing range' of the probe: what frequencies of sound it can hear, such as making low pitched sounds audible but not be able to hear high-pitched sounds.
+>   <br>Low frequency (and thus a longer wavelength) means that each ultrasonic pulse is longer. The ultrasound system sends out many pulses very close together. Longer pulses mean it's harder to resolve reflections that come back very close together because they overlap each other. This means that lower frequency means less radial resolution, but the angular resolution stays the same. High frequency (and thus shorter wavelength) means short pulses, which means the ultrasound system can distinguish between two bits of anatomy which are very close together.
 > </details>
 
