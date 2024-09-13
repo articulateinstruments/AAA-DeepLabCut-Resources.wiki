@@ -72,23 +72,21 @@ These controls affect the behavior of your ultrasound probe.
 > 
 > **You should set the Power as low as possible while still being able to get a viable ultrasound image for your research. If the image looks too dark you can use [Gain](#Gain) and [Dynamic Range](#Dynamic-Range) to make it brighter without increasing the Power.**
 
-<details><summary><img src="https://github.com/user-attachments/assets/0bbe9de0-5451-4a68-8cb2-fcac56bae779"></summary><sup>Using ultrasound gel makes the image look much clearer! Check that you’re using enough gel across the whole probe surface for a clear image.</sup></details>
-
 ***
 ### Gain
 > **This controls the 'brightness' of the image.**
 > 
 > ![gain](https://github.com/user-attachments/assets/0720391d-f936-4475-8593-ceec49eb8bf0)
 > 
-> Increasing Gain makes everything brighter.
+> Increasing Gain makes everything look brighter.
 > 
-> Decreasing Gain makes everything darker.
+> Decreasing Gain makes everything look darker.
 > 
-> **We recommend a field of view of 100% for the 2-4MHz convex probe. If you have the 5-10MHz micro-convex probe, please adjust this to an appropriate width for the anatomy you want to record. For recording speech, we recommend making it just wide enough to see the mandible shadow and the hyoid shadow at the same time.**
+> <details><summary><img src="https://github.com/user-attachments/assets/02b6be42-56a3-49db-86cd-9afc2b7d8666"></summary><sup>Using ultrasound gel makes the image look much brighter and clearer! Check that you’re using enough gel across the whole probe surface for a clear image.</sup></details>
+> 
+> **We recommend that you initially set the Gain to approximately 88% Then, adjust both the Gain and the [Dynamic Range](#Dynamic-Range) until the image looks like the one at the top of this page.**
 > 
 > <details>
 >   <summary><i>(Click here for more explanation.)</i></summary>
->   <br>If you are recording speech, you should try to change your field of view until you see both the mandible shadow and the hyoid shadow. 'Shadow' means a dark region of the image that stretches outwards from a bone in your participant. Bone absorbs ultrasound instead of reflecting it, so you cannot see bones. However, you can infer the position of bones based on the long black shadow they cast away from the probe. The mandible bone is underneath the tongue tip. The hyoid bone is at the base of the tongue at the back of the mouth. When you swallow, the hyoid moves.
->   <br><br> 
->   Think about your research question. What human anatomy do you want to observe during recordings? You can use the ultrasound probe in many ways. For example, although most researchers use the probe in the midsagittal, you could spin the probe round 90<sup>o</sup> to see a left-to-right slice through the tongue to observe how it grooves. 
+>   <br>The ultrasound probe fires out sound waves and then listens for them to come back, like how a bat or dolphin echolocates. The <a href="#Power">Power</a> controls how loud the sound waves are that the probe fires out, similar to how loud the clicks are that a bat or dolphin make. The Gain controls how loud the echoes sound in the probe's 'ear' when they come back. The <a href="#Dynamic-Range">Dynamic Range</a> controls the 'hearing range' of the probe: what frequencies of sound it can hear, such as making low pitched sounds audible but not be able to hear high-pitched sounds.
 > </details>
