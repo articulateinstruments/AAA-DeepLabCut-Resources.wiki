@@ -13,6 +13,16 @@ These controls affect the behavior of your ultrasound probe.
 ### Important: The settings you choose here will affect your data gathering!
 **You cannot retroactively change these settings for a recording you have already made**. It is important to choose settings which let you see everything that you want to gather data about. If you make a recording and find that it is too hard to see, then you will have to change the ultrasound settings and/or change how you use the probe with your participant, and then make the recording(s) again.
 
+### We recommend that you use the probe on yourself or a participant while you adjust these settings.
+<details>
+  <summary><i>(Click here for help with how to hold the ultrasound probe.)</i></summary>
+  <br>How you use the probe depends on what research question you want to answer. Most speech and swallowing research uses ultrasound to look at a midsaggital plane through the vocal tract (which means front-to-back and top-to-bottom, but unable to see left-to-right). To do this, hold the probe under the chin so that the curve of the probe surface follows the curve of the neck. Push the probe into the neck so that it is touching the skin. You might need to adjust how much force you use to push the probe into the neck so that you can see a good ultrasound image, but don't use too much force or it will be uncomfortable. Please try it on yourself before using it on a participant. You can move the probe around on your neck while looking at the ultrasound image on screen, and you can rotate the probe front-to-back. For a good midsagittal image, the probe should be symmetrically in the middle in the left-to-right axis. 
+<br><br>
+  You can also hold the probe in the coronal plane (which means left-to-right and top-to-bottom, but unable to see front-to-back) by spinning the probe 90<sup>o</sup> around the handle. This lets you see rolling of the tongue and left-to-right movement. 
+</details>
+
+
+
 ***
 ### Depth
 > **This is how far the ultrasound probe can 'see'. It is the maximum distance from the probe surface that data is visible.**
@@ -27,7 +37,7 @@ These controls affect the behavior of your ultrasound probe.
 > 
 > <details>
 >   <summary><i>(Click here for more explanation.)</i></summary>
->   The depth should be enough so that you can see the tongue surface when it is pushed against the palate. 80mm is large enough for the tongue to always be in view for most adult human males. However, if your participant has a lot of fat on their neck then you might need to increase this because the probe being further from the vocal tract. If possible, use the probe on your largest participant while asking them to repeat a /k/ sound and adjust the depth so that the tongue touching the palate is always visible.
+>   <br>The depth should be enough so that you can see the tongue surface when it is pushed against the palate. 80mm is large enough for the tongue to always be in view for most adult human males. However, if your participant has a lot of fat on their neck then you might need to increase this because the probe being further from the vocal tract. If possible, use the probe on your largest participant while asking them to repeat a /k/ sound and adjust the depth so that the tongue touching the palate is always visible.
 > </details>
 
 ***
@@ -44,11 +54,8 @@ These controls affect the behavior of your ultrasound probe.
 > 
 > <details>
 >   <summary><i>(Click here for more explanation.)</i></summary>
->   The depth should be enough so that you can see the tongue surface when it is pushed against the palate. 80mm is large enough for the tongue to always be in view for most adult human males. However, if your participant has a lot of fat on their neck then you might need to increase this due to the probe being further from the vocal tract. If possible, use the probe on your largest participant while asking them to repeat a /k/ sound and adjust the depth so that the tongue touching the palate is visible.
+>   <br>If you are recording speech, you should try to change your field of view until you see both the mandible shadow and the hyoid shadow. 'Shadow' means a dark region of the image that stretches outwards from a bone in your participant. Bone absorbs ultrasound instead of reflecting it, so you cannot see bones. However, you can infer the position of bones based on the long black shadow they cast away from the probe. The mandible bone is underneath the tongue tip. The hyoid bone is at the base of the tongue at the back of the mouth. When you swallow, the hyoid moves.
+>   <br><br> 
+>   Think about your research question. What human anatomy do you want to observe during recordings? You can use the ultrasound probe in many ways. For example, although most researchers use the probe in the midsagittal, you could spin the probe round 90<sup>o</sup> to see a left-to-right slice through the tongue to observe how it grooves. 
 > </details>
-
-
-   **a**. Download the latest version of AAA from http://www.articulateinstruments.com/downloads/ 
-
-   **b**. Insert the USB drive we sent you with your hardware and open it in Windows.
 
