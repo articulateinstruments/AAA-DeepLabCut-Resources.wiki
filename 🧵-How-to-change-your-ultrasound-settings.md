@@ -6,6 +6,8 @@
 
 ![Image2](https://github.com/user-attachments/assets/340e9eb8-5cd7-435a-824d-0dd26d3a17fc)
 
+##### This brings up the ultrasound probe settings.
+
 ![Image3](https://github.com/user-attachments/assets/41b8c0cd-7492-42e3-99ca-e43694197824)
 
 These controls affect the behavior of your ultrasound probe. 
