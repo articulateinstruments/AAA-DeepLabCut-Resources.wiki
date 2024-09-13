@@ -15,36 +15,36 @@ These controls affect the behavior of your ultrasound probe.
 
 ***
 ### Depth
-> This is how far the ultrasound probe can 'see'. It is the maximum distance from the probe surface that data is visible.
+> **This is how far the ultrasound probe can 'see'. It is the maximum distance from the probe surface that data is visible.**
 > 
 > ![depth](https://github.com/user-attachments/assets/e0228cfb-ecbb-408c-9219-0f66dcc4bd33)
 > 
 > Increasing depth allows anatomy further from the probe to be visible, but it slightly decreases the sample rate of recording (also known as the framerate).
 > 
-> Decreasing depth slightly increases the sample rate of recording, but means you cannot see as far into the mouth.
+> Decreasing depth slightly increases the sample rate of recording, but means you cannot see as far into the body.
 > 
-> We recommend a depth of 80mm for adult humans. If your participant is a smaller person you may need to decrease the depth, otherwise the tongue might look too small in the image.
+> **We recommend a depth of 80mm for adult humans. If your participant is a smaller person you might need to decrease the depth, otherwise the tongue might look too small in the image.**
 > 
 > <details>
->   <summary><i>(Click here for an explanation of why we recommend this.)</i></summary>
->      
+>   <summary><i>(Click here for more explanation.)</i></summary>
+>   The depth should be enough so that you can see the tongue surface when it is pushed against the palate. 80mm is large enough for the tongue to always be in view for most adult human males. However, if your participant has a lot of fat on their neck then you might need to increase this because the probe being further from the vocal tract. If possible, use the probe on your largest participant while asking them to repeat a /k/ sound and adjust the depth so that the tongue touching the palate is always visible.
 > </details>
 
 ***
 ### Field of View
-> This is how far the ultrasound probe can 'see'. It is the maximum distance from the probe surface that data is visible.
+> **This is how wide an arc the ultrasound probe can 'see' in. It is shown as a percentage of the maximum field of view that the ultrasound probe can offer.**
 > 
 > ![fov](https://github.com/user-attachments/assets/be630ba6-4dc5-4d71-a20e-41ab5619a0c7)
 > 
-> Increasing depth allows anatomy further from the probe to be visible, but it slightly decreases the sample rate of recording (also known as the framerate).
+> Increasing field of view allows more of the vocal tract to be visible at the same time, but it slightly-decreases the sample rate of recording (also known as the framerate).
 > 
-> Decreasing depth slightly increases the sample rate of recording, but means you cannot see as far into the mouth.
+> Decreasing field of view slightly-increases the sample rate of recording, but means you cannot see as much of the vocal tract at once.
 > 
-> We recommend a depth of 80mm for adult humans. If your participant is a smaller person you may need to decrease the depth, otherwise the tongue might look too small in the image.
+> **We recommend a field of view of 100% for the 2-4MHz convex probe. If you have the 5-10MHz micro-convex probe, please adjust this to an appropriate width for the anatomy you want to record. For recording speech, we recommend making it just wide enough to see the mandible shadow and the hyoid shadow at the same time.**
 > 
 > <details>
->   <summary><i>(Click here for an explanation of why we recommend this.)</i></summary>
->      
+>   <summary><i>(Click here for more explanation.)</i></summary>
+>   The depth should be enough so that you can see the tongue surface when it is pushed against the palate. 80mm is large enough for the tongue to always be in view for most adult human males. However, if your participant has a lot of fat on their neck then you might need to increase this due to the probe being further from the vocal tract. If possible, use the probe on your largest participant while asking them to repeat a /k/ sound and adjust the depth so that the tongue touching the palate is visible.
 > </details>
 
 
