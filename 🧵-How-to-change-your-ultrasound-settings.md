@@ -97,8 +97,28 @@ These controls affect the behavior of your ultrasound probe.
 ### Dynamic Range
 > **This controls the 'contrast' of the image.**
 > 
-> ![dynamic range](https://github.com/user-attachments/assets/db8fb07b-696b-4cef-a6bc-c7a1338628ca)
+> ![dynamic range](https://github.com/user-attachments/assets/fabd05a6-ef51-41e1-883b-3cbc8231bf97)
+>
+> Increasing Dynamic Range reduces 'contrast'. It lets you see smaller reflections that would otherwise be invisible.
 > 
+> Decreasing Dynamic Range increases 'contrast'. It hides smaller reflections so you only see the biggest reflections.
+> 
+> **We recommend that you initially set the Dynamic Range to approximately 56dB. Then, adjust both the Dynamic Range and the [Gain](#Gain) until the image looks like the [image at the top of this page](#this-brings-up-the-ultrasound-probe-settings).**
+> 
+> <details>
+>   <summary><i>(Click here for more explanation.)</i></summary>
+>   <br>The ultrasound probe fires out sound waves and then listens for them to come back, like how a bat or dolphin echolocates. The <a href="#Power">Power</a> controls how loud the sound waves are that the probe fires out, similar to how loud the clicks are that a bat or dolphin make. The <a href="#Gain">Gain</a> controls how loud the echoes sound in the probe's 'ear' when they come back. The Dynamic Range controls the 'hearing range' of the probe: what frequencies of sound it can hear, such as making low pitched sounds audible but not be able to hear high-pitched sounds.
+> </details>
+
+***
+<details><summary><img src="https://github.com/user-attachments/assets/4c1ad1ca-b1cc-4ad0-963a-419f295039bd"></summary><sup>Image Enhancement and Frame Averaging are features of the ultrasound system which are disabled intentionally in AAA. Image Enhancement slows down the sample rate significantly, which can cause loss of data. Speckle Reduction (PureView) provides image smoothing without loss of sample rate. Frame Averaging by the ultrasound system causes significant data loss. An identical feature that does not cause data loss is provided by AAA: you can find it in Ultrasonic Setup → Display Options → Filter.</sup></details>
+
+***
+### Dynamic Range
+> **This controls the 'contrast' of the image.**
+> 
+> ![dynamic range](https://github.com/user-attachments/assets/fabd05a6-ef51-41e1-883b-3cbc8231bf97)
+>
 > Increasing Dynamic Range reduces 'contrast'. It lets you see smaller reflections that would otherwise be invisible.
 > 
 > Decreasing Dynamic Range increases 'contrast'. It hides smaller reflections so you only see the biggest reflections.
