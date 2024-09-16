@@ -152,4 +152,4 @@ However, if you use your own hardware then we may not be able to help you if you
 
 ***
 Once your hardware is all set up, the next step is to install AAA.
-# Next: [How to install AAA..](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-Installing-Articulate-Assistant-Advanced-(AAA))
+# Next: [How to install AAA...](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-Installing-Articulate-Assistant-Advanced-(AAA))
