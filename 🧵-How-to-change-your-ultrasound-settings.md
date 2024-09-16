@@ -147,3 +147,16 @@ These controls affect the behavior of your ultrasound probe.
 >   <br>Image smoothing does not understand the anatomy inside the human body. It naively smooths everything in an image, which means it can smudge and blur important details that would help you see the anatomy inside the body. If you use this Pureview it is permanently applied to every recording you make, so you cannot remove it afterwards. We recommend that you use AAA's smoothing instead, which you can enable and disable freely on recordings you have made. This means you can use AAA's smoothing without worrying that you are hurting your recordings. To use AAA's smoothing, you can enable it using the "Display Options & Live Tracker" dialog. Please disable Pureview if you want to record data.
 > </details>
 
+***
+### Focus Depth
+> **This controls which distance from the probe looks clearest in the image.**
+> 
+> ![focus](https://github.com/user-attachments/assets/7b94c462-1088-4017-a12d-b27a7f0fe608)
+>
+> Increasing Focus Depth makes the parts of the image further from the probe look clearer.
+> 
+> Decreasing Focus Depth makes the parts of the image closer to the probe look clearer.
+> 
+> **We recommend that you use a Focus Depth that is 10mm less than your [Depth](#depth).**
+
+
