@@ -246,7 +246,14 @@
 
    ![Image12](https://github.com/user-attachments/assets/e92576d6-caea-4506-bcc5-89db1d6a7725)
 
-   _If you don't run Echo Wave before running AAA then you won't see any ultrasound image in AAA!_   
+   Wait for Echo Wave II to start. You should see a live image from your ultrasound system.
+
+   If you don't see an ultrasound image, please [check that your hardware is correctly set up](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-How-to-set-up-your-hardware-correctly). 
+
+   If you still don't see an ultrasound image, please [email us](https://www.articulateinstruments.com/contact-us/) and we will help you.
+
+   <details><summary><img src="https://github.com/user-attachments/assets/72360fd7-b885-458c-9368-3b8acd4ae052"></summary><sup>If you don’t run Echo Wave II before running AAA then you won’t see any ultrasound image in AAA!</sup></details>
+
 
 ***
 4. **Close Echo Wave II**.
