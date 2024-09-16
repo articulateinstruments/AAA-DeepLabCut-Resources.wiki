@@ -285,3 +285,7 @@ Your USB Licence Key is valuable! Don’t lose it! Keep it safe when you’re no
 ></summary><sup>
 If Windows asks you for drivers for a new device, this is likely because you put in the USB Licence Key before the installation was done. Just remove the USB Licence Key, then install AAA, then restart your computer.
 </sup></details>
+
+***
+Once AAA is installed, the next step is to set up your ultrasound settings.
+# Next: [How to set up your ultrasound settings...](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-How-to-change-your-ultrasound-settings)
