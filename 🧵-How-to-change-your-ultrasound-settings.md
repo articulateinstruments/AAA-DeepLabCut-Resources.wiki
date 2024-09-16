@@ -119,9 +119,9 @@ These controls affect the behavior of your ultrasound probe.
 > 
 > ![frequency](https://github.com/user-attachments/assets/260c8233-e41f-49be-8f9c-6fb359f4a7e8)
 >
-> Increasing Probe Frequency makes the whole image clearer and more distinct, but the image gets darker and more faded further from the probe.
+> Increasing Probe Frequency lets you see more clear detail in the top/bottom axis (radial resolution) of the image, but the image gets darker and more faded further from the probe.
 > 
-> Decreasing Probe Frequency makes it brighter further from the probe, but the whole image becomes grainier. 
+> Decreasing Probe Frequency makes it brighter further from the probe, but the image becomes grainier in the top/bottom axis of the image. 
 > 
 > **We recommend that you set the Probe Frequency to 2 or 3 Mhz for adults and 4 or 5 MHz for small children. Larger participants need lower probe frequency because their vocal tracts are bigger. Small participants have smaller vocal tracts, so you can make the image clearer by increasing the probe frequency.**
 > 
@@ -131,7 +131,7 @@ These controls affect the behavior of your ultrasound probe.
 > </details>
 
 ***
-### Image Enhancement (Pureview)
+### Pureview
 > **This smooths the image to remove noise, but it hides details that could be important.**
 > 
 > ![pureview](https://github.com/user-attachments/assets/602b3f11-9dfc-427b-baeb-965dc5644d87)
@@ -159,4 +159,20 @@ These controls affect the behavior of your ultrasound probe.
 > 
 > **We recommend that you use a Focus Depth that is 10mm less than your [Depth](#depth).**
 
+***
+### Line Density
+> **This controls how many fan-lines the probe sends out sound waves on and listens for reflections on.**
+> 
+> ![density](https://github.com/user-attachments/assets/b09bb811-7469-4fc9-8b68-6f46f19e065d)
+>
+> Increasing Line Density lets you see more clear detail in the left/right axis (angular resolution) of the image, but greatly reduces the sample rate (framerate).
+> 
+> Decreasing Line Density greatly increases the sample rate, but makes the image look grainier in the left/right axis of the image. 
+> 
+> **We recommend setting Line Density to low. This is because a high sample rate is very important to record data on fast tongue movements, but it's still quite easy to determine the shape and position of the tongue surface even on a low Line Density.**
+> 
+> <details>
+>   <summary><i>(Click here for more explanation.)</i></summary>
+>   <br>Increasing the Line Density by one step doubles its angular resolution compared to the previous step: 1x → 2x → 4x → 8x. The ultrasound probe can send out sound waves at many different angles fanning out from the probe surface. Each time it sends out sound waves on a fan line it has to wait for the reflections to come back before it can start again on a different fan line. When using low Line Density the ultrasound probe only records a fraction of these possible fan-lines. Although this means that it can't observe as much angular detail, it is able to send out new sound waves on the fan lines again much sooner: this means that it has a much higher sample rate (framerate) when Line Density is low.
+> </details>
 
