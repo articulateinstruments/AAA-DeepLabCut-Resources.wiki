@@ -27,7 +27,7 @@ These controls affect the behavior of your ultrasound probe.
 
 ***
 ### Depth
-> **This is how far the ultrasound probe can 'see'. It is the maximum distance from the probe surface that data is visible.**
+> **This is how far the ultrasound probe can 'see'. It is the largest distance from the probe surface that data is visible.**
 > 
 > ![depth](https://github.com/user-attachments/assets/e0228cfb-ecbb-408c-9219-0f66dcc4bd33)
 > 
