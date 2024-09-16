@@ -176,3 +176,23 @@ These controls affect the behavior of your ultrasound probe.
 >   <br>Increasing the Line Density by one step doubles its angular resolution compared to the previous step: 1x → 2x → 4x → 8x.<br><br>The ultrasound probe can send out sound waves at many different angles fanning out from the probe surface. Each time it sends out sound waves on a fan line it has to wait for the reflections to come back before it can start again on a different fan line. When using low Line Density the ultrasound probe only records a fraction of these possible fan-lines. Although this means that it can't observe as much angular detail, it is able to send out new sound waves on the fan lines again much sooner: this means that it has a much higher sample rate (framerate) when Line Density is low.
 > </details>
 
+***
+### Delay Acquisition _("Delay Acq.")_
+> <details>
+>   <summary><img src="https://github.com/user-attachments/assets/3f42d4ac-8a47-47a6-960e-ce5677d54825"></summary>
+>   <sup>The “Delay Acq.” (Delay Acquisition) controls are for synchronisation. They don’t affect how your ultrasound image looks and they don’t affect the sample rate (framerate).</sup>
+> </details>
+>
+> When you start to record ultrasound in AAA, you can optionally wait until after the audio recording has started to then start ultrasound recording. This is because if you have are recording lip video then synchronizing video requires a delay. The `Delay acq.` checkbox controls whether AAA should wait before starting to record ultrasound so it doesn't interfere with video synchronization. 
+> 
+> If the checkbox is ticked then AAA will wait before starting to record ultrasound.
+> 
+> The number is how many milliseconds AAA will wait before starting to record ultrasound, if the checkbox is ticked.
+> 
+> **If you are using a lip video camera then you should tick the box, and set the number to 1000 milliseconds. If you are not using a lip video camera then you can untick the box to make the ultrasound start recording immediately when you click 'Record'.**
+> 
+> <details>
+>   <summary><i>(Click here for more explanation.)</i></summary>
+>   <br>If you are recording ultrasound and/or video then these kinds of data need to be synchronized with the audio. We synchronize data using the 2nd audio channel by broadcasting electronic signals ("sync signals") onto it from the PStretch and the SyncBrightUp. If you are recording both ultrasound and video then it is important that the sync signals aren't sent at the same time or else they will interfere. To do this, these Delay Acquisition controls let you delay the start of ultrasound recording so its sync signals begin after the sync signal from the video has been successfully broadcast. 
+> </details>
+
