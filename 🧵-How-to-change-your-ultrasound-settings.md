@@ -183,13 +183,13 @@ These controls affect the behavior of your ultrasound probe.
 >   <sup>The “Delay Acq.” (Delay Acquisition) controls are for synchronisation. They don’t affect how your ultrasound image looks and they don’t affect the sample rate (framerate).</sup>
 > </details>
 >
-> When you start to record ultrasound in AAA, you can optionally wait until after the audio recording has started to then start ultrasound recording. This is because if you have are recording lip video then synchronizing video requires a delay. The `Delay acq.` checkbox controls whether AAA should wait before starting to record ultrasound so it doesn't interfere with video synchronization. 
+> **If you are using a lip video camera then you should tick the box, and set the number to 1000 milliseconds. If you are not using a lip video camera then you can untick the box to make the ultrasound start recording immediately when you click 'Record'.**
+> 
+> If you are recording lip video and ultrasound at the same time then the ultrasound must wait before starting. This is so that the video and the ultrasound can both synchronize with the audio correctly. The `Delay acq.` checkbox controls whether AAA should wait before starting to record ultrasound so it doesn't interfere with video synchronization. 
 > 
 > If the checkbox is ticked then AAA will wait before starting to record ultrasound.
 > 
 > The number is how many milliseconds AAA will wait before starting to record ultrasound, if the checkbox is ticked.
-> 
-> **If you are using a lip video camera then you should tick the box, and set the number to 1000 milliseconds. If you are not using a lip video camera then you can untick the box to make the ultrasound start recording immediately when you click 'Record'.**
 > 
 > <details>
 >   <summary><i>(Click here for more explanation.)</i></summary>
