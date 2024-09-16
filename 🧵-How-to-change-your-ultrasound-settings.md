@@ -196,3 +196,6 @@ These controls affect the behavior of your ultrasound probe.
 >   <br>If you are recording ultrasound and/or video then these kinds of data need to be synchronized with the audio. We synchronize data using the 2nd audio channel by broadcasting electronic signals ("sync signals") onto it from the PStretch and the SyncBrightUp. If you are recording both ultrasound and video then it is important that the sync signals aren't sent at the same time or else they will interfere. To do this, these Delay Acquisition controls let you delay the start of ultrasound recording so its sync signals begin after the sync signal from the video has been successfully broadcast. 
 > </details>
 
+***
+If you have changed the settings, you should make a test recording to check that they work correctly for you.
+# Next: [How to make a recording in AAA...](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-How-to-record-data)
