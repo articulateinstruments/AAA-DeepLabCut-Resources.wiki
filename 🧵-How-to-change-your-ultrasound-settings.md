@@ -130,3 +130,20 @@ These controls affect the behavior of your ultrasound probe.
 >   <br>Frequency affects how long the sound waves are that come out of the probe. When sound waves travel through the body, they make the body vibrate. High frequency makes the body vibrate more, which causes the sound wave to lose energy as it turns into heat. This means that high frequency causes the waves to fade more quickly.<br><br>The ultrasound system sends out many pulses very close together. If the pulses are long then they can overlap each other if they are too close together. This means when two bits of anatomy in the vocal tract are very close together, a low frequency will cause them to blur together into one reflection. In other words, a lower frequency means less radial resolution, but the angular resolution stays the same. 
 > </details>
 
+***
+### Image Enhancement (Pureview)
+> **This smooths the image to remove noise, but it hides details that could be important.**
+> 
+> ![pureview](https://github.com/user-attachments/assets/602b3f11-9dfc-427b-baeb-965dc5644d87)
+>
+> Enabling Pureview makes the image less noisy, but hides details that could be important.
+> 
+> Disabling Pureview lets you see details in the image, but it looks noisier.
+> 
+> **We recommend that you disable Pureview so it is `OFF`. This lets you record important details. If you make a recording without smoothing then you can safely smooth it afterwards using AAA, which has a different kind of smoothing that protects your data.**
+> 
+> <details>
+>   <summary><i>(Click here for more explanation.)</i></summary>
+>   <br>Image smoothing does not understand the anatomy inside the human body. It naively smooths everything in an image, which means it can smudge and blur important details that would help you see the anatomy inside the body. If you use this Pureview it is permanently applied to every recording you make, so you cannot remove it afterwards. We recommend that you use AAA's smoothing instead, which you can enable and disable freely on recordings you have made. This means you can use AAA's smoothing without worrying that you are hurting your recordings. To use AAA's smoothing, you can enable it using the "Display Options & Live Tracker" dialog. Please disable Pureview if you want to record data.
+> </details>
+
