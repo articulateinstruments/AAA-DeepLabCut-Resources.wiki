@@ -31,9 +31,9 @@ These controls affect the behavior of your ultrasound probe.
 > 
 > ![depth](https://github.com/user-attachments/assets/e0228cfb-ecbb-408c-9219-0f66dcc4bd33)
 > 
-> Increasing depth allows anatomy further from the probe to be visible, but it slightly decreases the sample rate of recording (also known as the framerate).
+> Increasing depth allows anatomy further from the probe to be visible, but it decreases the sample rate of recording (also known as the framerate) slightly.
 > 
-> Decreasing depth slightly increases the sample rate of recording, but means you cannot see as far into the body.
+> Decreasing depth increases the sample rate of recording slightly, but means you cannot see as far into the body.
 > 
 > **We recommend a depth of 80mm for adult humans. If your participant is a smaller person you might need to decrease the depth, otherwise the tongue might look too small in the image.**
 > 
@@ -48,9 +48,9 @@ These controls affect the behavior of your ultrasound probe.
 > 
 > ![fov](https://github.com/user-attachments/assets/be630ba6-4dc5-4d71-a20e-41ab5619a0c7)
 > 
-> Increasing field of view allows more of the vocal tract to be visible at the same time, but it slightly-decreases the sample rate of recording (also known as the framerate).
+> Increasing field of view allows more of the vocal tract to be visible at the same time, but it decreases the sample rate of recording (also known as the framerate) slightly.
 > 
-> Decreasing field of view slightly-increases the sample rate of recording, but means you cannot see as much of the vocal tract at once.
+> Decreasing field of view increases the sample rate of recording slightly, but means you cannot see as much of the vocal tract at once.
 > 
 > **We recommend a field of view of 100% for the 2-4MHz convex probe. If you have the 5-10MHz micro-convex probe, please adjust this to an appropriate width for the anatomy you want to record. For recording speech, we recommend making it just wide enough to see the mandible shadow and the hyoid shadow at the same time.**
 > 
