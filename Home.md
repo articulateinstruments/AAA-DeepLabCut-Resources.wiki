@@ -13,7 +13,7 @@ Please click on any of the images below to begin.
 
 
 ---
-### If you want help with something that's not yet covered in this Wiki, please contact us by email, or have a look at our existing tutorial and help YouTube videos which are [available here](https://www.youtube.com/channel/UCENAa96efGbUDjsiGaQ9PqQ/videos?view=0&sort=p&flow=grid).
+### If you want help with something that's not yet covered in this Wiki, please [contact us by email](https://www.articulateinstruments.com/contact-us/), or have a look at our existing tutorial and help YouTube videos which are [available here](https://www.youtube.com/channel/UCENAa96efGbUDjsiGaQ9PqQ/videos?view=0&sort=p&flow=grid).
 This Wiki will have more tutorials and information added to it over time. The priority will be adding help for the most common challenges and misunderstandings that users have. If there's a particular topic you want covered, please let us know.
 
 ![Image showing an example of data analysis](Pages/splash_screen.png)
