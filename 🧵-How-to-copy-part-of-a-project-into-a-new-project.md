@@ -66,3 +66,5 @@ To do this, please follow these steps:
 
 8. Finish by clicking ![Create New](https://github.com/user-attachments/assets/0d386a3e-371b-4eb7-8407-c19cacf7e50d) _(if you are creating a new copy)_ or ![Update](https://github.com/user-attachments/assets/ae551d7f-99dc-46a5-ba0c-567a7c30a980) _(if you're merging data into an existing project)_.
 
+   ![Create New and Update](https://github.com/user-attachments/assets/e929174e-4821-4904-880e-942a3288f3cf)
+
