@@ -53,6 +53,7 @@ To do this, please follow these steps:
    ![Select Clients](https://github.com/user-attachments/assets/f1bb8169-f81c-4158-ab94-af23a3f21d10)
    [![Animation showing clients and a subset of recordings being selected](Pages/Create-Copy-Project/createCopyProject_clientSelect_small.gif)](Pages/Create-Copy-Project/createCopyProject_clientSelect_large.gif)
 
+   <details><summary><img src="https://github.com/user-attachments/assets/bfa340f1-1735-4b91-8b53-56c3d5790005"></summary><sup>If you want to copy selected recordings from several clients or sessions then you need to repeat the process for every session, each time amending to the same target project.</sup></details>
 
 ---
 
