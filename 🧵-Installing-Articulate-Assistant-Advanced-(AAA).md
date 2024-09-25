@@ -16,7 +16,7 @@
 
    ![image](https://github.com/user-attachments/assets/ca8751e5-4510-4af0-8d6a-db8578b6835f)
 
-   [You need Windows administrator privileges](https://support.microsoft.com/search/results?query=run+as+administrator&isEnrichedQuery=true); you may need to ask for help from your IT services if it’s not your own computer.
+   [You need Windows administrator privileges](https://support.microsoft.com/search/results?query=administrator+privileges&isEnrichedQuery=true); you may need to ask for help from your IT services if it’s not your own computer.
 
 
 
