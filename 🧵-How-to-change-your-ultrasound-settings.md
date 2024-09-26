@@ -12,6 +12,8 @@
 
 These controls affect the behavior of your ultrasound probe. 
 
+<details><summary><img src="https://github.com/user-attachments/assets/536ee0c0-c517-443d-93e9-b70be907a0eb"></summary><sup>If you see a black rectangle containing a white rectangle, then you don't have an ultrasound probe connected! Please connect an ultrasound probe and make sure it is correctly powered. If you do have an ultrasound probe connected and you see this, please close AAA and then use your Windows Start Menu to run Echo Wave II. If you don’t see an ultrasound image in Echo Wave II, please check that your hardware is correctly set up using the guides on this wiki. If you do see an ultrasound image in Echo Wave II, then close Echo Wave II and run AAA again.</sup></details>
+
 ### Important: The settings you choose here will affect your data gathering!
 **You cannot retroactively change these settings for a recording you have already made**. It is important to choose settings which let you see everything that you want to gather data about. If you make a recording and find that it is too hard to see, then you will have to change the ultrasound settings and/or change how you use the probe with your participant, and then make the recording(s) again.
 
