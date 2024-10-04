@@ -45,8 +45,6 @@ Creating a new project
 ----------------------
 AAA always starts in a demonstration project. It is not possible to record or import data into a demonstration project. A new project must be created (or a previously created project must be opened).
 
-Example
-
 Alice is just starting her new research, so she wants to create a AAA project for it. She uses the menu at the top to select `File` → `Create/Copy Project` and then fills in the project details and the details of her participants. When she creates the project it is empty and contains no prompts. In AAA you _must_ have a prompt to record. To create some prompts, Alice right-clicks the empty prompts-list and selects `Edit` → `Edit Prompt List...`. This process is shown below.
 
 [![Animation showing creating a project and creating a prompt](Pages/Basics-of-Recording-and-Analysis/create_project.gif)](Pages/Basics-of-Recording-and-Analysis/create_project.gif)
