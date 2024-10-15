@@ -102,7 +102,7 @@ You can also make an Analysis Value that uses `x co-ord` to measure the movement
 ## Where does a spline (eg. the tongue surface) cross an ultrasound scanline?
 The best way to do this is to use the same approach as in the first method [described above](#where-does-a-spline-eg-the-tongue-surface-cross-a-fiducial-line), and place the fiducial so that one end of it is at the probe origin and the other end is at the far side of the ultrasound image. This most closely emulates M-mode based analysis of how the tongue surface moves along a single ultrasound scanline.
 
-There is another way to achieve this, but **the method below is not recommended if you are using 2D splines** (such as DeepLabCut splines) because it cannot correctly measure retroflex tongue movements. If you still want to do it anyway, then instructions are as follows:
+There is another way to achieve this, but **the method below is not recommended if you are using 2D splines** (such as DeepLabCut splines) because it is more difficult to do and cannot correctly measure retroflex tongue movements. If you still want to do it anyway, then instructions are as follows:
 * Right-click on the ultrasound image and open the `Edit Splines` dialog.
 * Click on the `Batch` tab at the top, then click on the `Change Splines` sub-tab below it.
 * On the left, use the checkboxes to tick the spline you want to measure, for example the `DLC_Tongue` spline is the DeepLabCut tongue surface spline.
