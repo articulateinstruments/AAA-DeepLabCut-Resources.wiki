@@ -102,7 +102,7 @@ You can also make an Analysis Value that uses `x co-ord` to measure the movement
 ## Where does a spline (eg. the tongue surface) cross an ultrasound scanline?
 The best way to do this is to use the same approach as in the first method [described above](#where-does-a-spline-eg-the-tongue-surface-cross-a-fiducial-line), and place the fiducial so that one end of it is at the probe origin and the other end is at the far side of the ultrasound image. This most closely emulates M-mode based analysis of how the tongue surface moves along a single ultrasound scanline.
 
-There is another way to achieve this, but is not recommended if you are using 2D splines (such as DeepLabCut splines) because it discards important spline data. If you still want to do it anyway, then instructions are as follows:
+There is another way to achieve this, but **the method below is not recommended if you are using 2D splines** (such as DeepLabCut splines) because it cannot correctly measure retroflex tongue movements. If you still want to do it anyway, then instructions are as follows:
 * Right-click on the ultrasound image and open the `Edit Splines` dialog.
 * Click on the `Batch` tab at the top, then click on the `Change Splines` sub-tab below it.
 * On the left, use the checkboxes to tick the spline you want to measure, for example the `DLC_Tongue` spline is the DeepLabCut tongue surface spline.
@@ -110,7 +110,20 @@ There is another way to achieve this, but is not recommended if you are using 2D
 
 ![image](https://github.com/user-attachments/assets/8d3b76d3-16c2-47f1-9470-7194fe1eef0d)
 
+* Then, click the `Change all` button. This creates a new spline that's a copy of your current spline with the suffix `_Fan` added to its name. This leaves your previous spline unchanged so your data is safe.<br>For example, if you were using the `DLC_Tongue` spline then the new copy is called `DLC_Tongue_Fan`.
+* Click `Save and Close`.
 
+The new spline is a [Fan Spline](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-Basics-of-Recording%2C-Analysis-and-Data-Export#splining-data) instead of a [2D Spline](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-Basics-of-Recording%2C-Analysis-and-Data-Export#splining-data). The ultrasound image is made up of 42 scan-lines, and a Fan Spline spans all 42 of them. For each scan-line, the Fan Spline has a knot which is positioned at a certain distance along the scan-line. The image below shows the positioning of the 42 knots for the converted `DLC_Tongue` in this example.
+
+![image](https://github.com/user-attachments/assets/c5d98bd8-5fdc-4a34-9150-68ea4bc4e115)
+
+Next, create an **Analysis Value** in the same way as is done in the first method [described above](#where-does-a-spline-eg-the-tongue-surface-cross-a-fiducial-line). 
+* Set the `Spline A` to the `_Fan` version of the spline you want to measure. In this example that would be `DLC_Tongue_Fan`.
+* Set `Fan N` to the N<sup>th</sup> scan-line of the 42 scan-lines in the ultrasound image. This is like choosing which scan-line in ultrasound M-Mode you want to measure. By default, the scan-line 0 is the leftmost, and scan-line 41 is the rightmost. You can define the fan and its orientation by right-clicking the ultrasound image and selecting `Fan Setups...`
+
+![image](https://github.com/user-attachments/assets/f99da0f1-301e-4100-9100-7cccac832c2d)
+
+![image](https://github.com/user-attachments/assets/46e51ca6-9240-4929-ab50-2b04a1aae81f)
 
 ## Troubleshooting
 
