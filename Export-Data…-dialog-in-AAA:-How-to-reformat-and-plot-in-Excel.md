@@ -83,7 +83,7 @@ Then click and drag the surrounding box using the little square in the bottom
 right corner of the cell, to extend the formula over the entire range of 22 rows
 and N columns
 
-![1e7d5ecf1f2cccfdc838bb766882e21f](https://github.com/user-attachments/assets/05252d49-7d83-4fbc-b2df-5ce1c0f9577f)
+![23e7697f87c0527d2ed9049bb8abbfbf](https://github.com/user-attachments/assets/b389c554-1f91-404d-aa82-43dad36a7348)
 
 Step 4 Plot the Tongue curve
 
