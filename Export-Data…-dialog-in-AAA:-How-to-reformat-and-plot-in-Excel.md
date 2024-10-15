@@ -94,8 +94,8 @@ scatter charts” Then sect the line option and the options shown below
 
 This should provide a plot as below
 
-![f298ba2b4ad8537bd9453b4c8e5266ae](https://github.com/user-attachments/assets/b8cb04a1-8aee-4cfb-8f74-75986802b965)
+![35c21d1f88110bb98866f706da30177b](https://github.com/user-attachments/assets/d08c13a7-2cbb-4372-897e-0c56e0a16427)
 
 Select the Legend and delete
 
-![751ebf83820f1662bdc02113c4b055f5](https://github.com/user-attachments/assets/b108986b-d6fb-4244-905b-839cf908f984)
+![8c75a060535bbd8b74e663348ad84969](https://github.com/user-attachments/assets/43ed231e-ad85-4ebf-a93f-925ded8f52a1)
