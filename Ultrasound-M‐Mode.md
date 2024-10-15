@@ -36,9 +36,16 @@ You can click and drag the points at each end of the **Fiducial** to move it. Pl
 
 ![PSP Export](https://github.com/user-attachments/assets/310ee561-7999-4f40-ac65-0d0c3e6c4654)
 
-The [Analysis Values](https://github.com/search?q=org%3Aarticulateinstruments+Analysis+Value&type=wikis) dialog shows a list of existing Analyses on the left, and a set of buttons to create new Analyses on the right.<br>For this tutorial, please click the `Spline` button on the right to create a new Spline based Analysis.
+The [Analysis Values](https://github.com/search?q=org%3Aarticulateinstruments+Analysis+Value&type=wikis) dialog shows a list of existing Analyses on the left, and a set of buttons to create new Analyses on the right.<br>For this tutorial, please click the `Spline` button on the right to create a new Spline based Analysis. The name you choose for it is important because you will refer back to this name later, so please choose an informative name. In this example, let's call it `Palate_Distance`
 
 ![image](https://github.com/user-attachments/assets/21c15d17-0ca3-4994-a0b5-dbdb46ffa9cf)
+
+Use the controls in the centre of the **Analysis Values** dialog to specify what kind of analysis you want to perform. For this analysis, please choose the following:
+* `2D Spline` tab because we're working with [2D splines](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-Basics-of-Recording,-Analysis-and-Data-Export#splining-data) (which includes all DeepLabCut splines).
+* `Pos A` analysis, which measures where a spline intersects with a **Fiducial**.
+* Now use the `Spline A` and `Fiducial N` drop-down boxes to choose your tongue surface spline (`DLC_Tongue` if you used DeepLabCut) and the **Fiducial** you just created.
+
+![image](https://github.com/user-attachments/assets/3f60a242-d2e5-4df5-868b-e28ab894f829)
 
 
 ## Where does a spline (eg. the tongue surface) cross an ultrasound scanline?
