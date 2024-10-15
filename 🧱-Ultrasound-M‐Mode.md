@@ -78,6 +78,8 @@ Fiducials have a dotted line that comes out from the 1<sup>st</sup> point perpen
 
 ![image](https://github.com/user-attachments/assets/b7e22b6f-0c0b-4f7b-8f4c-85f57357711c)
 
+You can move the points of the fiducial to rotate this coordinate space as well, which is useful if you don't want the x and y axes to be in-line with the x and y axes of the screen.
+
 Moving the 2 points of the fiducial closer together or further apart adjusts the scale of this coordinate space. The distance from the 1<sup>st</sup> point of the fiducial to the far ends of its x-axis and y-axis will be 1.0 for the purposes of analysis.
 
 In this example, let's suppose that we want to measure the vertical movement of the tongue tip. Because of this, let's place the fiducial horizontally so the dotted y-axis is vertical, as shown in the image above. We can adjust how far the 2<sup>nd</sup> fiducial point is from the 1<sup>st</sup> point so that the movement of the tongue tip will move within the area of the coordinate space we have created.
