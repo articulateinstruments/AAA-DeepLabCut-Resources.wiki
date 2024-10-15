@@ -161,7 +161,7 @@ Splining: 2D Splines
 --------------------
 In AAA you can automatically fit 2D splines using powerful external tools. AAA natively supports DeepLabCut, a free open-source state-of-the-art machine learning tool, which can automatically fit splines using DeepLabCut entirely within AAA.
 
-### 🡒 [A simple tutorial on how to use DeepLabCut in AAA can be found here](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources#readme) 🡐
+### 🡒 [A simple tutorial on how to use DeepLabCut in AAA can be found here](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources#using-deeplabcut-in-aaa) 🡐
 
 You can also fit 2D splines using any other external tool of your choice and easily [[import them into your AAA project|Import Data]].
 
