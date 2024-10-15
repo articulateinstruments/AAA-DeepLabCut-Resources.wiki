@@ -36,6 +36,11 @@ You can click and drag the points at each end of the **Fiducial** to move it. Pl
 
 ![PSP Export](https://github.com/user-attachments/assets/310ee561-7999-4f40-ac65-0d0c3e6c4654)
 
+The Analysis Values window 
+
+![image](https://github.com/user-attachments/assets/21c15d17-0ca3-4994-a0b5-dbdb46ffa9cf)
+
+
 ## Where does a spline (eg. the tongue surface) cross an ultrasound scanline?
 
 ## How does a spline point (eg. the tongue tip) move within an arbitrary axis?
