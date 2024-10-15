@@ -4,8 +4,8 @@ AAA provides many tools to perform analysis along a single scan line, even thoug
 
 When you have a spline that follows the anatomy you want to measure, then there are 3 main approaches to emulate M-mode type analysis:
 * [Where does the spline (eg. the tongue surface) **cross a fiducial line?**](#where-does-a-spline-eg-the-tongue-surface-cross-a-fiducial-line)
-* [Where does the spline (eg. the tongue surface) **cross an ultrasound scanline?**](#where-does-a-spline-eg-the-tongue-surface-cross-an-ultrasound-scanline)
 * [How does a spline point (eg. the tongue tip) **move within an arbitrary axis?**](#how-does-a-spline-point-eg-the-tongue-tip-move-within-an-arbitrary-axis)
+* [Where does the spline (eg. the tongue surface) **cross an ultrasound scanline?**](#where-does-a-spline-eg-the-tongue-surface-cross-an-ultrasound-scanline)
 
 For these examples, we will investigate the tongue tip touching the palate. We can begin with a recording for which we have used DeepLabCut to spline the tongue surface. 
 
@@ -67,7 +67,39 @@ Please note, however, that if you are using a **Maths** Analysis Value then if y
 
 If you want to change the colours of your Analysis Values or smooth them, please [read the Basics of Analysis tutorial](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-Basics-of-Recording%2C-Analysis-and-Data-Export#analysing-and-measuring-data-using-analysis-values).
 
+## How does a spline point (eg. the tongue tip) move within an arbitrary axis?
+This is very similar to the approach [described above](#where-does-a-spline-eg-the-tongue-surface-cross-a-fiducial-line), but uses a different type of Analysis Value.
+
+Please perform the steps in the approach [described above](#where-does-a-spline-eg-the-tongue-surface-cross-a-fiducial-line), but when placing the Fiducial we will instead be using it as a set of axes used as the reference frame for our analysis. 
+
+![image](https://github.com/user-attachments/assets/1f4b0ff2-5e57-4c17-8111-965ff6e52cc3)
+
+Fiducials have a dotted line that comes out from the 1<sup>st</sup> point perpendicular to the fiducial. This dotted line represents a y-axis line, and the solid line of the fiducial represents an x-axis.<br>Consider it like a graph, and consider how the point you want to measure will move within this coordinate space.
+
+![image](https://github.com/user-attachments/assets/b7e22b6f-0c0b-4f7b-8f4c-85f57357711c)
+
+Moving the 2 points of the fiducial closer together or further apart adjusts the scale of this coordinate space. The distance from the 1<sup>st</sup> point of the fiducial to the far ends of its x-axis and y-axis will be 1.0 for the purposes of analysis.
+
+In this example, let's suppose that we want to measure the vertical movement of the tongue tip. Because of this, let's place the fiducial horizontally so the dotted y-axis is vertical, as shown in the image above. We can adjust how far the 2<sup>nd</sup> fiducial point is from the 1<sup>st</sup> point so that the movement of the tongue tip will move within the area of the coordinate space we have created.
+
+**Next**, when we create the **Analysis Value** we make a `Spline` analysis value that a `2D Spline` `y co-ord` analysis.
+
+![image](https://github.com/user-attachments/assets/df367b7f-8805-4a11-8d4b-7dd6cf92a05f)
+
+This analysis measures how a single point moves within the 2D area defined by the Fiducial. 
+* Set `Spline A` to the spline you want to measure, for example `DLC_Tongue` for the DeepLabCut splined tongue surface.
+* Set `Knot A` to the index of the knot you want to measure the movement of. The `DLC_Tongue` spline has 11 knots in it, which begins at index 0 for the most posterior knot at the vallecula, through to index 10 for the tongue tip. 
+* Set `Fiducial N` to the fiducial which you want to define the coordinate space. 
+
+
+
+![image](https://github.com/user-attachments/assets/305c31f3-6d50-4718-b2c2-0983a93081a4)
+
 ## Where does a spline (eg. the tongue surface) cross an ultrasound scanline?
 
-## How does a spline point (eg. the tongue tip) move within an arbitrary axis?
+## Troubleshooting
 
+If the your **Analysis Value Chart** is showing a flat line with an apparently zero value throughout, try the following:
+* Use the menu at the top of AAA to select `Options`→`Analysis Values...`→`Re-Calc Current Recording`. 
+* Right-click the **Analysis Value Chart** and select `Zoom`→`Zoom each to fit`.
+* Open the Analysis Value dialog using the menu at the top of AAA to select `Options`→`Analysis Values...`→`Edit...`, and then check all the names of the splines and fiducials you have specified in each Analysis Value. Check that their spelling is correct and they have the correct number of spaces in the names (eg. `Fid1` and `Fid 1` are different).
