@@ -93,6 +93,8 @@ This analysis measures how a single point moves within the 2D area defined by th
 * Set `Knot A` to the index of the knot you want to measure the movement of. The `DLC_Tongue` spline has 11 knots in it, which begins at index 0 for the most posterior knot at the vallecula, through to index 10 for the tongue tip. 
 * Set `Fiducial N` to the fiducial which you want to define the coordinate space. 
 
+In the resulting graph, a high value means the spline knot is positioned high in the coordinate space's y-axis. A low value means the knot is positioned low in the coordinate space.
+
 ![image](https://github.com/user-attachments/assets/7b1a8bdf-3b31-4c6e-8c8f-2e1e303dd276)
 
 You can also make an Analysis Value that uses `x co-ord` to measure the movement of the point within the x-axis of the coordinates defined by a fiducial.
