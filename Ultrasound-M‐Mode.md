@@ -63,7 +63,9 @@ If you want to change the fiducial position, you can do this just by opening the
 
 Please note, however, that if you are using a **Maths** Analysis Value then if you change anything such as a fiducial position you will need to use the menu at the top of AAA to select `Options`→`Analysis Values`→`Re-Calc Current Recording`.
 
+![animation7](https://github.com/user-attachments/assets/1bf63640-a67b-4480-95fb-cf338b4dafb0)
 
+If you want to change the colours of your Analysis Values or smooth them, please [read the Basics of Analysis tutorial](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-Basics-of-Recording%2C-Analysis-and-Data-Export#analysing-and-measuring-data-using-analysis-values).
 
 ## Where does a spline (eg. the tongue surface) cross an ultrasound scanline?
 
