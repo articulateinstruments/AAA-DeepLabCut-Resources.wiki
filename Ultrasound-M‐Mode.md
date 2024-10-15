@@ -12,25 +12,29 @@ For these examples, we will investigate the tongue tip touching the palate. We c
 ![PSP Export](https://github.com/user-attachments/assets/1ef90da3-bcac-4f66-87d0-7c0f7a110d8a)
 
 ## Where does a spline (eg. the tongue surface) cross a fiducial line?
-First, create a Fiducial Spline. 
+First, create a **Fiducial** Spline. 
 
-You can do this from the Edit Splines dialog, which you can open by right-clicking on the ultrasound image and selecting `Edit Splines`.
+You can do this from the **Edit Splines** dialog, which you can open by right-clicking on the ultrasound image and selecting `Edit Splines`.
 
 ![PSP Export](https://github.com/user-attachments/assets/bfabe578-64ee-4852-b561-f4e642b9aae9)
 
-Then, click on `New Spline` and choose to create a Fiducial.
+Then, click on `New Spline` and choose to create a **Fiducial**.
 
 ![PSP Export](https://github.com/user-attachments/assets/89d6c34a-0f17-4010-af67-3c46ef64ce68)
 
-You can change the name of the fiducial you have created by editing its name at the top of the dialog. For this example we will leave it as "Fid 1".
+You can change the name of the **Fiducial** you have created by editing its name at the top of the dialog. For this example we will leave it as "**Fid 1**".
 
 ![image](https://github.com/user-attachments/assets/4b492cfd-05a5-412f-8845-a704294a643b)
 
-You can now see your new fiducial on the ultrasound image behind the Edit Splines Dialog. When we prepare the analysis later, we will record the position along the fiducial at which the tongue surface spline intersects with the fiducial.
+You can now see your new **Fiducial** on the ultrasound image behind the **Edit Splines** Dialog. When we prepare the analysis later, we will record the position along the fiducial at which the tongue surface spline intersects with the fiducial.
 
-You can click and drag the points at each end of the fiducial to move it. Please move it into the position you want for your analysis.
+You can click and drag the points at each end of the **Fiducial** to move it. Please move it into the position you want for your analysis.
 
 ![animation](https://github.com/user-attachments/assets/2361687f-ce7e-4ee7-89fe-2f28f8869920)
+
+`Save and Close` the **Edit Splines** dialog. Then, open the **Analysis Values** dialog by using the menu bar at the top of AAA to click `Options`→`Analysis Values`→`Edit...`
+
+![PSP Export](https://github.com/user-attachments/assets/310ee561-7999-4f40-ac65-0d0c3e6c4654)
 
 ## Where does a spline (eg. the tongue surface) cross an ultrasound scanline?
 
