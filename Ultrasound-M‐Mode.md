@@ -28,13 +28,15 @@ You can change the name of the **Fiducial** you have created by editing its name
 
 You can now see your new **Fiducial** on the ultrasound image behind the **Edit Splines** Dialog. When we prepare the analysis later, we will record the position along the fiducial at which the tongue surface spline intersects with the fiducial.
 
-You can click and drag the points at each end of the **Fiducial** to move it. Please move it into the position you want for your analysis.
+You can click and drag the points at each end of the **Fiducial** to move it. Please move it into the position you want for your analysis.<br>For this M-mode style analysis, please ensure that the 1<sup>st</sup> fiducial point (the one with the dotted line coming out of it perpendicular) is below and the other point is above, as shown in the animation below.
 
 ![animation](https://github.com/user-attachments/assets/2361687f-ce7e-4ee7-89fe-2f28f8869920)
 
 `Save and Close` the **Edit Splines** dialog. Then, open the **Analysis Values** dialog by using the menu bar at the top of AAA to click `Options`→`Analysis Values`→`Edit...`
 
 ![PSP Export](https://github.com/user-attachments/assets/310ee561-7999-4f40-ac65-0d0c3e6c4654)
+
+**Analysis Values** are time-series measurements and calculations for your recording. They can be used to see how things change over time, such as the tongue shape or the position of an anatomical feature.
 
 The [Analysis Values](https://github.com/search?q=org%3Aarticulateinstruments+Analysis+Value&type=wikis) dialog shows a list of existing Analyses on the left, and a set of buttons to create new Analyses on the right.<br>For this tutorial, please click the `Spline` button on the right to create a new Spline based Analysis. The name you choose for it is important because you will refer back to this name later, so please choose an informative name. In this example, let's call it `Palate_Distance`
 
@@ -46,6 +48,21 @@ Use the controls in the centre of the **Analysis Values** dialog to specify what
 * Now use the `Spline A` and `Fiducial N` drop-down boxes to choose your tongue surface spline (`DLC_Tongue` if you used DeepLabCut) and the **Fiducial** you just created.
 
 ![image](https://github.com/user-attachments/assets/3f60a242-d2e5-4df5-868b-e28ab894f829)
+
+You've now created the Analysis Value.<br>`Close` the Analysis Values dialog.
+
+If you are not currently using a [Task Window](https://github.com/search?q=org%3Aarticulateinstruments+Task+Window&type=wikis) which shows an **Analysis Value Chart**, please switch to one now. The "Analyse" task windows such as `Analyse Ultrasonic` contain Analysis Value Charts.  
+
+Your new Analysis Value will be automatically plotted on the Analysis Value chart. It is a graph over time of the position at which the tongue surface intersects with the fiducial. If you placed the 1<sup>st</sup> fiducial point lower down and the 2<sup>nd</sup> point higher up then a high value on the graph means a high intersection point closer to the palate.
+
+![image](https://github.com/user-attachments/assets/93dbcc88-9143-41d0-8f6b-ea8530dbcc2e)
+
+If you see a sudden spike to zero on the graph then that means the spline no longer intersects with the fiducial, so the Analysis Value defaults to a value of zero. This occurs in the example above near the end of the recording, where the tongue tip retraction in the word _"rain"_ moves the tongue outside the fiducial.
+
+If you want to change the fiducial position, you can do this just by opening the `Edit Splines` dialog again, selecting the fiducial, and clicking-and-dragging the fiducial points. You don't need to re-make the Analysis Value.
+
+Please note, however, that if you are using a **Maths** Analysis Value then if you change anything such as a fiducial position you will need to use the menu at the top of AAA to select `Options`→`Analysis Values`→`Re-Calc Current Recording`.
+
 
 
 ## Where does a spline (eg. the tongue surface) cross an ultrasound scanline?
