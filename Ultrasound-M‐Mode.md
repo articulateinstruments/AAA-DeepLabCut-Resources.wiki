@@ -36,7 +36,7 @@ You can click and drag the points at each end of the **Fiducial** to move it. Pl
 
 ![PSP Export](https://github.com/user-attachments/assets/310ee561-7999-4f40-ac65-0d0c3e6c4654)
 
-The Analysis Values window 
+The [Analysis Values](https://github.com/search?q=org%3Aarticulateinstruments+Analysis+Value&type=wikis) dialog shows a list of existing Analyses on the left, and a set of buttons to create new Analyses on the right.<br>For this tutorial, please click the `Spline` button on the right to create a new Spline based Analysis.
 
 ![image](https://github.com/user-attachments/assets/21c15d17-0ca3-4994-a0b5-dbdb46ffa9cf)
 
