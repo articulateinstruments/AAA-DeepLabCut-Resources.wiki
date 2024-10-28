@@ -32,10 +32,13 @@ Each control is explained in detail below.
 The audio channel that the sync signal appears on is determined by how you connected your hardware. If you did it correctly according to the [hardware setup guide](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-How-to-set-up-your-hardware-correctly), then it should be on Channel 2.
 
 _In the latest version of AAA:_
-<br>![image](https://github.com/user-attachments/assets/325e7635-2e8d-43ee-ba75-9bdcc680b2d0)
+<br>!![image](https://github.com/user-attachments/assets/e493c5a3-56d6-43ab-97c2-84c9c400ae60)
+
 
 _In AAA version 221.3.8 and earlier:_
-<br>![image](https://github.com/user-attachments/assets/2c60880c-d337-49eb-b1e3-c4736ecac24b)
+<br>![image](https://github.com/user-attachments/assets/0d1f4d99-140f-4540-8b33-14fbfbcd0112)
+
+
 
 ***
 ### How loud is each of the sync pulses? 
@@ -45,10 +48,49 @@ Any pulse smaller than this height is assumed to be noise and is discarded. The 
 The height of a sync pulse in AAA is not measured with any units, so please experiment with different values to find what works for you. If your Gain is as high as possible without clipping then a threshold of 4000 should work well.
 
 _In the latest version of AAA:_
-<br>![image](https://github.com/user-attachments/assets/015f9edc-0e51-43cb-80a4-2b11dc8cfbc7)
+<br>![image](https://github.com/user-attachments/assets/5c9f5423-eb2a-4c80-b814-45ad09a4a1d7)
 
 _In AAA version 221.3.8 and earlier:_
-<br>![image](https://github.com/user-attachments/assets/333e59fe-89df-4d3e-aac1-83969684177a)
-   
+<br>![image](https://github.com/user-attachments/assets/b64c7784-89c2-4d63-a656-1fa3dfc6efc9)
 
+
+***
+### Are you recording synchronised video at the same time?
+
+Video synchronisation also uses pulses on an audio channel. The most common hardware setup puts the video sync pulses on the same audio channel as the ultrasound sync pulses. This means that AAA needs to know where to expect video sync pulses so it doesn't misinterpret them as ultrasound sync pulses. The video sync pulses happen before the ultrasound, and AAA waits for the video sync to happen before starting the ultrasound recording. You can control how long AAA waits to start recording ultrasound using the [ultrasound settings](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-How-to-change-your-ultrasound-settings#delay-acquisition-delay-acq).
+
+This setting tells AAA what is the earliest time it should expect to see the ultrasound sync signal.
+
+_In the latest version of AAA:_
+<br>![image](https://github.com/user-attachments/assets/ee194b61-70ee-492e-b65c-d4c960cc65e4)
+
+_In AAA version 221.3.8 and earlier:_
+<br>![image](https://github.com/user-attachments/assets/201b67e0-b391-4f4b-8d3b-9c307959c2e0)
+
+
+***
+### Synchronising your currently selected recording using the settings you chose
+
+To synchronise the recording you have currently selected, you can click the button shown below:
+
+_In the latest version of AAA:_
+<br>![image](https://github.com/user-attachments/assets/08d9d5d5-519d-4ae1-b9b6-7542c20968b2)
+
+_In AAA version 221.3.8 and earlier:_
+<br>![image](https://github.com/user-attachments/assets/c9095c88-81e8-4f87-b02a-2228633f0066)
+
+
+***
+### Synchronising many recordings at once using the settings you chose
+
+If you want to synchronise many recordings as a single batch process, you can choose which recordings you want to be synchronised:
+* You must specify a range of dates. Every recording that is on one of these dates or in between them will be synchronized.
+* You must choose if you want only the recordings that were made for your currently selected client to be synchronised _(the `current client only` box is ticked)_ or if you want the recordings for all clients between the dates to be synchronised _(the `current client only` box is not ticked)_.
+* You must choose if you want the ultrasound frames to be moved to the right (further into the future) relative to the audio by an extra amount, using the shift/offset number. If you don't want them to be moved by an extra amount, set the shift/offset to zero.
+
+_In the latest version of AAA:_
+<br>![image](https://github.com/user-attachments/assets/bc10c999-96f7-45df-b12b-54cad315426e)
+
+_In AAA version 221.3.8 and earlier:_
+<br>![image](https://github.com/user-attachments/assets/325728e0-dbb3-4935-9972-d5f68f743112)
 
