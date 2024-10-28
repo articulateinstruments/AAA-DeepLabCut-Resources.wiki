@@ -24,7 +24,7 @@ The sync signal consists of many tiny pulses. Each time the ultrasound system re
 
    ![image](https://github.com/user-attachments/assets/88c83052-352f-4d34-a62e-54b899a9def2)
 
-Each control is explained in detail below.
+The process of synchronising is easy. Please follow through each of the questions listed below.
 
 ***
 ### Does your ultrasound system have a frame strobe port and do you have a PStretch?
@@ -36,7 +36,7 @@ Articulate Instruments provides 2 different kinds of ultrasound systems.
 If you have a research system then please use the controls shown below to say that you have a synchronisation signal.
 <br>If you have a visual feedback system, please use the controls shown below to say that you **don't** have a synchronisation signal, then skip to the section at the bottom of this page.
 
-_In the latest version of AAA:_
+_In AAA version 221.5.1 to version 221.3.9:_
 <br>![image](https://github.com/user-attachments/assets/8bfe54ba-4791-46f7-b07f-92eaa965e46d)
 
 _In AAA version 221.3.8 and earlier:_
@@ -49,7 +49,7 @@ _In AAA version 221.3.8 and earlier:_
 
 The audio channel that the sync signal appears on is determined by how you connected your hardware. If you did it correctly according to the [hardware setup guide](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-How-to-set-up-your-hardware-correctly), then it should be on Channel 2.
 
-_In the latest version of AAA:_
+_In AAA version 221.5.1 to version 221.3.9:_
 <br>![image](https://github.com/user-attachments/assets/e493c5a3-56d6-43ab-97c2-84c9c400ae60)
 
 
@@ -65,7 +65,7 @@ Any pulse smaller than this height is assumed to be noise and is discarded. The 
 
 The height of a sync pulse in AAA is not measured with any units, so please experiment with different values to find what works for you. If your Gain is as high as possible without clipping then a threshold of 4000 should work well.
 
-_In the latest version of AAA:_
+_In AAA version 221.5.1 to version 221.3.9:_
 <br>![image](https://github.com/user-attachments/assets/5c9f5423-eb2a-4c80-b814-45ad09a4a1d7)
 
 _In AAA version 221.3.8 and earlier:_
@@ -79,7 +79,7 @@ Video synchronisation also uses pulses on an audio channel. The most common hard
 
 This setting tells AAA what is the earliest time it should expect to see the ultrasound sync signal.
 
-_In the latest version of AAA:_
+_In AAA version 221.5.1 to version 221.3.9:_
 <br>![image](https://github.com/user-attachments/assets/ee194b61-70ee-492e-b65c-d4c960cc65e4)
 
 _In AAA version 221.3.8 and earlier:_
@@ -91,7 +91,7 @@ _In AAA version 221.3.8 and earlier:_
 
 To synchronise the recording you have currently selected, you can click the button shown below:
 
-_In the latest version of AAA:_
+_In AAA version 221.5.1 to version 221.3.9:_
 <br>![image](https://github.com/user-attachments/assets/08d9d5d5-519d-4ae1-b9b6-7542c20968b2)
 
 _In AAA version 221.3.8 and earlier:_
@@ -106,9 +106,25 @@ If you want to synchronise many recordings as a single batch process, you can ch
 * You must choose if you want only the recordings that were made for your currently selected client to be synchronised _(the `current client only` box is ticked)_ or if you want the recordings for all clients between the dates to be synchronised _(the `current client only` box is not ticked)_.
 * You must choose if you want the ultrasound frames to be moved to the right (further into the future) relative to the audio by an extra amount, using the shift/offset number. If you don't want them to be moved by an extra amount, set the shift/offset to zero.
 
-_In the latest version of AAA:_
+_In AAA version 221.5.1 to version 221.3.9:_
 <br>![image](https://github.com/user-attachments/assets/bc10c999-96f7-45df-b12b-54cad315426e)
 
 _In AAA version 221.3.8 and earlier:_
 <br>![image](https://github.com/user-attachments/assets/325728e0-dbb3-4935-9972-d5f68f743112)
+
+***
+### Adjusting ultrasound frames if you don't have a synchronisation signal
+
+You can tell AAA what at what frequency your ultrasound system produces images. This lets AAA know how far apart to space the ultrasound images.
+
+You can also shift/offset all the ultrasound frames left or right relative to the start of the audio.
+<br>The offset might need to be individually adjusted for each recording you make. Without a synchronisation signal, it's possible for the computer to cause slight delays in when each kind of data gets recorded.
+
+_In AAA version 221.5.1 to version 221.3.9:_
+<br>![image](https://github.com/user-attachments/assets/e04fcf62-5dee-4660-8f2e-6dfcd7d40b94)
+![image](https://github.com/user-attachments/assets/626b6eb1-105e-481c-874b-4ef87ce53376)
+
+_In AAA version 221.3.8 and earlier:_
+<br>![image](https://github.com/user-attachments/assets/1ddae9cf-772c-4869-825c-76e4129f7b8c)
+![image](https://github.com/user-attachments/assets/543c2fab-2176-4af9-af8b-7cfb8c8deb83)
 
