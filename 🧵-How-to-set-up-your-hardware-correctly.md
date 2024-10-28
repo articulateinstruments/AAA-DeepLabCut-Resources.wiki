@@ -113,14 +113,21 @@ This should be red
    > _(Unfortunately we can't sell speakers to customers outside the UK because of laws about batteries in airplanes.)_
 
 ***
-7. **On the Focusrite, set Direct Monitor to OFF**.
-
-![image](https://github.com/user-attachments/assets/bdd614ef-2d31-495b-ac85-460bfcce62d4)
-
-***
-8. **On your PC, set the playback device to** “**Scarlett Solo**”.
+7. **On your PC, set the playback device to** “**Scarlett Solo**”.
 
    In Windows 10, you can do this by opening the Start Menu and searching for “Sound output device properties”. Use the drop-down menu at the top to choose the “Scarlett Solo”.
+
+   ![P936pmLLMjhFHFrd](https://github.com/user-attachments/assets/db870a29-2c1c-427e-8e7e-82df9dff5857)
+   ![0KUMwHcYx0cw0P5A](https://github.com/user-attachments/assets/34186872-ed2d-4146-9660-f4451b34fea1)
+
+
+***
+8. **On the Focusrite, set Direct Monitor to OFF**.
+
+![image](https://github.com/user-attachments/assets/95f06785-3552-4255-8cd9-4338645c19c7)
+
+
+***
 
 <details><summary><img src=
 "https://github.com/user-attachments/assets/e9fc3b57-6700-4e80-bb44-d093f8b49ad5" width="800"
