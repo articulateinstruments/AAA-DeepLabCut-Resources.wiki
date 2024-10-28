@@ -27,12 +27,30 @@ The sync signal consists of many tiny pulses. Each time the ultrasound system re
 Each control is explained in detail below.
 
 ***
+### Does your ultrasound system have a frame strobe port and do you have a PStretch?
+
+Articulate Instruments provides 2 different kinds of ultrasound systems. 
+* **Research systems** provide a synchronisation signal which comes out of a "Frame Strobe" port on the ultrasound scanner. If you have this then you also need a PStretch to convert the signal into a format that AAA can understand.
+* **Visual feedback systems** do not provide a synchronisation signal and so cannot be automatically synchronised.
+
+If you have a research system then please use the controls shown below to say that you have a synchronisation signal.
+<br>If you have a visual feedback system, please use the controls shown below to say that you **don't** have a synchronisation signal, then skip to the section at the bottom of this page.
+
+_In the latest version of AAA:_
+<br>![image](https://github.com/user-attachments/assets/8bfe54ba-4791-46f7-b07f-92eaa965e46d)
+
+_In AAA version 221.3.8 and earlier:_
+<br>![image](https://github.com/user-attachments/assets/6a3f56bd-dcfc-4ac7-8c0b-eeaa77f8978d)
+
+
+
+***
 ### Which audio channel is the sync signal on? 
 
 The audio channel that the sync signal appears on is determined by how you connected your hardware. If you did it correctly according to the [hardware setup guide](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-How-to-set-up-your-hardware-correctly), then it should be on Channel 2.
 
 _In the latest version of AAA:_
-<br>!![image](https://github.com/user-attachments/assets/e493c5a3-56d6-43ab-97c2-84c9c400ae60)
+<br>![image](https://github.com/user-attachments/assets/e493c5a3-56d6-43ab-97c2-84c9c400ae60)
 
 
 _In AAA version 221.3.8 and earlier:_
