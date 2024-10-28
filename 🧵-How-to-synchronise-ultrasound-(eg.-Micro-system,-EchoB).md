@@ -34,7 +34,7 @@ Articulate Instruments provides 2 different kinds of ultrasound systems.
 * **Visual feedback systems** do not provide a synchronisation signal and so cannot be automatically synchronised.
 
 If you have a research system then please use the controls shown below to say that you have a synchronisation signal.
-<br>If you have a visual feedback system, please use the controls shown below to say that you **don't** have a synchronisation signal, then skip to the section at the bottom of this page.
+<br>If you have a visual feedback system, please use the controls shown below to say that you **don't** have a synchronisation signal, then [skip to the section at the bottom of this page](#adjusting-ultrasound-frames-if-you-dont-have-a-synchronisation-signal).
 
 _In AAA version 221.5.1 to version 221.3.9:_
 <br>![image](https://github.com/user-attachments/assets/8bfe54ba-4791-46f7-b07f-92eaa965e46d)
