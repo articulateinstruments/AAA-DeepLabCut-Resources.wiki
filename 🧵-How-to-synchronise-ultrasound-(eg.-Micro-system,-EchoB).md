@@ -120,7 +120,7 @@ _In AAA version 221.3.8 and earlier:_
 ***
 ### Adjusting ultrasound frames if you don't have a synchronisation signal
 
-If you have selected the option that you don't have a sync signal, then AAA will automatically try to synchronise your data by estimating the timings. This will only happen for new recordings that you make after you have changed the setting: old recordings will not be automatically fixed. For new recordings, you don't have to change these settings unless you think AAA's estimations are bad.
+If you have selected the option that you don't have a sync signal, then AAA will automatically try to synchronise your data by estimating the timings. **This will only happen for new recordings that you make after you have changed the setting: old recordings will not be automatically fixed**. For new recordings, you don't have to change these settings unless you think AAA's estimations are bad.
 
 <details><summary><img src=
 "https://github.com/user-attachments/assets/17e528b3-e6e7-43f0-a00d-153dfe32214f"
