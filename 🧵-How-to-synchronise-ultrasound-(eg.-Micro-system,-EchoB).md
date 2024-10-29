@@ -16,7 +16,7 @@ The sync signal consists of many tiny pulses. Each time the ultrasound system re
 
 
 ***
-3. **Right-click on the ultrasound image and then click `Ultrasonic Setup` → `Sync Recording...`**
+3. **Right-click ![Right-Click](https://github.com/user-attachments/assets/ee27277a-1278-414c-b71e-f964ca5fd0fb) on the ultrasound image and then click `Ultrasonic Setup` → `Sync Recording...`**
 
    ![7rvOKdpH1FohRenb](https://github.com/user-attachments/assets/2a26862f-e135-40d6-aa33-a54cbf4b64be)
 
