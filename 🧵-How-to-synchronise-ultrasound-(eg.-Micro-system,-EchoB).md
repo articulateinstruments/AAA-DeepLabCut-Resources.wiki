@@ -31,7 +31,7 @@ The process of synchronising is easy. Please follow through each of the question
 
 Articulate Instruments provides 2 different kinds of ultrasound systems. 
 * **Research systems** provide a synchronisation signal which comes out of a "Frame Strobe" port on the ultrasound scanner. If you have this then you also need a PStretch to convert the signal into a format that AAA can understand.
-* **Visual feedback systems** do not provide a synchronisation signal and so cannot be automatically synchronised.
+* **Visual feedback systems** do not provide a synchronisation signal and so cannot be automatically synchronised. If this is the case, then AAA can estimate the synchronisation.
 
 If you have a research system then please use the controls shown below to say that you have a synchronisation signal.
 <br>If you have a visual feedback system, please use the controls shown below to say that you **don't** have a synchronisation signal, then [skip to the section at the bottom of this page](#adjusting-ultrasound-frames-if-you-dont-have-a-synchronisation-signal).
