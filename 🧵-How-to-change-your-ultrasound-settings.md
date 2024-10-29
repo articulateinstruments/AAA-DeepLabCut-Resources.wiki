@@ -2,7 +2,7 @@
 1. **Run AAA** if it is not already running. 
 
 ***
-2. **Right**-**click ![Right-Click](https://github.com/user-attachments/assets/ee27277a-1278-414c-b71e-f964ca5fd0fb) the [Ultrasonic Display](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B1-The-Ultrasound-Display) and click** "**Ultrasonic Setup**" → "**EchoB, Micro & Art...**". 
+2. **Right**-**click ![Right-Click](https://github.com/user-attachments/assets/ee27277a-1278-414c-b71e-f964ca5fd0fb) the [Ultrasonic Display](https://github.com/search?q=org%3Aarticulateinstruments+ultrasound+OR+ultrasonic+AND+display&type=wikis) and click** "**Ultrasonic Setup**" → "**EchoB, Micro & Art...**". 
 
 ![Image2](https://github.com/user-attachments/assets/340e9eb8-5cd7-435a-824d-0dd26d3a17fc)
 
@@ -200,4 +200,4 @@ These controls affect the behavior of your ultrasound probe.
 
 ***
 If you have changed the settings, you should make a test recording to check that they work correctly for you.
-# Next: [How to make a recording in AAA...](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-How-to-record-data)
+# Next: [How to make a recording in AAA...](https://github.com/search?q=org%3Aarticulateinstruments+how+OR+to+AND+record&type=wikis)
