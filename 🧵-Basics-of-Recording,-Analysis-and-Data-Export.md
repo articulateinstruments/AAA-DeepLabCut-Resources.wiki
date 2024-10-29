@@ -80,17 +80,15 @@ Alice has finished some recordings of simultaneous ultrasound, audio and camera 
 
 **Right-click ![Right-Click](https://github.com/user-attachments/assets/ee27277a-1278-414c-b71e-f964ca5fd0fb) on the ultrasound image and then click `Ultrasonic Setup` → `Sync Recording...`**
 
-![7rvOKdpH1FohRenb](https://github.com/user-attachments/assets/2a26862f-e135-40d6-aa33-a54cbf4b64be)
+![Image showing how to right-click on the ultrasound display](https://github.com/user-attachments/assets/2a26862f-e135-40d6-aa33-a54cbf4b64be)
 
 The _Sync Recording_ dialog provides options that control how AAA synchronises new recordings and existing recordings.
 
-![image](https://github.com/user-attachments/assets/88c83052-352f-4d34-a62e-54b899a9def2)
+![Ultrasonic Synchronisation dialogue](https://github.com/user-attachments/assets/88c83052-352f-4d34-a62e-54b899a9def2)
 
 Synchronisation relies on the PStretch pulses being present and easily visible on an audio channel. If you're using a 2<sup>nd</sup> or 3<sup>rd</sup> generation Focusrite Scarlett Solo then the sync signal should be on audio channel 2.  If they are on a different channel or if the recording gain was low and the pulses are barely visible in the waveform display, then the channel setting may need to be changed or the threshold value lowered. Try clicking the `Synchronise the current recording` button and see if the ultrasound frames line up with the audio sync pulses. 
 
 Alice wants to export the ultrasonic data without loading each recording manually. So to ensure all the recordings are synchronised she uses the batch synchronisation process in the synchronisation dialog. She selects the date or range of dates of the recordings to be synchronised. She then selects either the current client or all clients in the current project and clicks the `Synchronise all recordings that match these criteria` button.
-
-![Ultrasonic Synchronisation dialogue](https://github.com/user-attachments/assets/c6b9452d-a928-42d4-8983-8c01947007f1)
 
 If the video sync signal is also recorded at the start of channel 2 then the `ignore the first X ms of the sync signal` should be set to X = 800.
 
