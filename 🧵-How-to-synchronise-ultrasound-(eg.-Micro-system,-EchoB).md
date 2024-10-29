@@ -134,6 +134,8 @@ Fixing a recording that is not properly synchronised involves 2 steps:
 
 **First, tell AAA what at what frequency your ultrasound system produces images. This lets AAA know how far apart to space the ultrasound images**.
 
+You can change the frame rate number to the number of frames per second that the ultrasound system records (ie. the sample rate in hertz). You can also make a recording and then press the button to detect the frame rate from the current recording, which will set the frame rate number to the average frame rate in your recording.
+
 _In AAA version 221.5.1 to version 221.3.9:_
 <br>![image](https://github.com/user-attachments/assets/e04fcf62-5dee-4660-8f2e-6dfcd7d40b94)
 
@@ -141,7 +143,7 @@ _In AAA version 221.3.8 and earlier:_
 <br>![image](https://github.com/user-attachments/assets/1ddae9cf-772c-4869-825c-76e4129f7b8c)
 
 **Next, shift/offset all the ultrasound frames left or right relative to the start of the audio**.
-<br>The offset might need to be individually adjusted for each recording you make. Without a synchronisation signal, it's possible for the computer to cause slight delays in when each kind of data gets recorded.
+<br>The offset might need to be individually adjusted for each recording you make. Without a synchronisation signal, it's possible for the computer to cause slight delays in when each kind of data gets recorded. 
 
 _In AAA version 221.5.1 to version 221.3.9:_
 <br>![image](https://github.com/user-attachments/assets/626b6eb1-105e-481c-874b-4ef87ce53376)
