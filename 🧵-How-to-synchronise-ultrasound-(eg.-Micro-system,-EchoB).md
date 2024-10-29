@@ -37,7 +37,7 @@ If you have a research system then please use the controls shown below to say th
 <br>If you have a visual feedback system, please use the controls shown below to say that you **don't** have a synchronisation signal, then [skip to the section at the bottom of this page](#adjusting-ultrasound-frames-if-you-dont-have-a-synchronisation-signal).
 
 _In AAA version 221.5.1 to version 221.3.9:_
-<br>![image](https://github.com/user-attachments/assets/8bfe54ba-4791-46f7-b07f-92eaa965e46d)
+<br>![image](https://github.com/user-attachments/assets/bfc18366-09b8-4c44-a824-ca00ef51a153)
 
 _In AAA version 221.3.8 and earlier:_
 <br>![image](https://github.com/user-attachments/assets/6a3f56bd-dcfc-4ac7-8c0b-eeaa77f8978d)
