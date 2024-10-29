@@ -119,6 +119,8 @@ Occasionally, the synchronisation will not align the white square with the audio
 
 ![Video Synchronisation dialogue advanced](https://user-images.githubusercontent.com/86958613/225011420-4fd52711-d4fe-4929-9a89-5cdc68725c8d.png)
 
+If you want more information about synchronisation you can read more about it [here](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-How-to-synchronise-ultrasound-(eg.-Micro-system%2C-EchoB)).
+
 
 Annotating Regions of Data
 --------------------------
