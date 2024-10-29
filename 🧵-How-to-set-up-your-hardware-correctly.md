@@ -66,7 +66,7 @@ All the above setup steps only need to be done once. If you now see a live image
 From now on, you only need to run AAA.
 
 ***
-# Connecting the Audio
+# Connecting Audio
 
 1. **Install the Focusrite Scarlett Solo drivers**.
 
