@@ -143,7 +143,9 @@ _In AAA version 221.3.8 and earlier:_
 <br>![image](https://github.com/user-attachments/assets/1ddae9cf-772c-4869-825c-76e4129f7b8c)
 
 **Next, shift/offset all the ultrasound frames left or right relative to the start of the audio**.
-<br>The offset might need to be individually adjusted for each recording you make. Without a synchronisation signal, it's possible for the computer to cause slight delays in when each kind of data gets recorded. 
+<br>The offset might need to be individually adjusted for each recording you make. Without a synchronisation signal, it's possible for the computer to cause slight delays in when each kind of data gets recorded. This will be different for different computers, but it's likely to be approximately between 100 to 200 milliseconds. 
+
+**It is recommended that you test it at the start of every day that you plan to record, and set the shift/offset accordingly. Every new recording you make for the rest of the day will then use that offset.**
 
 _In AAA version 221.5.1 to version 221.3.9:_
 <br>![image](https://github.com/user-attachments/assets/626b6eb1-105e-481c-874b-4ef87ce53376)
