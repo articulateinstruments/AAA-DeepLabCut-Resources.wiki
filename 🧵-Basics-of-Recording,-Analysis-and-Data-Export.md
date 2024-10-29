@@ -55,7 +55,11 @@ Recording Data
 [![Image showing the six most used buttons which control the recording of data](Pages/Basics-of-Recording-and-Analysis/record_buttons.png)](Pages/Basics-of-Recording-and-Analysis/record_buttons.png)
 Alice is ready to record her participant. Using the prompt-list she clicks on the prompt she wishes to record and tells her participant to start speaking when they hear a beep-sound; she then presses the [![record](Pages/Basics-of-Recording-and-Analysis/record_button.png)](Pages/Basics-of-Recording-and-Analysis/record_button.png) button at the bottom of the screen, and AAA plays a beep as it begins. The recording can then be stopped by pressing the same button again, or it will stop automatically after a time has elapsed: this automatic timeout can be set in the menu bar at the top, `Options` → `Settings` → `Utterances`.
 
->[**Hint:** It is also possible to specify a different auto-stop time for each prompt. Simply add '/\<time in seconds\>' to the end of the prompt in the prompt editor.]
+<details><summary><img src=
+"https://github.com/user-attachments/assets/a1695dcf-650a-4f7e-ac60-4e198cc7e9ea"
+></summary><sup>
+You can also specify a different auto-stop time for each prompt. Simply add /<time in seconds> to the end of the prompt in the prompt editor, eg. /5 for 5 seconds.
+</sup></details>
 
 If Alice does not select a different prompt, she can press the record button again immediately to begin a second recording which will be stored in addition to previous recordings. All recordings she has made are displayed as filled checkboxes with an [![X](Pages/Prompts/Checkbox_filled.png)](Pages/Prompts/Checkbox_filled.png) to the left of each prompt. She can click on each of them to load the corresponding recording for review or for analysis. After Alice has shown the recordings to her participant, she clicks on the text of a prompt to prepare AAA for a new recording.
 
