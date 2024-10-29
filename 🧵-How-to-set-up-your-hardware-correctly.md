@@ -115,7 +115,7 @@ This should be red
 ***
 7. **On your PC, set the playback device to** “**Focusrite**” / “**Scarlett Solo**”.
 
-   In Windows 10, you can do this by opening the Start Menu and searching for “Sound output device properties”. Use the drop-down menu at the top to choose the “Scarlett Solo”.
+   In Windows 10, you can do this by opening the Start Menu and searching for “Sound output device properties”. Use the drop-down menu at the top to choose the “Focusrite” / “Scarlett Solo”.
 
    ![P936pmLLMjhFHFrd](https://github.com/user-attachments/assets/db870a29-2c1c-427e-8e7e-82df9dff5857)
    ![0KUMwHcYx0cw0P5A](https://github.com/user-attachments/assets/34186872-ed2d-4146-9660-f4451b34fea1)
