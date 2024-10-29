@@ -37,7 +37,7 @@ You can add an image, video or audio recording to any prompt, which will then be
 Optionally, you can add a number in square brackets at the end of the prompt. AAA will stop the recording automatically after this number of seconds. e.g. The following prompt will stop recording after 3 seconds. I always seem to follow my instincts rather than reason. [3] The [3] overrides a default duration for stopping recording which is set in Options|Settings|Utterances.
 </sup></details>
 
-### [Read more about the Prompt List here.](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B1-The-Prompt-List)
+### [Read more about the Prompt List here.](https://github.com/search?q=org%3Aarticulateinstruments+edit+the+prompt+list&type=wikis)
 
 How can I find it?
 ------------------
