@@ -122,6 +122,12 @@ _In AAA version 221.3.8 and earlier:_
 
 If you have selected the option that you don't have a sync signal, then AAA will automatically try to synchronise your data by estimating the timings. This will only happen for new recordings that you make after you have changed the setting: old recordings will not be automatically fixed. For new recordings, you don't have to change these settings unless you think AAA's estimations are bad.
 
+<details><summary><img src=
+"https://github.com/user-attachments/assets/17e528b3-e6e7-43f0-a00d-153dfe32214f"
+></summary><sup>
+An easy way to know how synchronised audio and ultrasound are is to look at lingual plosives such as /k/, /t/ and /q/. At the release, does the tongue movement coincide with the sound?
+</sup></details>
+
 Fixing a recording that is not properly synchronised involves 2 steps:
 * Tell AAA to evenly space the ultrasound images at equal intervals so it matches the rate at which the ultrasound system recorded them.
 * Move all ultrasound images left or right so they align with the audio.
