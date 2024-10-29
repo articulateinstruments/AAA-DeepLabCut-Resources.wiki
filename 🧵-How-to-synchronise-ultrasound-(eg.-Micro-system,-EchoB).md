@@ -61,7 +61,9 @@ _In AAA version 221.3.8 and earlier:_
 ***
 ### How loud is each of the sync pulses? 
 
-Any pulse smaller than this height is assumed to be noise and is discarded. The height of your sync pulses is controlled by the Gain dial on your Focusrite soundcard for the audio channel that the PStretch is connected to. 
+Any pulse smaller than this height is assumed to be noise and is discarded. The height of your sync pulses is controlled by the Gain dial on your Focusrite soundcard for the audio channel that the PStretch is connected to. **Please turn this dial clockwise as far as possible without it turning orange or red; it should be the highest value possible while still being green**. In other words, it should be as high as possible without clipping.
+
+![image](https://github.com/user-attachments/assets/41f76444-367f-4b99-baaa-970456d570a8)
 
 The height of a sync pulse in AAA is not measured with any units, so please experiment with different values to find what works for you. If your Gain is as high as possible without clipping then a threshold of 4000 should work well.
 
@@ -78,6 +80,9 @@ _In AAA version 221.3.8 and earlier:_
 Video synchronisation also uses pulses on an audio channel. The most common hardware setup puts the video sync pulses on the same audio channel as the ultrasound sync pulses. This means that AAA needs to know where to expect video sync pulses so it doesn't misinterpret them as ultrasound sync pulses. The video sync pulses happen before the ultrasound, and AAA waits for the video sync to happen before starting the ultrasound recording. You can control how long AAA waits to start recording ultrasound using the [ultrasound settings](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-How-to-change-your-ultrasound-settings#delay-acquisition-delay-acq).
 
 This setting tells AAA what is the earliest time it should expect to see the ultrasound sync signal.
+
+**If you're not recording any video at the same time as ultrasound, then set this to zero.
+<br>If you are recording video at the same time as ultrasound, set this to 800, and then [use your ultrasound settings to set an acquisition delay of 1000 ms](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-How-to-change-your-ultrasound-settings#delay-acquisition-delay-acq)**.
 
 _In AAA version 221.5.1 to version 221.3.9:_
 <br>![image](https://github.com/user-attachments/assets/ee194b61-70ee-492e-b65c-d4c960cc65e4)
