@@ -95,13 +95,13 @@ To synchronise video, Alice selects the first recording that she wishes to sync 
 A synchronised video should briefly show a white square in the top-left corner of the video for the duration of the large pulse on the audio sync channel (one of the two sound channels), as shown below:
 [![Animation showing the sync pulse and white sync square](Pages/Basics-of-Recording-and-Analysis/sync_square.gif)](Pages/Basics-of-Recording-and-Analysis/sync_square.gif)
 
-> How does it work?
->  - One of the two audio channels records the microphone, and the other has an electronic signal on it.
->  - The signal starts with a beep, then after a pause it starts a tone.
->  - The video contains a small white square that appears in a corner for a few frames.
->  - The synchronisation matches the starting beep to the white square, and then matches the ultrasound to the tone.
+<details><summary><img src=
+"https://github.com/user-attachments/assets/9cbe2c21-89eb-4e5f-ae34-909a10fdd031"
+></summary><sup>
+How does it work? One of the two audio channels records the microphone, and the other has an electronic signal on it. The signal starts with a beep, then after a pause it starts a tone. The video contains a small white square that appears in a corner for a few frames. The synchronisation matches the starting beep to the white square, and then matches the ultrasound to the tone.
+</sup></details>
 
-Batch Video synchronisation
+### Batch Video synchronisation
 
 Most often, Alice will use the `Batch sync` option to synchronise all the video recordings with a single click of the `sync/offset/set rate` button. Before she clicks this button she sets the date of the recording session or range of dates of a set of sessions and whether to process the current client only or all clients in the project. She selects the `De-interlace` option to separate each frame into two separate images, doubling the frame rate from 29.97 to 59.94. She sets the `rate` to 59.94 in accordance with this choice. Then she clicks the `sync/offset/set rate` button. If she chooses not to de-interlace then she leaves the rate at 29.97.
 
