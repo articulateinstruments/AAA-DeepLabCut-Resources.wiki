@@ -71,3 +71,7 @@ To start a recording, select a prompt text by clicking on an empty box or the pr
 In the Settings dialog, **Maximum Attempts** defines the maximum number of recordings that can be made for a single prompt for a client across all sessions. It defaults to 256. i.e. more than 4 hours of 6 second recordings.
 
 **Play WAV file** defaults to playing a BEEP at the start of the recording. This is a useful indicator for the participant to start speaking. **It is recommended to use the default BEEP.wav as this file is optimised for triggering the SyncBrightUp unit used for synchronising video**. 
+
+***
+Wondering what to do next? You can read our friendly guide about how to synchronise your data, measure the movement of anatomy, do data analysis, export your data and present your findings.
+# Next: [Friendly guide to your first research project in AAA](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-Basics-of-Recording%2C-Analysis-and-Data-Export#welcome-to-articulate-assistant-advanced-aaa)
