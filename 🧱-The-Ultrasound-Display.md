@@ -1,6 +1,6 @@
 [![Animation showing a spline which has been automatically fit to the tongue surface, as well as tracking the hyoid, mandible and short-tendon](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)
 
-The Ultrasonic Display is a large, approximately square region of the screen that shows an ultrasound image. By default it has a black background with ultrasound reflections shown in white. If you cannot see it in AAA, you might be in a [Task-Window](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B1-Task-Windows) that doesn't show this display. 
+The Ultrasonic Display is a large, approximately square region of the screen that shows an ultrasound image. By default it has a black background with ultrasound reflections shown in white. If you cannot see it in AAA, you might be in a [Task-Window](https://github.com/search?q=org%3Aarticulateinstruments+task+windows&type=wikis) that doesn't show this display. 
 
 * If you don't have a recording loaded, then the display shows live data from your ultrasound probe. 
 * If you don't have a recording loaded _and_ you don't have an ultrasound probe plugged in, then the display shows a blank rectangle. 
