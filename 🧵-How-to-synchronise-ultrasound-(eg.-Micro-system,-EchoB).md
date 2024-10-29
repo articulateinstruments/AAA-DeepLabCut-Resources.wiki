@@ -1,6 +1,8 @@
 _Throughout AAA and this documentation, the term "sync" is used as a short way of writing "synchronisation"._
 
-AAA synchronises recordings using an electronic signal that is created by your ultrasound system which is received by your computer as sound on one of your microphone audio channels. AAA listens to this electronic audio signal and uses it to place each ultrasound frame at the exact time the ultrasound machine recorded it. This process requires the Pulse Stretch ("PStretch"), which is a device made by us at Articulate Instruments that converts the ultrasound machine's signal into a format that AAA can understand.
+If you have a research ultrasound system, then AAA synchronises recordings using an electronic signal that is created by your ultrasound system which is received by your computer as sound on one of your microphone audio channels. AAA listens to this electronic audio signal and uses it to place each ultrasound frame at the exact time the ultrasound machine recorded it. This process requires the Pulse Stretch ("PStretch"), which is a device made by us at Articulate Instruments that converts the ultrasound machine's signal into a format that AAA can understand.
+
+If you have a visual feedback system, then AAA approximately synchronises your data, and you can adjust it manually to improve the accuracy.
 
 <details><summary><img src=
 "https://github.com/user-attachments/assets/89eba3e5-d341-480a-898f-637b2182c23c"
