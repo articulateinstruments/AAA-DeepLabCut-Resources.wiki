@@ -113,7 +113,7 @@ This should be red
    > _(Unfortunately we can't sell speakers to customers outside the UK because of laws about batteries in airplanes.)_
 
 ***
-7. **On your PC, set the playback device to** “**Scarlett Solo**”.
+7. **On your PC, set the playback device to** “**Focusrite**” / “**Scarlett Solo**”.
 
    In Windows 10, you can do this by opening the Start Menu and searching for “Sound output device properties”. Use the drop-down menu at the top to choose the “Scarlett Solo”.
 
