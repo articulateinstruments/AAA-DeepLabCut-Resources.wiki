@@ -115,16 +115,24 @@ _In AAA version 221.3.8 and earlier:_
 ***
 ### Adjusting ultrasound frames if you don't have a synchronisation signal
 
-You can tell AAA what at what frequency your ultrasound system produces images. This lets AAA know how far apart to space the ultrasound images.
+If you don't have a synchronisation signal, then what you can do is:
+* Tell AAA to evenly space the ultrasound images at equal intervals so it matches the rate at which the ultrasound system recorded them.
+* Move all ultrasound images left or right so they align with the audio.
 
-You can also shift/offset all the ultrasound frames left or right relative to the start of the audio.
-<br>The offset might need to be individually adjusted for each recording you make. Without a synchronisation signal, it's possible for the computer to cause slight delays in when each kind of data gets recorded.
+**First, tell AAA what at what frequency your ultrasound system produces images. This lets AAA know how far apart to space the ultrasound images**.
 
 _In AAA version 221.5.1 to version 221.3.9:_
 <br>![image](https://github.com/user-attachments/assets/e04fcf62-5dee-4660-8f2e-6dfcd7d40b94)
-![image](https://github.com/user-attachments/assets/626b6eb1-105e-481c-874b-4ef87ce53376)
 
 _In AAA version 221.3.8 and earlier:_
 <br>![image](https://github.com/user-attachments/assets/1ddae9cf-772c-4869-825c-76e4129f7b8c)
-![image](https://github.com/user-attachments/assets/543c2fab-2176-4af9-af8b-7cfb8c8deb83)
+
+**Next, shift/offset all the ultrasound frames left or right relative to the start of the audio**.
+<br>The offset might need to be individually adjusted for each recording you make. Without a synchronisation signal, it's possible for the computer to cause slight delays in when each kind of data gets recorded.
+
+_In AAA version 221.5.1 to version 221.3.9:_
+<br>![image](https://github.com/user-attachments/assets/626b6eb1-105e-481c-874b-4ef87ce53376)
+
+_In AAA version 221.3.8 and earlier:_
+<br>![image](https://github.com/user-attachments/assets/543c2fab-2176-4af9-af8b-7cfb8c8deb83)
 
