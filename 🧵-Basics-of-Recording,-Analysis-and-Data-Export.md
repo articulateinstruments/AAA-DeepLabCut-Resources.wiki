@@ -22,7 +22,7 @@ Welcome to Articulate Assistant Advanced (AAA)!
 -----------------------------------------------
 This guide will walk you through making your first recording and analysing it. For examples, we will follow Alice as she uses AAA with an ultrasound system, camera and microphone to record a participant speaking some sentences, then analyses her data using splines and exports her results.
 
-### If you are using equipment supplied by _Articulate Instruments_, you can read this [guide on how to set up your hardware correctly](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-How-to-set-up-your-hardware-correctly) before you begin.
+### If you are using equipment supplied by _Articulate Instruments_, you can read this [guide on how to set up your hardware correctly](https://github.com/search?q=org%3Aarticulateinstruments+hardware+OR+micro+OR+echo+OR+Focusrite+OR+PStretch+OR+phantom&type=wikis) before you begin.
 
 Understanding the AAA user interface
 ------------------------------------
