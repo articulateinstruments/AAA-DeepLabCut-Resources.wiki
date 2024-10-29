@@ -1,4 +1,5 @@
 # Diagrams of correct setup
+## <details open><summary>Setup for Ultrasound only</summary><img src="https://github.com/user-attachments/assets/1cb642c8-112c-471f-9863-03100fd44ad0" width="500"></details>
 ## <details open><summary>Setup for Ultrasound + Audio + PStretch</summary><img src="https://github.com/user-attachments/assets/35444c02-f9c1-4927-b325-cda1deed652a"></details>
 ## <details open><summary>Setup for Ultrasound + Audio + PStretch + Video + SyncBrightUp</summary><img src="https://github.com/user-attachments/assets/b6b1127a-3357-4f18-89f9-ab68b1afeea8"></details>
 
