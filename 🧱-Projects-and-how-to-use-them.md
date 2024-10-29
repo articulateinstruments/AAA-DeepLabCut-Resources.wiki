@@ -6,7 +6,7 @@ AAA does not use filenames to store recordings. Instead they are uniquely refere
 A recording may consist of a collection of several data streams. For example a recording may consist of speech acoustics and ultrasonic data from the Micro. But a recording can also contain Splines generated from the ultrasound data, analysis values generated from the splines, annotation labels. All of these data streams are time-tagged and managed by the AAA software.
 
 #### **You may wish to create one project per client/participant** so that each project is a manageable size or a group of clients can be stored in a project. 
-This will allow comparisons to be performed between clients within the software but take care that the project does not become unmanageably large particularly in the time required to back It up. If your project does become larger than you would like, you can use the [copy project option](https://github.com/search?q=org%3Aarticulateinstruments+create+copy+project&type=wikis) to transfer a subset of clients or recordings to another project. 
+This will allow comparisons to be performed between clients within the software but take care that the project does not become unmanageably large particularly in the time required to back It up. If your project does become larger than you would like, you can use the [Create Copy Project](https://github.com/search?q=org%3Aarticulateinstruments+create+copy+project&type=wikis) tool to transfer a subset of clients or recordings to another project. 
 
 ***
 ### Typical storage requirements 
