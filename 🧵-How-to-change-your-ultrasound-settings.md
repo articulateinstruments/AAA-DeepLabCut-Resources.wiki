@@ -200,4 +200,4 @@ These controls affect the behavior of your ultrasound probe.
 
 ***
 If you have changed the settings, you should make a test recording to check that they work correctly for you.
-# Next: [How to make a recording in AAA...](https://github.com/search?q=org%3Aarticulateinstruments+how+OR+to+AND+record&type=wikis)
+# Next: [How to make a recording in AAA...](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-How-to-record-data)
