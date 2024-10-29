@@ -41,7 +41,7 @@ These controls affect the behavior of your ultrasound probe.
 > 
 > <details>
 >   <summary><i>(Click here for more explanation.)</i></summary>
->   <br>The depth should be enough so that you can see the tongue surface when it is pushed against the palate. 80mm is large enough for the tongue to always be in view for most adult human males. However, if your participant has a lot of fat on their neck then you might need to increase this because the probe being further from the vocal tract. If possible, use the probe on your largest participant while asking them to repeat a /k/ sound and adjust the depth so that the tongue touching the palate is always visible.
+>   <br>The depth should be enough so that you can see the tongue surface when it is pushed against the palate. 80mm is large enough for the tongue to always be in view for most adult human males. However, if your participant has a lot of fat on their neck then you might need to increase this because the probe is further from the vocal tract. If possible, use the probe on your largest participant while asking them to repeat a /k/ sound and adjust the depth so that the tongue touching the palate is always visible.
 > </details>
 
 ***
