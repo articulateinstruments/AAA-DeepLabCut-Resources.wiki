@@ -61,9 +61,9 @@ To add a new prompt to the end of the list, click below the bottom entry or righ
 ![image](https://github.com/user-attachments/assets/a4e54ced-154f-48ea-99df-fdae4024e3ea)
 
 <details><summary><img src=
-"https://github.com/user-attachments/assets/61627b97-af7b-4291-a6d5-45b6b512dfad"
+"https://github.com/user-attachments/assets/0b003580-dc4c-467a-83e6-46513bfbb82a"
 ></summary><sup>
-Lines can be multiselected using click and drag, Shift-Click or Ctrl-Click. Use cut Ctrl-X and paste Ctrl-V options to move groups of prompts to different positions.
+Lines can be multi-selected using click and drag, Shift-Click or Ctrl-Click. Use cut Ctrl-X and paste Ctrl-V options to move groups of prompts to different positions.
 </sup></details>
 
 ![Right-Click](https://github.com/user-attachments/assets/ee27277a-1278-414c-b71e-f964ca5fd0fb) Right-click for a menu of options.
