@@ -187,7 +187,7 @@ These controls affect the behavior of your ultrasound probe.
 >
 > **If you are using a lip video camera then you should tick the box, and set the number to 1000 milliseconds. If you are not using a lip video camera then you should untick the box.**
 > 
-> If you are recording lip video and ultrasound at the same time then the ultrasound must wait before starting. This is so that the video and the ultrasound can both synchronize with the audio correctly. The `Delay acq.` checkbox controls whether AAA should wait before starting to record ultrasound so it doesn't interfere with video synchronization. 
+> If you are recording lip video and ultrasound at the same time then the ultrasound must wait before starting. This is so that the video and the ultrasound can both synchronise with the audio correctly. The `Delay acq.` checkbox controls whether AAA should wait before starting to record ultrasound so it doesn't interfere with video synchronization. 
 > 
 > If the checkbox is ticked then AAA will wait before starting to record ultrasound. If the box is not ticked then AAA will start recording ultrasound immediately when you click 'Record'.
 > 
@@ -195,7 +195,7 @@ These controls affect the behavior of your ultrasound probe.
 > 
 > <details>
 >   <summary><i>(Click here for more explanation.)</i></summary>
->   <br>If you are recording ultrasound and/or video then these kinds of data need to be synchronized with the audio. We synchronize data using the 2nd audio channel by broadcasting electronic signals ("sync signals") onto it from the PStretch and the SyncBrightUp. If you are recording both ultrasound and video then it is important that the sync signals aren't sent at the same time or else they will interfere. To do this, these Delay Acquisition controls let you delay the start of ultrasound recording so its sync signals begin after the sync signal from the video has been successfully broadcast. 
+>   <br>If you are recording ultrasound and/or video then these kinds of data need to be synchronised with the audio. We synchronise data using the 2nd audio channel by broadcasting electronic signals ("sync signals") onto it from the PStretch and the SyncBrightUp. If you are recording both ultrasound and video then it is important that the sync signals aren't sent at the same time or else they will interfere. To do this, these Delay Acquisition controls let you delay the start of ultrasound recording so its sync signals begin after the sync signal from the video has been successfully broadcast. 
 > </details>
 
 ***
