@@ -62,13 +62,13 @@ The Video Setup dialog contains 5 pages which you can navigate using the tabs at
 ![image](https://github.com/user-attachments/assets/692b36d8-466f-4e76-9157-0289414682c8)
 
 These should not need to be changed. On *very rare* occasions, it may be necessary to adjust the Tone Threshold and Pulse Threshold values.  
-**Tone Frequency** should always be 1000  
-**Tone threshold** sets the level at which the tone in the sync signal is detected and will usually be positive and in the range 20-60. Observe the sync signal and note the amplitude and polarity of the 4 tones at the start  as a percentage of the y-axis then adjust the threshold to detect this level of signal.    
-**Pulse threshold** sets the level at which 10 vertical sync pulses are detected and is often negative and less than the magnitude of the tone threshold. Observe the sync signal and note the amplitude and polarity of the 14 pulses as a percentage of the y-axis then adjust the threshold to detect this level of signal.  Default of \-10 should work for most signals.  
-**Beep Length** should be set to the duration of the sync tone pulses \= 50ms. In exceptional circumstances if the sync signal has been distorted then this duration can be shortened to cope.  
-**Beep/flash delay** AAA waits until this number of video frames have been received before issuing the command to produce a beep to trigger the synchronisation.  This ensures the flash appears in the recorded data.  
-**Approx frame rate** should be kept set anywhere in the range 25-30  
-**Flash must be within X ms** AAA only looks up to this maximum amount of time from the start of the file for the flash. By default it is set to 1.5 seconds. If for any reason the flash is delayed beyond 1.5 seconds, this value can be extended.
+* **Tone Frequency** should always be 1000  
+* **Tone threshold** sets the level at which the tone in the sync signal is detected and will usually be positive and in the range 20-60. Observe the sync signal and note the amplitude and polarity of the 4 tones at the start  as a percentage of the y-axis then adjust the threshold to detect this level of signal.    
+* **Pulse threshold** sets the level at which 10 vertical sync pulses are detected and is often negative and less than the magnitude of the tone threshold. Observe the sync signal and note the amplitude and polarity of the 14 pulses as a percentage of the y-axis then adjust the threshold to detect this level of signal.  Default of \-10 should work for most signals.  
+* **Beep Length** should be set to the duration of the sync tone pulses \= 50ms. In exceptional circumstances if the sync signal has been distorted then this duration can be shortened to cope.  
+* **Beep/flash delay** AAA waits until this number of video frames have been received before issuing the command to produce a beep to trigger the synchronisation.  This ensures the flash appears in the recorded data.  
+* **Approx frame rate** should be kept set anywhere in the range 25-30  
+* **Flash must be within X ms** AAA only looks up to this maximum amount of time from the start of the file for the flash. By default it is set to 1.5 seconds. If for any reason the flash is delayed beyond 1.5 seconds, this value can be extended.
 
 ## Video Setup tab
 
