@@ -70,7 +70,7 @@ These should not need to be changed. On *very rare* occasions, it may be necessa
 **Approx frame rate** should be kept set anywhere in the range 25-30  
 **Flash must be within X ms** AAA only looks up to this maximum amount of time from the start of the file for the flash. By default it is set to 1.5 seconds. If for any reason the flash is delayed beyond 1.5 seconds, this value can be extended.
 
-***Video Setup tab***
+## Video Setup tab
 
 ![image](https://github.com/user-attachments/assets/b6707bb1-e113-4718-874c-1256709f5e69)
 
@@ -83,7 +83,7 @@ These values may be changed from the default if you feel the recorded image need
 **Get, Stop and Re-initialise**  
 If the live image freezes for any reason, it is possible to restart it by clicking the   button.
 
-***Memory setup***
+## Memory setup
 
 **Measure available memory**  
 Click this button to find out how much free memory is currently available on your PC
@@ -117,7 +117,7 @@ If you know that the video output of your ultrasound machine lags behind the act
 
 The batch sync   button will set the rate and synchronise all the recordings for the date range specified in the adjacent boxes. It uses the rate specified in the frame rate box. If the de-interlace box is checked then it will also de-interlace video first. This can take some time as each recording needs to be loaded in turn. If the "Current Client Only" checkbox is checked then only the recordings on the specified date for the current client will be synchronised. This helps limit the number of recordings processed in one batch.
 
-**Adjust Old Recordings**  
+## Adjust Old Recordings
 The Adjust Old Recordings tab allows manual offsetting of the video data relative to the audio. Use this to manually offset the video data relative to the waveform. 
 
 ![image](https://github.com/user-attachments/assets/0884b9c5-5586-460e-9753-d606f886249b)
