@@ -109,7 +109,7 @@ _In AAA version 221.3.8 and earlier:_
 ### Synchronising many recordings at once using the settings you chose
 
 If you want to synchronise many recordings as a single batch process, you can choose which recordings you want to be synchronised:
-* You must specify a range of dates. Every recording that is on one of these dates or in between them will be synchronized.
+* You must specify a range of dates. Every recording that is on one of these dates or in between them will be synchronised.
 * You must choose if you want only the recordings that were made for your currently selected client to be synchronised _(the `current client only` box is ticked)_ or if you want the recordings for all clients between the dates to be synchronised _(the `current client only` box is not ticked)_.
 * You must choose if you want the ultrasound frames to be moved to the right (further into the future) relative to the audio by an extra amount, using the shift/offset number. If you don't want them to be moved by an extra amount, set the shift/offset to zero.
 
