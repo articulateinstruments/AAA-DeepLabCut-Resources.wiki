@@ -15,7 +15,7 @@ To open the Video Setup dialog, please right-click the video display and choose 
 The Video Setup dialog contains 5 pages which you can navigate using the tabs at the top:
 
 * **Sync Hardware**
-  <br>This page lets you choose how your video data will be time-synchronized with your audio data.
+  <br>This page lets you choose how your video data will be time-synchronised with your audio data.
   <br>You should set this up before you start recording.
   <br>
 
