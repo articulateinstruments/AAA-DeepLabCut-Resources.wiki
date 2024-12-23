@@ -17,7 +17,7 @@ These controls affect the behavior of your ultrasound probe.
 ### Important: The settings you choose here will affect your data gathering!
 **You cannot retroactively change these settings for a recording you have already made**. It is important to choose settings which let you see everything that you want to gather data about. If you make a recording and find that it is too hard to see, then you will have to change the ultrasound settings and/or change how you use the probe with your participant, and then make the recording(s) again.
 
-### We recommend that you use the probe on yourself or a participant while you adjust these settings.
+### We recommend that you use the probe on yourself or a friend while you adjust these settings.
 <details>
   <summary><i>(Click here for help with how to hold the ultrasound probe.)</i></summary>
   <br>How you use the probe depends on what research question you want to answer. Most speech and swallowing research uses ultrasound to look at a midsaggital plane through the vocal tract (which means front-to-back and top-to-bottom, but unable to see left-to-right). To do this, hold the probe under the chin so that the curve of the probe surface follows the curve of the neck. Push the probe into the neck so that it is touching the skin. You might need to adjust how much force you use to push the probe into the neck so that you can see a good ultrasound image, but don't use too much force or it will be uncomfortable. Please try it on yourself before using it on a participant. You can move the probe around on your neck while looking at the ultrasound image on screen, and you can rotate the probe front-to-back. For a good midsagittal image, the probe should be symmetrically in the middle in the left-to-right axis. 
