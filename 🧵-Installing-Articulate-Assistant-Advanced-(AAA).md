@@ -242,7 +242,7 @@
 ***
 3. **Run Echo Wave II**:
 
-   Open the _Windows_ Start Menu and search for "**Echo Wave II**", then click on it, or look in the "TELEMED" folder in the Start Menu.
+   Open the _Windows_ Start Menu and search for "**Echo Wave II**", then right-click on it and **Run as Administrator**, or look in the "TELEMED" folder in the Start Menu.
 
    ![Image12](https://github.com/user-attachments/assets/e92576d6-caea-4506-bcc5-89db1d6a7725)
 
