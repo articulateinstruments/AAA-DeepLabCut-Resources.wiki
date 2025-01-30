@@ -42,6 +42,7 @@ The Video Setup dialog contains 5 pages which you can navigate using the tabs at
   <br>This page provides a way to access the DeepLabCut controls, which you can use to view an estimate of the tongue surface shown overlaid on your tongue in real-time.
   <br>
 
+
 ## How to synchronise video data with audio and ultrasound
 1. On the `Sync Hardware` page please select whether you have a SyncBrightUp device, a BrightUp device _(older; no longer sold)_, or no video sync device.
 2. Select which audio `Channel number` your sync device is connected to. If you have followed the [hardware setup guide](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-How-to-set-up-your-hardware-correctly) then please use **Channel 2**.
@@ -57,6 +58,14 @@ The Video Setup dialog contains 5 pages which you can navigate using the tabs at
 7. Close the Video Setup dialog you have been using.
 8. Click on one of your recordings to view it. 
 9. Look through the recording by clicking and dragging the mouse in the [video timeline](https://github.com/search?q=org%3Aarticulateinstruments+Video+OR+Chart+OR+Timeline+OR+Task+OR+Window&type=wikis) _(aka. video chart)_ and verify that a white square appears in the top-left corner of the video at the same time as the 4 tones of the video sync signal occur in the audio channel that you selected in part 2 above.
+
+## How the SyncBrightUp works
+The SyncBrightUp provides accurate synchronisation between video and audio data by recording special synchronisation information when you make a recording. To use the device, you must have it [[correctly connected to your video and audio devices|🧵 How to set up your hardware correctly]] at the time you make the recording.
+
+A video which was recorded with a SyncBrightUp should briefly show a white square in the top-left corner of the video for the duration of a large pulse on the audio sync channel (one of the two sound channels), as shown below:
+<br>[![Animation showing the sync pulse and white sync square](Pages/Basics-of-Recording-and-Analysis/sync_square.gif)](Pages/Basics-of-Recording-and-Analysis/sync_square.gif)
+
+
 
 ## Advanced settings
 ![image](https://github.com/user-attachments/assets/692b36d8-466f-4e76-9157-0289414682c8)
