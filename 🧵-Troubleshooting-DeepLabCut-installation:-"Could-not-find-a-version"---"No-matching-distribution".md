@@ -11,8 +11,6 @@ Pip subprocess error:
 <br>CondaEnvException: Pip failed
 </sup></details>
 
-### If so, please continue reading this page.
-___
 
 **If you get this error then it is probably because you already had Anaconda or Miniconda installed on your computer before you installed AAA**. For an unknown reason, this causes a newly installed instance of Miniconda to be unable to download DeepLabCut.
 
