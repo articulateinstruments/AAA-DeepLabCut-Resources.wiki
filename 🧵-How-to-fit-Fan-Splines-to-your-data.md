@@ -1,5 +1,7 @@
 ### [If you are unsure what type of Spline to use, we recommend 2D splines instead of Fan Splines.<br>You can click here for a tutorial on 2D Splines](🧵-How-to-automatically-fit-Splines-to-your-recordings)
 
+If you are sure you want to use Fan Splines, please read the tutorial below.
+
 Set up a Fan for your data
 --------------------------
 Fan grids have two main functions
