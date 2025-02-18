@@ -1,6 +1,11 @@
-The Edit Splines dialog is the interface for creating and editing splines based on either ultrasonic or video data. To access the Edit Splines dialog, ![Right-Click](https://github.com/user-attachments/assets/ee27277a-1278-414c-b71e-f964ca5fd0fb) right-click on the ultrasonic display in any task window or the video display.
+> Contents of this page:
+> * [How to fit splines to one recording](#How-to-fit-splines-to-one-recording)
+> * [How to fit splines to many recordings at once](#How-to-fit-splines-to-many-recordings-at-once)
 
-![image](https://github.com/user-attachments/assets/7afa5997-ee0e-4ffa-a61e-ecaee54dbfe8)
+***
+### How to fit splines to one recording
+
+1. Load the recording you want to fit a spline to.
 
 <details><summary><img src=
 "https://github.com/user-attachments/assets/1d8fcb68-bda6-422d-999f-bedee8b7d7b1"
@@ -8,21 +13,24 @@ The Edit Splines dialog is the interface for creating and editing splines based 
 Ultrasonic and video data streams are stored and processed separately and when splines are generated they are associated with either video or ultrasonic. This prevents lip video splines appearing on an ultrasonic tongue image and vice versa.
 </sup></details>
 
+2. Open the Edit Splines dialog. To do this, ![Right-Click](https://github.com/user-attachments/assets/ee27277a-1278-414c-b71e-f964ca5fd0fb) right-click on the ultrasonic display in any task window or the video display.
+
+![image](https://github.com/user-attachments/assets/7afa5997-ee0e-4ffa-a61e-ecaee54dbfe8)
+
+3. Use the tabs at the top to go to the `Fit Spline` tab.
+4. Choose `DeepLabCut` as the `Autofit Method`.
+5. Click `Go to Batch DeepLabCut Settings`.
+
+![image](https://github.com/user-attachments/assets/e6454022-4df7-4642-ad38-dd62be190599)
+![image](https://github.com/user-attachments/assets/219d31de-7688-4385-9205-c7e228c7a7ab)
+
+
+
 ***
-### DeepLabCut Batch Process 
+### How to fit splines to many recordings at once
+Batch Splining does the same process as you did to fit a spline for one recording, but repeats it automatically for as many recordings or annotations as you want across any number of Clients within a project. This means you only have to choose the splining settings once at the start, then it will fit all the specified splines according to those settings.
+
 It is recommended to use the fully automatic DeepLabCut Batch processing to spline every frame for every recording in the session that has just been recorded.  There are different models for splining tongue contours or front facing lip camera. If you have an ordinary CPU processor then this might take as long as 20 times real time (i.e. 30 minutes of recorded might take 10 hours to process).  For a faster processor more like 8 x real-time ( i.e. 4 hours for 30 minutes of data) and if you have an NVIDIA GPU configured then more like 2 x real-time (i.e. 1 hour for 30 minutes of data). This process will estimate the contour at the timepoint when the ultrasonic/video frame is generated and the spline will be linearly interpolated for time points in between.
-
-1. Use the batch sync process (see separate section) to make sure all your recordings are synchronised for audio-video and audio-ultrasonic. 
-
-<details><summary><img src=
-"https://github.com/user-attachments/assets/897467b6-357d-4176-a163-c0e2f2cf49fe"
-></summary><sup>
-Ultrasonic data is only synchronised when viewed for the first time and video data is not automatically synchronised.  Both require explicit batch synchronisation to be sure.
-</sup></details>
-
-![image](https://github.com/user-attachments/assets/57faaea2-c306-4cd4-b016-5df3ec57b558)
-
-Tick marks above ultrasonic chart should line up with pulses on channel 2.
 
 2. Select the **Fit Spline** tab.
 
