@@ -85,3 +85,55 @@ Alice reconsiders the analysis she wishes to perform on her data and decides to 
 
 [![Image showing the spline formatting tools, including the checkbox to toggle spline visibility](Pages/Basics-of-Recording-and-Analysis/SplineFormatting.png)](Pages/Basics-of-Recording-and-Analysis/SplineFormatting.png)
 
+
+Batch fitting splines to many recordings at once
+------------------------------------------------
+
+Batch Fan Splining works by first defining one or more splines to act as a template: you only do this once, and then when you run the batch process each of these template splines will be automatically duplicated once for every recording being processed. Each of these sets of duplicated splines will then be used as the starting point from which to run the chosen tracking algorithm within each recording. So each time the batch process loads a new recording, it will paste the copied splines once, and then use them as the initial state of the splines when it runs the tracking algorithm for the recording.
+
+The special splines called `Roof` and `Min Tongue`, as explained earlier, define the upper and lower limits within which the algorithms will try to search for the tongue. This is especially important here because we want the spline to fit the tongue surface most correctly in each recording, and to do that those upper and lower limits need to include the full range of tongue movements but also exclude as many bright areas as possible which aren't part of the tongue surface. The challenge is that we need to create **one** position/shape of `Roof` and `Min Tongue` which will be used as the limits for **every** recording. _(You can make exceptions where you use a different `Roof` and `Min Tongue` for individual recordings in your batch, and this will be explained next.)_
+
+The process may seem complicated, but it will become clearer as we walk through an example.
+
+Alice plans to batch spline all the recordings she has made so far of her participant. She knows that she will need to define the `Roof` and `Min Tongue` as limits for tracking all her recordings, so she loads a few of her recordings and looks through them to familiarise herself with the limits of her participant's tongue movements. Alice chooses an arbitrary recording of her participant and opens the `Edit Splines` dialog by right-clicking on the ultrasound display. She clicks `New Spline` and selects `Fan Spline Tongue/Roof/Min` to create a `Tongue`, `Roof` and `Min Tongue` spline.  Alice selects each of `Tongue`, `Roof` and `Min Tongue` in turn and clicks and drags her mouse cursor on the ultrasound display to draw the shape she wants for each, according to where she wants the upper and lower limits for all recordings. The 'Tongue' should be in a neutral position below the 'roof' and above the 'MinTongue' splines.
+
+Alice now needs to save these `Tongue`, `Roof` and `Min Tongue` splines as a template to be used later in batch processing. Alice clicks on the `Template` tab at the top of the dialog. Here, she can see a list of all the splines currently in this recording. She clicks on the checkboxes to select `Tongue`, `Roof` and `Min Tongue` and she leaves all other splines unchecked, then she types in a name for her template into the field to the left: she chooses a name that will help her remember what this template is for. She then clicks `Save`. _(You can also `Save to File...` and back up the saved template or move it to other computers, for example sending it by email)_.
+
+[![Image showing creation of a template by selecting 2 splines, typing in a name, and clicking Save](Pages/Basics-of-Recording-and-Analysis/BatchSplining_TemplateCreation_Small.png)](Pages/Basics-of-Recording-and-Analysis/BatchSplining_TemplateCreation.png)
+
+Now that Alice has saved her `Tongue`, `Roof` and `Min Tongue` splines as a template, she no longer needs to keep them as splines in the recording she made them in, and she can safely delete them.
+
+Alice is almost ready to start the automated batch splining process, but first she needs to choose which algorithm to use. She clicks on the tab `Fit Spline` at the top of the dialog, and chooses an algorithm in the [same way as she did for splining a single recording](#splining-fan-splines). There is no need to select any keyframes at this stage, and any keyframe selections here will not be used. _She does **not** click on the button to process the current recording._
+
+Next Alice clicks on the 'Fit Spline' tab at the top o the dialog and selects the 'Track' option from the 'FanSplines' autofit methods.
+
+Next, Alice clicks on the `Template` tab again at the top of the dialog. This time, she clicks on the `Batch Load` sub-tab near the top. Here, Alice can see on the left a list of all templates she has previously saved, including her template she has just recently saved from her `Tongue`, `Roof` and `Min Tongue` splines. She clicks on it in the list on the left, and on the right those `Tongue`, `Roof` and `Min Tongue` splines appear. Alice wants to provide the `Tongue`, `Roof` and `Min Tongue` splines to the batch process to define the tongue initial position and upper and lower tracking limits, so she ensures that the checkboxes for the three splines are ticked on the right by clicking on them. _(If you want to load a template from a file instead, you can click on the `Browse...` button and select the appropriate file on your computer.)_
+
+[![Image showing the template loading page, with Roof and Min Tongue splines selected](Pages/Basics-of-Recording-and-Analysis/BatchSplining_LoadTemplate_Small.png)](Pages/Basics-of-Recording-and-Analysis/BatchSplining_LoadTemplate.png)
+
+Next, Alice clicks the `Batch` tab at the top of the dialog, and then the `Choose Recordings` sub-tab beneath it. This is where Alice needs to specify which recordings should be automatically processed.
+
+[![Image showing the buttons used to choose what data should be batch processed](Pages/Basics-of-Recording-and-Analysis/BatchSplining_ChooseRecordings_Small.png)](Pages/Basics-of-Recording-and-Analysis/BatchSplining_ChooseRecordings.png)
+
+First, Alice must choose whether the automatic batch splining should process each selected recording in its entirety, or only spline certain annotations (which could be all annotations if that is desired). She wants to process entire recordings, so she clicks on the `Recordings` button.
+
+Next, she clicks on `Change Filter`. This shows a new dialog with 3 tabs: `Client`, `Recording` and `Sort`.
+
+[![Image showing the Filter dialog, with arbitrary example settings shown](Pages/Basics-of-Recording-and-Analysis/BatchSplining_FilterDialog_Small.png)](Pages/Basics-of-Recording-and-Analysis/BatchSplining_FilterDialog.png)
+
+Alice clicks on each tab in turn and selects the options available to specify what data she wants the batch splining to operate on. She wants to batch spline all the recordings for her "Participant A": to do this she could either choose `Current Client` if she had a recording from "Participant A" currently loaded in AAA, or alternatively she could click `Filter on Client` and use the options to specify the client she wants. Furthermore, because Alice wants **all** the recordings for "Participant A" to be batch splined, she chooses `All Recordings`. The `Sort` tab defines the order in which the recordings or annotations will be processed, but does not affect which data gets processed. Alice clicks `OK` at the bottom of the dialog to close and save her choices.
+
+> _The conditions that you can specify in the three tabs combine both within each tab and also across tabs with 'AND'. Regular Expressions are parsed by the TRegExpr library which supports most but not all modern regex functionality._
+
+The large white box on this dialog page now shows a list of all the recordings that Alice has specified. She visually inspects the list to double-check that it looks correct.
+
+Next, Alice clicks on the `Process Batch` sub-tab at the top. This page shows a summary of all the choices she's made so far.
+
+[![Image showing the Process Batch sub-tab with only Tongue selected for tracking](Pages/Basics-of-Recording-and-Analysis/BatchSplining_ProcessBatch_Small.png)](Pages/Basics-of-Recording-and-Analysis/BatchSplining_ProcessBatch.png)
+
+Alice wants to track the tongue. She's not interested in the Hyoid or Mandible at this time, but she checks the boxes to track them anyway, so she can make them invisible afterwards and they will be available if she changes her mind. The `Crop tongue with` selection allows you to make all spline knots to the left of the hyoid and to the right of the mandible (respective to the probe origin) automatically have confidence of zero (and thus be invisible), which may be useful in certain research projects. Alice leaves them unchecked.
+
+It is now time for the automatic processing: Depending on the amount of data you have chosen to be automatically batch processed, and depending on the power of your computer's processor, this might take a long time. Tracking on video data (including ultrasound systems that provide video data to AAA) is significantly slower to process than raw ultrasound data. The first time you process, it is recommended to enable `Monitor Progress` in the bottom-right, which slows down processing but shows you a live visualisation of the automated spline fitting so you can verify it's doing what you want. If you have a very large amount of data to process you might then want to disable `Monitor Progress` if you are satisfied that it's doing what you expect.
+> There are many factors that affect processing time so it's very hard to estimate. One user of AAA might find that their batch processing is ten times faster than another user's because of differences in their computer, the nature of their data and the algorithm(s) they've chosen. The only thing you can do is try it for yourself and find out. Processing progress across all your selected data is displayed in the progress bar at the bottom of dialog, and depending on the algorithm you're using there might also be an additional progress bar showing progress through each individual recording too.
+
+Be careful because you cannot undo any batch changes you make; it's always good practice to keep incremental backups of your work. When you are happy with all the options you have selected, click the `Process` button to begin.
