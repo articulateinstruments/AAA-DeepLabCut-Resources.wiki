@@ -17,12 +17,26 @@ Ultrasonic and video data streams are stored and processed separately and when s
 
 ![image](https://github.com/user-attachments/assets/7afa5997-ee0e-4ffa-a61e-ecaee54dbfe8)
 
+![image](https://github.com/user-attachments/assets/e6454022-4df7-4642-ad38-dd62be190599)
+
 3. Use the tabs at the top to go to the `Fit Spline` tab.
 4. Choose `DeepLabCut` as the `Autofit Method`.
 5. Click `Go to Batch DeepLabCut Settings`.
 
-![image](https://github.com/user-attachments/assets/e6454022-4df7-4642-ad38-dd62be190599)
 ![image](https://github.com/user-attachments/assets/219d31de-7688-4385-9205-c7e228c7a7ab)
+
+<details><summary>
+6. <i>[Optional]</i> Click on `Choose DeepLabCut Model / Settings` and select which DeepLabCut model you would like to use to add splines to your data. <br><i>(Click here for an image showing this)</i>
+</summary><sup>
+<br><img src=
+"https://github.com/user-attachments/assets/7a549ac2-5708-4f39-9655-a74c78d48489"
+>
+</sup></details>
+
+7. Use the list on the right to select which splines you want to be added to your data.
+8. Use the controls in the bottom-left to inform AAA which direction the tongue-tip is facing in the ultrasound image.
+9. To initiate the automatic spline fitting process, click `Process`.
+
 
 
 
