@@ -39,9 +39,11 @@ AAA uses a [[simple drag-and-drop system|🧱 Task Windows]] to clip together us
 
 You can click on the image above to see labels showing each tool.
 
->[**Note:** The **_ultrasonic_** data recorded by EchoB, Micro, Ultrasonix and Art systems is held as raw scanline data in AAA and is distinct from the **_video_** stream which may contain camera images or images imported from other ultrasound systems.]
-
-
+<details><summary><img src=
+"https://github.com/user-attachments/assets/42fb2253-3c90-4d11-9b04-cd934d20ab9f"
+></summary><sup>
+The ultrasonic data recorded by EchoB, Micro, Ultrasonix and Art systems is held as raw scanline data in AAA and is distinct from the video stream which may contain camera images or images imported from other ultrasound systems.
+</sup></details>
 
 
 Creating a new project
