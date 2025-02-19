@@ -32,7 +32,7 @@ Ultrasonic and video data streams are stored and processed separately and when s
 ![image](https://github.com/user-attachments/assets/219d31de-7688-4385-9205-c7e228c7a7ab)
 
 <details><summary>
-6.  <i>[Optional]</i> Click on `Choose DeepLabCut Model / Settings` and select which DeepLabCut model you would like to use to add splines to your data. <br><i>(Click here for an image showing this)</i>
+6.  <i>[Optional]</i> Click on <code>Choose DeepLabCut Model / Settings</code> and select which DeepLabCut model you would like to use to add splines to your data. <br><i>(Click here for an image showing this)</i>
 </summary><sup>
 <br><img src=
 "https://github.com/user-attachments/assets/7a549ac2-5708-4f39-9655-a74c78d48489"
@@ -86,7 +86,7 @@ Check that the specification at the top confirms:
 * It is set to spline every ultrasound frame.
 
 <details><summary>
-6.  <i>[Optional]</i> Click on `Choose DeepLabCut Model / Settings` and select which DeepLabCut model you would like to use to add splines to your data. <br><i>(Click here for an image showing this)</i>
+6.  <i>[Optional]</i> Click on <code>Choose DeepLabCut Model / Settings</code> and select which DeepLabCut model you would like to use to add splines to your data. <br><i>(Click here for an image showing this)</i>
 </summary><sup>
 <br><img src=
 "https://github.com/user-attachments/assets/7a549ac2-5708-4f39-9655-a74c78d48489"
