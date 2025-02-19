@@ -1,3 +1,9 @@
+<details><summary><img src=
+"https://github.com/user-attachments/assets/ba954ca8-99b5-4516-beb6-5a70312367f5"
+></summary><sup>
+You can only automatically fit 2D splines with machine learning if you installed this optional feature when you installed AAA. If you don’t have it, you can add it to your existing installation of AAA by running the AAA installer again, and selecting only the machine learning component during installation.
+</sup></details>
+
 > Contents of this page:
 > * [How to fit splines to one recording](#How-to-fit-splines-to-one-recording)
 > * [How to fit splines to many recordings at once](#How-to-fit-splines-to-many-recordings-at-once)
@@ -26,7 +32,7 @@ Ultrasonic and video data streams are stored and processed separately and when s
 ![image](https://github.com/user-attachments/assets/219d31de-7688-4385-9205-c7e228c7a7ab)
 
 <details><summary>
-6. <i>[Optional]</i> Click on `Choose DeepLabCut Model / Settings` and select which DeepLabCut model you would like to use to add splines to your data. <br><i>(Click here for an image showing this)</i>
+6.  <i>[Optional]</i> Click on `Choose DeepLabCut Model / Settings` and select which DeepLabCut model you would like to use to add splines to your data. <br><i>(Click here for an image showing this)</i>
 </summary><sup>
 <br><img src=
 "https://github.com/user-attachments/assets/7a549ac2-5708-4f39-9655-a74c78d48489"
