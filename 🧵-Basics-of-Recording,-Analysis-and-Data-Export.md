@@ -30,7 +30,7 @@ When you first start AAA, it will probably look something like this:
 
 [![Image showing a common layout of AAA](Pages/Basics-of-Recording-and-Analysis/task_window_record_ultrasonic.gif)](Pages/Basics-of-Recording-and-Analysis/task_window_record_ultrasonic_alt.png)
 
-So what are we looking at here? AAA uses a [[simple drag-and-drop system|🧱 Task Windows]] to clip together useful tools and displays into one big window we can work with easily. In the above image there are 5 tools present:
+AAA uses a [[simple drag-and-drop system|🧱 Task Windows]] to clip together useful tools and displays into one big window we can work with easily. In the above image there are 5 tools present:
  - **Prompt List** _(Used to create and curate prompts and load recordings)_
  - **Ultrasonic Display** _(Shows a live readout of the ultrasound or the recorded ultrasound data)_
  - **Audio Timeline** _(Shows a live readout of the audio waveform or the recorded audio data, which you can click in to navigate)_
@@ -41,6 +41,9 @@ You can click on the image above to see labels showing each tool.
 
 >[**Note:** The **_ultrasonic_** data recorded by EchoB, Micro, Ultrasonix and Art systems is held as raw scanline data in AAA and is distinct from the **_video_** stream which may contain camera images or images imported from other ultrasound systems.]
 
+
+
+
 Creating a new project
 ----------------------
 AAA always starts in a demonstration project. It is not possible to record or import data into a demonstration project. A new project must be created (or a previously created project must be opened).
@@ -48,6 +51,8 @@ AAA always starts in a demonstration project. It is not possible to record or im
 Alice is just starting her new research, so she wants to create a AAA project for it. She uses the menu at the top to select `File` → `Create/Copy Project` and then fills in the project details and the details of her participants. When she creates the project it is empty and contains no prompts. In AAA you _must_ have a prompt to record. To create some prompts, Alice right-clicks the empty prompts-list and selects `Edit` → `Edit Prompt List...`. This process is shown below.
 
 [![Animation showing creating a project and creating a prompt](Pages/Basics-of-Recording-and-Analysis/create_project.gif)](Pages/Basics-of-Recording-and-Analysis/create_project.gif)
+
+
 
 
 Recording Data
@@ -72,6 +77,8 @@ This `Record Ultrasonic plus Video` task-window contains tools and displays we a
 Alice's recordings from earlier are still present in the prompt list. To keep things organised, Alice decides to make a separate prompt list for her simultaneous ultrasound, audio and video data, so she edits the [prompt-list](https://github.com/search?q=org%3Aarticulateinstruments+prompt+list&type=wikis) again by right-clicking it and this time she uses the menu at the top to select `List`→`New...` and creates a new empty list. She then uses the text box to the right to type in her new prompts, with each prompt on a new line, and presses `OK` when done. The recordings from earlier are still present, because those recordings are attached to this client _(participant)_. Alice now selects a new prompt in the list by clicking on its text, and presses [![record](Pages/Basics-of-Recording-and-Analysis/record_button.png)](Pages/Basics-of-Recording-and-Analysis/record_button.png).
 
 #### (If you want more help on how to record data, please [click here](https://github.com/search?q=org%3Aarticulateinstruments+how+OR+to+OR+record+OR+recording&type=wikis).)
+
+
 
 
 Synchronising data
@@ -122,6 +129,8 @@ Occasionally, the synchronisation will not align the white square with the audio
 If you want more information about synchronisation you can read more about it [here](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-How-to-synchronise-ultrasound-(eg.-Micro-system%2C-EchoB)).
 
 
+
+
 Annotating Regions of Data
 --------------------------
 Alice wants to investigate phonemes for her research, so she wishes to annotate regions of her data with labels showing the phonemes. For this, she uses the annotation tool in AAA, which is a powerful tool because it allows for many operations to be done on specific annotations, for example exporting splined videos and other subsets of data for all instances of a retroflex `ɻ`.
@@ -137,6 +146,8 @@ To add an annotation, click and drag within the audio timeline to select a regio
 To zoom into a region of the recording to allow more precision, you can click and drag in the audio timeline and then right-click the selected region and click `Zoom`; to return to seeing the full recording, click anywhere in the audio timeline once so there is no region selected, then right-click and click `Zoom` similarly to before.
 
 [![Animation showing zooming, adding annotations and then deleting them](Pages/Basics-of-Recording-and-Analysis/annotation_add_delete_zoom.gif)](Pages/Basics-of-Recording-and-Analysis/annotation_add_delete_zoom.gif)
+
+
 
 
 Splining data
@@ -194,6 +205,8 @@ In the `Edit Splines` dialog, in the `Batch` tab at the top there is a `Change S
 [![Image showing the Change Splines sub-tab with the Hyoid and Mandible selected for Hiding, to make them invisible](Pages/Basics-of-Recording-and-Analysis/BatchSplining_ChangeSplines_Small.png)](Pages/Basics-of-Recording-and-Analysis/BatchSplining_ChangeSplines.png)
 
 The list on the left shows every spline for every client in your currently loaded project. You can choose to only affect a subset of your project's splines by using the `Choose Recordings` sub-tab above and proceeding to `Filter` the data, for example only affecting splines in recordings between certain dates. In the `Change Splines` sub-tab you can select splines on the left by clicking on their individual checkboxes, then on the right choose what you would like to change about them. You can select multiple things on the right and they will all be applied to all the selected splines on the left when you click `Change All`. Be careful because you cannot undo any batch changes you make; it's always good practice to keep incremental backups of your work.
+
+
 
 Analysing and measuring data using Analysis Values
 --------------------------------------------------
@@ -271,6 +284,8 @@ In the chart editor, she uses the `Chart` tab at the bottom to `Add` a new chart
 Alice can keep specific Analysis Values overlaid for visual comparison while keeping others separate.
 
 [![Animation showing multiple charts of analysis values which each show changing ultrasonic data over time](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionDemo.gif)](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionDemo.gif)
+
+
 
 
 Exporting Data
