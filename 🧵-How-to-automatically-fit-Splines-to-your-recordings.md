@@ -44,13 +44,57 @@ Ultrasonic and video data streams are stored and processed separately and when s
 9. To initiate the automatic spline fitting process, click `Process`.
 
 
+<details><summary><img src=
+"https://github.com/user-attachments/assets/52c345f4-98d5-4718-a169-6a64b2975e20"
+></summary><sup>
+How long DeepLabCut takes will depend on what GPU and CPU your computer has. 
+If you have an ordinary office PC then automatically fitting splines might take as long as 20 times real time (i.e. 30 minutes of recorded data might take 10 hours to process).  
+For a fast modern computer it’s approximately 8 times real-time (i.e. 4 hours for 30 minutes of data).
+If your computer contains a NVIDIA GPU then it’s approximately 2x real-time (i.e. 1 hour for 30 minutes of data).
+</sup></details>
+
+
 
 
 ***
 ### How to fit splines to many recordings at once
-Batch Splining does the same process as you did to fit a spline for one recording, but repeats it automatically for as many recordings or annotations as you want across any number of Clients within a project. This means you only have to choose the splining settings once at the start, then it will fit all the specified splines according to those settings.
+Batch Splining lets you choose what spline(s) to add at the beginning, then it will fit splines to many recordings at once according to those settings.
 
-It is recommended to use the fully automatic DeepLabCut Batch processing to spline every frame for every recording in the session that has just been recorded.  There are different models for splining tongue contours or front facing lip camera. If you have an ordinary CPU processor then this might take as long as 20 times real time (i.e. 30 minutes of recorded might take 10 hours to process).  For a faster processor more like 8 x real-time ( i.e. 4 hours for 30 minutes of data) and if you have an NVIDIA GPU configured then more like 2 x real-time (i.e. 1 hour for 30 minutes of data). This process will estimate the contour at the timepoint when the ultrasonic/video frame is generated and the spline will be linearly interpolated for time points in between.
+1. Load one of the recordings that you want to fit a spline to. It doesn't matter which one.
+2. Open the Edit Splines dialog. To do this, ![Right-Click](https://github.com/user-attachments/assets/ee27277a-1278-414c-b71e-f964ca5fd0fb) right-click on the ultrasonic display in any task window or the video display.
+
+![image](https://github.com/user-attachments/assets/7afa5997-ee0e-4ffa-a61e-ecaee54dbfe8)
+
+![image](https://github.com/user-attachments/assets/ed6b31fe-da6a-4c41-9034-dc8362656f7a)
+
+3. Use the tabs at the top to go to the `Fit Spline` tab.
+4. Choose `DeepLabCut` as the `Autofit Method`.
+5. At the top of the dialog click the `Batch` tab and then click the `Choose Recordings` sub-tab.
+
+
+![image](https://github.com/user-attachments/assets/f2814a2c-b5ba-476f-aab8-88f8838a682e)
+
+6. Click the `Recordings` or `Annotations` button to choose whether you want to fit splines to entire recordings or only to annotated regions of recordings. 
+7. Click the `Change Filter` button and select which recordings or annotations you want to fit splines to.<br>When you save the filter, you will see a list of your selected recordings or annotations. Please check that it looks correct.
+8. Click on the `Process Batch` sub-tab.
+
+![image](https://github.com/user-attachments/assets/a85441cd-368a-412d-b11a-22a09f8510c7)
+
+<details><summary>
+6.  <i>[Optional]</i> Click on `Choose DeepLabCut Model / Settings` and select which DeepLabCut model you would like to use to add splines to your data. <br><i>(Click here for an image showing this)</i>
+</summary><sup>
+<br><img src=
+"https://github.com/user-attachments/assets/7a549ac2-5708-4f39-9655-a74c78d48489"
+>
+</sup></details>
+
+7. Use the list on the right to select which splines you want to be added to your data.
+8. Use the controls in the bottom-left to inform AAA which direction the tongue-tip is facing in the ultrasound image.
+9. To initiate the automatic spline fitting process, click `Process`.
+
+
+
+
 
 2. Select the **Fit Spline** tab.
 
