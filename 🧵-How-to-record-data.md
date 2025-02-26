@@ -51,8 +51,8 @@ You must have at least one prompt to be able to make a recording.
 9. **You must have a soundcard enabled** to enable recording. Every AAA recording must have an audio data stream as it provides the time base for all the other data streams. If you are recording from a laptop you will have a choice of the built-in soundcard and microphone and the external soundcard (e.g. Focusrite Scarlett Solo). Usually the external soundcard will be selected by Windows automatically but it is good practice to confirm that the recording and playback is set to the external soundcard if you are intending to record  with it. 
 
 <details><summary><img src=
-"https://github.com/user-attachments/assets/08349051-11f6-4cb3-90e1-3649ad4c6e81"
-></summary><sup>
+"https://github.com/user-attachments/assets/f03ea702-d0d8-4a1d-a1fa-8cd0baeba97a"
+width=800></summary><sup>
 If you are using the external soundcard to record you MUST use the external soundcard to playback otherwise ultrasonic data will not synchronise correctly. If the laptop is used to playback then the system will temporarily halt recording while it swaps soundcard to playback. This results in critical loss of initial ultrasonic pulses which results in mis-assignment of ultrasound images relative to the audio.
 </sup></details>
 
