@@ -161,7 +161,7 @@ The VXLR adapter converts the Focusrite Scarlett Solo’s 48V phantom power to l
 </sup></details>
 
 <details><summary><img src=
-"https://github.com/user-attachments/assets/7a2fec0a-d632-4af9-81c6-ecc27e7675e8" width="800"
+"https://github.com/user-attachments/assets/1f91d64a-08ae-40db-8805-173a2fbb7e34" width="800"
 ></summary><sup>
 If you don’t want to use the Focusrite, you can use your own soundcard and pre-amp instead.
 However, if you use your own hardware then we may not be able to help you if you have problems.
