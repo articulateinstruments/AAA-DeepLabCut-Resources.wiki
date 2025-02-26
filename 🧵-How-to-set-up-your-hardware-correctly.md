@@ -80,8 +80,13 @@ From now on, you only need to run AAA.
 ![image](https://github.com/user-attachments/assets/28f8750d-eecf-463b-8886-760074706dc3)
 > Gen. **3** Scarlett Solo _(above)_
 
-![image](https://github.com/user-attachments/assets/d2699add-e5ee-43a4-81eb-640ad23d81bc)
-
+<details><summary><img src=
+"https://github.com/user-attachments/assets/d2699add-e5ee-43a4-81eb-640ad23d81bc" width="800"
+></summary><sup>
+If Windows crashes with a Blue Screen of Death (BSOD) when you attach the Focusrite, this is likely caused by McAfee antivirus.
+</sup><br><br>
+Focusrite provide guidance on how to resolve this. Please read <a href="https://support.focusrite.com/hc/en-gb/articles/13681229053586-Blue-Screens-with-McAfee-Antivirus">this webpage</a>.
+</details>
 
 ***
 2. **Connect the "Frame Strobe" port on the Micro to the "Sync IN" plug on the PStretch**, using the BNC to SMA cable. [This is part ![image](https://github.com/user-attachments/assets/9dd0f7e6-3d37-43e8-a124-722cf9329eba) in the diagram.](#installing-the-Micro-ultrasound-system)
