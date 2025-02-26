@@ -81,7 +81,7 @@ From now on, you only need to run AAA.
 > Gen. **3** Scarlett Solo _(above)_
 
 <details><summary><img src=
-"https://github.com/user-attachments/assets/d2699add-e5ee-43a4-81eb-640ad23d81bc" width="800"
+"https://github.com/user-attachments/assets/11a83b6f-46bd-41cb-a288-9e568165069f" width="800"
 ></summary><sup>
 If Windows crashes with a Blue Screen of Death (BSOD) when you attach the Focusrite, this is likely caused by McAfee antivirus.
 </sup><br><br>
