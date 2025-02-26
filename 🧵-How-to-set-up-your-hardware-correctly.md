@@ -150,13 +150,12 @@ You must use an external soundcard such as the Focusrite Scarlett Solo.
 If you use your PC’s internal soundcard then AAA cannot synchronise any data recorded like that. It causes dropped audio samples while Windows switches from recording with the Scarlett to playing back with the onboard soundcard.
 </sup></details>
 
-
 <details><summary><img src=
-"https://github.com/user-attachments/assets/735044df-a4cb-4599-9d63-fa40ea117b9b" width="800"
+"https://github.com/user-attachments/assets/2160cd1e-f49e-48e0-870e-c44931d8b4f2" width="800"
 ></summary><sup>
 When AAA records data it automatically synchronises it with the recorded audio. It records a line-level microphone signal on one audio channel and an ultrasound synchronisation signal on the other channel. The sync signal (aka. “frame strobe” signal) comes from the rightmost gold connector on the rear of the Micro. 
 You need a Pulse Stretch (aka. "PStretch") or else your PC can't see the sync signal. 
-The PStretch output signal is line level audio, so you must amplify the microphone signal to line level. You must provide a microphone and pre-amp to do this. 
+The PStretch output signal is line level audio, so you must amplify the microphone signal to line level. You must provide a microphone and preamp to do this. 
 You also need an audio capture card (a soundcard). You must connect the amplified microphone signal and the stretched “frame strobe” signal to the stereo line-level inputs on it.
 The VXLR adapter converts the Focusrite Scarlett Solo’s 48V phantom power to lower level consumer phantom power. This powers the Rode SmartLav+ when the SC3 adapter cable is used.
 </sup></details>
