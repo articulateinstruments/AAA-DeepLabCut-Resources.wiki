@@ -76,4 +76,4 @@ In the Settings dialog, **Maximum Attempts** defines the maximum number of recor
 
 ***
 Wondering what to do next? You can read our friendly guide about how to synchronise your data, measure the movement of anatomy, do data analysis, export your data and present your findings.
-# Next: [Friendly guide to your first research project in AAA](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-Basics-of-Recording%2C-Analysis-and-Data-Export#welcome-to-articulate-assistant-advanced-aaa)
+# Next: [Easy guide to your first research project in AAA](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-Basics-of-Recording%2C-Analysis-and-Data-Export#welcome-to-articulate-assistant-advanced-aaa)
