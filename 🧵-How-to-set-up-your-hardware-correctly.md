@@ -144,7 +144,7 @@ This should be red
 ***
 
 <details><summary><img src=
-"https://github.com/user-attachments/assets/e9fc3b57-6700-4e80-bb44-d093f8b49ad5" width="800"
+"https://github.com/user-attachments/assets/3dea2c57-0479-4a44-8e3d-37a3d6e8fa1d" width="800"
 ></summary><sup>
 You must use an external soundcard such as the Focusrite Scarlett Solo. 
 If you use your PC’s internal soundcard then AAA cannot synchronise any data recorded like that. It causes dropped audio samples while Windows switches from recording with the Scarlett to playing back with the onboard soundcard.
