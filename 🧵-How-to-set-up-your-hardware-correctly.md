@@ -80,6 +80,9 @@ From now on, you only need to run AAA.
 ![image](https://github.com/user-attachments/assets/28f8750d-eecf-463b-8886-760074706dc3)
 > Gen. **3** Scarlett Solo _(above)_
 
+![image](https://github.com/user-attachments/assets/d2699add-e5ee-43a4-81eb-640ad23d81bc)
+
+
 ***
 2. **Connect the "Frame Strobe" port on the Micro to the "Sync IN" plug on the PStretch**, using the BNC to SMA cable. [This is part ![image](https://github.com/user-attachments/assets/9dd0f7e6-3d37-43e8-a124-722cf9329eba) in the diagram.](#installing-the-Micro-ultrasound-system)
 
@@ -87,8 +90,13 @@ From now on, you only need to run AAA.
 3. **Connect the PStretch "OUT Sync" port to the Focusrite Scarlett Solo's channel 2** using the ¼" Jack-Phono cable and the BNC-Phono adapter. 
 [This uses parts ![image](https://github.com/user-attachments/assets/63ff93b3-01fb-43b4-a58f-b3f3f22d8307) and ![image](https://github.com/user-attachments/assets/1fa85df9-6410-4baf-ab48-de10523556fc) in the diagram.](#installing-the-Micro-ultrasound-system)
 
-![image](https://github.com/user-attachments/assets/54831e26-38ad-40b2-a893-5872e92354d2)
-
+<details><summary><img src=
+"https://github.com/user-attachments/assets/54831e26-38ad-40b2-a893-5872e92354d2"
+></summary><sup>
+If Windows crashes with a Blue Screen of Death (BSOD) when you attach the Focusrite, this is likely caused by McAfee antivirus.
+</sup><br><br>
+Focusrite provide guidance on how to resolve this, which you can read by <a href="https://support.focusrite.com/hc/en-gb/articles/13681229053586-Blue-Screens-with-McAfee-Antivirus">clicking here</a>.
+</details>
 ***
 4. **Connect the PStretch to your PC** using the black cable that comes out of the PStretch.
 (This is only used to provide power.)
