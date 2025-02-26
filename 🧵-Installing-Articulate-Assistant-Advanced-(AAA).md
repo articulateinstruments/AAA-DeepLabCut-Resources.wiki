@@ -252,8 +252,7 @@
 
    If you still don't see an ultrasound image, please [email us](https://www.articulateinstruments.com/contact-us/) and we will help you.
 
-   <details><summary><img src="https://github.com/user-attachments/assets/72360fd7-b885-458c-9368-3b8acd4ae052"></summary><sup>If you don’t run Echo Wave II before running AAA then you won’t see any ultrasound image in AAA!</sup></details>
-
+   <details><summary><img src="https://github.com/user-attachments/assets/b99bf9ae-9ab8-430b-8218-8e3e1f975841" width=800></summary><sup>If you don’t run Echo Wave II before running AAA then you won’t see any ultrasound image in AAA!</sup></details>
 
 ***
 4. **Close Echo Wave II**.
