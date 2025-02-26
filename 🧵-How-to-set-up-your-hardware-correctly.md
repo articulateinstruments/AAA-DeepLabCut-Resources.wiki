@@ -35,7 +35,7 @@ _(If your computer has USB3 ports then skip to step 4, below)_
 
 3. If your computer has USB2 ports then **connect the power supply provided to the Micro ultrasound system and switch it on**. 
 
-<details><summary><img src="https://github.com/user-attachments/assets/8a8281ea-cd78-4039-a1c6-500ecd1aaaaa"></summary><sup>Your Micro is provided with a medical grade power supply. Do not use any other supply!</sup></details>
+<details><summary><img src="https://github.com/user-attachments/assets/79bcab22-c2a9-4173-9ec5-266703f2fd87" width=800></summary><sup>Your Micro is provided with a medical grade power supply. Do not use any other supply!</sup></details>
 
 
 ***
