@@ -64,6 +64,8 @@ To start a recording, select a prompt text by clicking on an empty box or the pr
 
 11. The settings dialogue defines the **Maximum Duration** of the recording which defaults to 6 seconds. i.e After 6 seconds the recording will automatically stop and save. If you need to record for longer you can change this timer.
 
+<details><summary><img src="https://github.com/user-attachments/assets/918f1e54-1d52-4bf1-a701-3485588ab7d7" width=800></summary><sup>You can set the maximum duration of individual prompts by adding a special suffix to the prompt. Just add a space and then the time in seconds in square brackets after the prompt. For example, the prompt "Hello world." could be set to a 3 second limit by changing it to "Hello world. [3]". This takes priority over the maximum duration set in the AAA options.</sup></details>
+
 ![image](https://github.com/user-attachments/assets/077a11d5-2f82-486d-8b59-6021eed7e22b)
 
 ![image](https://github.com/user-attachments/assets/d9425c25-c99a-49a3-ad6c-6cadb14c300e)
