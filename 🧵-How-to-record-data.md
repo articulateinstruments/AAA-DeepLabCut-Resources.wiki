@@ -30,7 +30,7 @@ To create a new project select the “File” menu and select Create/Copy projec
 6. However, if you prefer not to add unwanted prompts to your new project and prefer to create your own Prompt List, click No. Then click Yes when asked if you want to open the Prompt List editor.  
 
 <details><summary><img src=
-"https://github.com/user-attachments/assets/0d79dcd4-f1db-4ce4-95f0-daf972a96fac"
+"https://github.com/user-attachments/assets/0b793504-9fae-4ded-9e3b-7bf354368745" width=800
 ></summary><sup>
 You must have at least one prompt to be able to make a recording.
 </sup></details>
