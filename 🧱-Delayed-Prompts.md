@@ -1,8 +1,12 @@
+> (This is about Delayed Prompts which are a special type of Prompt. For information on Prompts in general, please [have a look at the other pages about Prompts](https://github.com/search?q=org%3Aarticulateinstruments+Prompt&type=wikis).)
+
+-----
+
 If you want the prompt to be hidden from your participant until part-way through the recording, the Delayed Prompt feature will let you do that.
 
 You can also use this feature to hide a prompt part-way through a recording, or to make the prompt change from one prompt to another.
 
-There are 2 ways to control Delayed Prompts:
+**There are 2 ways to control Delayed Prompts**:
 1. [Make all Prompts behave as Delayed Prompts using the Options menu](#Make-all-Prompts-behave-as-Delayed-Prompts-using-the-Options-menu)
 1. [Make individual prompts behave as Delayed Prompts by adding a special suffix to them in the Prompt List Editor](#Make-individual-prompts-behave-as-Delayed-Prompts-by-adding-a-special-suffix-to-them-in-the-Prompt-List-Editor)
 
