@@ -49,10 +49,10 @@ In the Prompt List Editor, you can modify your prompts with a special suffix to 
 
 Here is an example set of prompts that you can copy-and-paste into the Prompt List Editor to demonstrate:
 ```
-This prompt has a unique duration [2]
 This prompt appears second[[This prompt appears first=2000]]
 This prompt appears after a while[[=2000]]
 [[This prompt disappears after a while=2000]]
+This prompt has a unique duration [2]
 This prompt appears second and has a unique duration[[This prompt appears first=1000]] [3]
 This prompt appears after a while and has a unique duration[[=1000]] [3]
 [[This prompt disappears after a while and has a unique duration=1000]] [3]
