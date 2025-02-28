@@ -41,5 +41,18 @@ In the Prompt List Editor, you can modify your prompts with a special suffix to 
     * For example, `Say Ah [[Hello=1000]]` would show `Hello` for 1000 milliseconds, then switch to showing `Say Ah`.
     * If you omit the text left of the equals (`=`), for example `Say Ah [[=1000]]` then it will show nothing until 1000 milliseconds have passed, then it will show `Say Ah`.
     * If you omit the main prompt, but have text to the left of the equals, eg. `[[Hello=1000]]` then it will show `Hello` for 1000 milliseconds then `Hello` disappears until the end of the recording.
+* You can use both a double set of square brackets (`[[`,`]]`) and a single set of square brackets (`[`,`]`) in the same prompt, but they must be in that order, so the double set comes first and the single set comes after.
 
 ![image](https://github.com/user-attachments/assets/8d60cfc3-ab29-4baf-b450-87656567c618)
+
+Here is an example set of prompts that you can copy-and-paste into the Prompt List Editor to demonstrate:
+```
+This prompt has a unique duration [2]
+This prompt appears second[[This prompt appears first=2000]]
+This prompt appears after a while[[=2000]]
+[[This prompt disappears after a while=2000]]
+This prompt appears second and has a unique duration[[This prompt appears first=1000]] [3]
+This prompt appears after a while and has a unique duration[[=1000]] [3]
+[[This prompt disappears after a while and has a unique duration=1000]] [3]
+```
+
