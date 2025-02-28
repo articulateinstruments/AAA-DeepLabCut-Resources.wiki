@@ -29,3 +29,17 @@ The settings you choose here will be used every time you make a recording for an
 -----
 ## Make individual prompts behave as Delayed Prompts by adding a special suffix to them in the Prompt List Editor
 
+Right-click on the Prompts and select `Edit Prompt List...`
+
+![image](https://github.com/user-attachments/assets/38a54dad-4ccd-4f1c-811c-30b446bee84c)
+
+In the Prompt List Editor, you can modify your prompts with a special suffix to make them behave as Delayed Prompts.
+* A single set of square brackets (`[`,`]`) at the end of your prompt with a number inside them, eg. `Say Ah [4]` will make the recording automatically stop after that many seconds.
+* A double set of square brackets (`[[`,`]]`) containing an equals sign (`=`) at the end of your prompt will make it into a delayed prompt:
+    * Any text to the left of the equals (`=`) will be displayed while waiting for your prompt to appear.
+    * You **must** put a number to the right of the equals (`=`) which is the number of milliseconds to wait before showing the main prompt.
+    * For example, `Say Ah [[Hello=1000]]` would show `Hello` for 1000 milliseconds, then switch to showing `Say Ah`.
+    * If you omit the text left of the equals (`=`), for example `Say Ah [[=1000]]` then it will show nothing until 1000 milliseconds have passed, then it will show `Say Ah`.
+    * If you omit the main prompt, but have text to the left of the equals, eg. `[[Hello=1000]]` then it will show `Hello` for 1000 milliseconds then `Hello` disappears until the end of the recording.
+
+![image](https://github.com/user-attachments/assets/8d60cfc3-ab29-4baf-b450-87656567c618)
