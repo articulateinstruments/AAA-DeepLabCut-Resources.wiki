@@ -29,6 +29,8 @@ The settings you choose here will be used every time you make a recording for an
 -----
 ## Make individual prompts behave as Delayed Prompts by adding a special suffix to them in the Prompt List Editor
 
+This will let you customise individual prompts to become Delayed Prompts with settings of your choosing. All other prompts in your Prompt List will behave according to the [settings you chose in the `Options` → `Settings` menu](#Make-all-Prompts-behave-as-Delayed-Prompts-using-the-Options-menu).
+
 Right-click on the Prompts and select `Edit Prompt List...`
 
 ![image](https://github.com/user-attachments/assets/38a54dad-4ccd-4f1c-811c-30b446bee84c)
