@@ -1,3 +1,7 @@
+---
+## → [Click here to watch a video tutorial of how to setup your hardware](https://www.youtube.com/playlist?list=PL21KpTr1iBhUFKzC-fg8gx6AX5GI8lOTI) ←
+---
+
 # Diagrams of correct setup
 ## <details open><summary>Setup for Ultrasound only</summary><img src="https://github.com/user-attachments/assets/1cb642c8-112c-471f-9863-03100fd44ad0" width="400"></details>
 ## <details open><summary>Setup for Ultrasound + Audio + PStretch</summary><img src="https://github.com/user-attachments/assets/35444c02-f9c1-4927-b325-cda1deed652a"></details>
