@@ -34,4 +34,4 @@ Please **try each of the following suggestions one at a time**, and check after 
 * Ensure that in AAA the audio recording device is set to the Focusrite. You can do this by using the menu at the top of AAA and clicking `Options` -> `Audio...` then use the drop-down menu to select the correct audio device.
 <br>![image](https://github.com/user-attachments/assets/c028768e-6ecf-4b2a-9d90-6208fe27eb9d)
 
-If your Focusrite is still not working. Please [contact us](https://www.articulateinstruments.com/contact-us/) and we will try to help you!
+### If your Focusrite is still not working. Please [contact us](https://www.articulateinstruments.com/contact-us/) and we will try to help you!
