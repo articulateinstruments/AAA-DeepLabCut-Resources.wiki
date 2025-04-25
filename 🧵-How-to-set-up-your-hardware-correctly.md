@@ -3,9 +3,9 @@
 ---
 
 # Diagrams of correct setup
-## <details open><summary>Setup for Ultrasound only</summary><img src="https://github.com/user-attachments/assets/1cb642c8-112c-471f-9863-03100fd44ad0" width="400"></details>
-## <details open><summary>Setup for Ultrasound + Audio + PStretch</summary><img src="https://github.com/user-attachments/assets/35444c02-f9c1-4927-b325-cda1deed652a"></details>
-## <details open><summary>Setup for Ultrasound + Audio + PStretch + Video + SyncBrightUp</summary><img src="https://github.com/user-attachments/assets/b6b1127a-3357-4f18-89f9-ab68b1afeea8"></details>
+## <details open><summary>Setup for Ultrasound only</summary><a href="https://www.youtube.com/watch?v=5McRUJ5MiS8&list=PL21KpTr1iBhUFKzC-fg8gx6AX5GI8lOTI" target="_blank"><img src="https://github.com/user-attachments/assets/1cb642c8-112c-471f-9863-03100fd44ad0" width="400"></a></details>
+## <details open><summary>Setup for Ultrasound + Audio + PStretch</summary><a href="https://www.youtube.com/watch?v=JMs1AGwVNlQ&list=PL21KpTr1iBhUFKzC-fg8gx6AX5GI8lOTI" target="_blank"><img src="https://github.com/user-attachments/assets/35444c02-f9c1-4927-b325-cda1deed652a"></a></details>
+## <details open><summary>Setup for Ultrasound + Audio + PStretch + Video + SyncBrightUp</summary><a href="https://www.youtube.com/watch?v=brM0btF2ITo&list=PL21KpTr1iBhUFKzC-fg8gx6AX5GI8lOTI" target="_blank"><img src="https://github.com/user-attachments/assets/b6b1127a-3357-4f18-89f9-ab68b1afeea8"></a></details>
 
 
 ***
