@@ -258,7 +258,10 @@
 4. **Close Echo Wave II**.
 
 ***
-5. **Run AAA**:
+5. **Restart your computer**. This is an important step to finish installation of the drivers.
+
+***
+6. **Run AAA**:
 
    **a**. Double-click the shortcut on your _Windows_ desktop.
 
@@ -269,7 +272,7 @@
    **b**. Open the _Windows_ Start Menu and search for "**AAA**", then click on it, or look in the “ArticAsst” folder in the Start Menu.
 
 ***
-6. _(Optional)_ **Insert your Dongle License USB Key into the computer** _(**after** you have installed AAA, not before)._ You must do this to allow you to record and edit your own data. If you do not have a License Key, you can only play with the demo data provided in AAA. 
+7. _(Optional)_ **Insert your Dongle License USB Key into the computer** _(**after** you have installed AAA, not before)._ You must do this to allow you to record and edit your own data. If you do not have a License Key, you can only play with the demo data provided in AAA. 
 
    **You can buy a License Key by emailing us** at [purchasing@articulateinstruments.com](mailto:purchasing@articulateinstruments.com).
 
