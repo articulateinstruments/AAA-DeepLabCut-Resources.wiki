@@ -261,6 +261,8 @@
 5. **Restart your computer**. This is an important step to finish installation of the drivers.
 
 ***
+After your computer has restarted:
+
 6. **Run AAA**:
 
    **a**. Double-click the shortcut on your _Windows_ desktop.
