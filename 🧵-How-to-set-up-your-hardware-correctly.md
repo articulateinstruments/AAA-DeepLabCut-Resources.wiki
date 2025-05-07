@@ -90,7 +90,7 @@ From now on, you only need to run AAA.
 <details><summary><img src=
 "https://github.com/user-attachments/assets/f1d1333f-2fdf-4d55-bd4f-9fbbb1971052" width="800"
 ></summary><sup>
-If Windows crashes with a Blue Screen of Death (BSOD) when you attach the Focusrite, this is likely caused by McAfee antivirus.
+If Windows crashes with a <a href="https://en.wikipedia.org/wiki/Blue_screen_of_death">Blue Screen of Death (BSOD)</a> when you attach the Focusrite, this is likely caused by McAfee antivirus.
 </sup><br><br>
 Focusrite provide guidance on how to resolve this. Please read <a href="https://support.focusrite.com/hc/en-gb/articles/13681229053586-Blue-Screens-with-McAfee-Antivirus">this webpage</a>.
 </details>
