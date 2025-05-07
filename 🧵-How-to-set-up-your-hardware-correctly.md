@@ -134,11 +134,11 @@ This should be red
 > Gen. **2** Scarlett Solo _(above)_
 
 <br>
-<img src="https://github.com/user-attachments/assets/7646f48d-1acc-4626-b20f-d9357b6e6d5a" alt="Focusrite Gen 4 (no jacks)" height="100"/>
-<br><img src="https://github.com/user-attachments/assets/08adfdd1-7fd7-4e01-93e8-0c6035872b61" alt="Plus" height="100"/>
-<img src="https://github.com/user-attachments/assets/57183af7-35af-4214-b0e7-d0adc000b241" alt="Phono to 6.25mm adaptors" height="100"/>
-<br><img src="https://github.com/user-attachments/assets/dd9617b7-7b55-4c6a-80ee-614e2b0a3ead" alt="Creates" height="100"/>
-<img src="https://github.com/user-attachments/assets/5fc6549d-ba33-489c-a58a-0977152ceb0f" alt="Focusrite Gen 4 (with jacks)" height="100"/>
+<img src="https://github.com/user-attachments/assets/7646f48d-1acc-4626-b20f-d9357b6e6d5a" alt="Focusrite Gen 4 (no jacks)" height="150"/>
+<br><img src="https://github.com/user-attachments/assets/08adfdd1-7fd7-4e01-93e8-0c6035872b61" alt="Plus" height="150"/>
+<img src="https://github.com/user-attachments/assets/57183af7-35af-4214-b0e7-d0adc000b241" alt="Phono to 6.25mm adaptors" height="150"/>
+<br><img src="https://github.com/user-attachments/assets/dd9617b7-7b55-4c6a-80ee-614e2b0a3ead" alt="Creates" height="150"/>
+<img src="https://github.com/user-attachments/assets/5fc6549d-ba33-489c-a58a-0977152ceb0f" alt="Focusrite Gen 4 (with jacks)" height="150"/>
 
 > Gen. **4** Scarlett Solo with adaptors _(above)_
 
