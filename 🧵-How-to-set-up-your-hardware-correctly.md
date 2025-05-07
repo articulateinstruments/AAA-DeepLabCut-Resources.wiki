@@ -1,6 +1,9 @@
----
-## → [Click here to watch a video tutorial of how to setup your hardware](https://www.youtube.com/playlist?list=PL21KpTr1iBhUFKzC-fg8gx6AX5GI8lOTI) ←
----
+
+# → [Click here to watch a video tutorial of how to setup your hardware](https://www.youtube.com/playlist?list=PL21KpTr1iBhUFKzC-fg8gx6AX5GI8lOTI) ←
+<a href="https://www.youtube.com/watch?v=5McRUJ5MiS8&list=PL21KpTr1iBhUFKzC-fg8gx6AX5GI8lOTI" target="_blank"><img src="https://github.com/user-attachments/assets/513978f7-f1cb-497c-9522-a46392d526f0" width="250"></a>
+<a href="https://www.youtube.com/watch?v=JMs1AGwVNlQ&list=PL21KpTr1iBhUFKzC-fg8gx6AX5GI8lOTI" target="_blank"><img src="https://github.com/user-attachments/assets/d9a54e47-f132-4a19-9550-cf2a4a3661b7" width="250"></a>
+<a href="https://www.youtube.com/watch?v=brM0btF2ITo&list=PL21KpTr1iBhUFKzC-fg8gx6AX5GI8lOTI" target="_blank"><img src="https://github.com/user-attachments/assets/92535d4c-03d0-4720-9353-e941ccc72da7" width="250"></a>
+
 
 # Diagrams of correct setup
 ## <details open><summary>Setup for Ultrasound only</summary><a href="https://www.youtube.com/watch?v=5McRUJ5MiS8&list=PL21KpTr1iBhUFKzC-fg8gx6AX5GI8lOTI" target="_blank"><img src="https://github.com/user-attachments/assets/1cb642c8-112c-471f-9863-03100fd44ad0" width="400"></a></details>
