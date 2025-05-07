@@ -126,7 +126,18 @@ This should be red
 
    You may need to buy speakers if you do not have any. 
 
-![image](https://github.com/user-attachments/assets/11265b20-7876-4cc0-8a8a-3587cec11fa6)
+<img src="https://github.com/user-attachments/assets/11265b20-7876-4cc0-8a8a-3587cec11fa6" alt="Focusrite Gen 2" height="150"/>
+
+> Gen. **2** Scarlett Solo _(above)_
+
+<br>
+<img src="https://github.com/user-attachments/assets/7646f48d-1acc-4626-b20f-d9357b6e6d5a" alt="Focusrite Gen 4 (no jacks)" height="100"/>
+<img src="https://github.com/user-attachments/assets/08adfdd1-7fd7-4e01-93e8-0c6035872b61" alt="Plus" height="100"/>
+<img src="https://github.com/user-attachments/assets/57183af7-35af-4214-b0e7-d0adc000b241" alt="Phono to 6.25mm adaptors" height="100"/>
+<img src="https://github.com/user-attachments/assets/9c39b15d-a61a-43c3-add8-3eebe87a8035" alt="Creates" height="100"/>
+<img src="https://github.com/user-attachments/assets/5fc6549d-ba33-489c-a58a-0977152ceb0f" alt="Focusrite Gen 4 (with jacks)" height="100"/>
+
+> Gen. **4** Scarlett Solo _(above)_
 
    > _(Unfortunately we can't sell speakers to customers outside the UK because of laws about batteries in airplanes.)_
 
