@@ -164,11 +164,11 @@ This should be red
 
 
 ***
-9. **On the Focusrite, turn the large monitor dial up to the maximum**. 
+9. **On the Focusrite, turn the large monitor dial to approximately 2 o'clock**. 
 <br>On the Focusrite generation 2 and 3, this is called "MONITOR". 
 <br>On the Focusrite generation 4 this is called "Output".
 
-<img src="https://github.com/user-attachments/assets/c67a7c5d-d1d9-4eba-951f-9f01918a662c" alt="Focusrite Gen 4 front with arrow pointing to the monitor dial" height="200"/>
+<img src="https://github.com/user-attachments/assets/999f6eb0-5de1-431a-bba5-f79bd4b99769" alt="Focusrite Gen 4 front with arrow pointing to the monitor dial" height="200"/>
 
 
 ***
