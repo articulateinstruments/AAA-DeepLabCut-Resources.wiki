@@ -53,7 +53,7 @@ For a fast modern computer it’s approximately 8 times real-time (i.e. 4 hours 
 If your computer contains a NVIDIA GPU then it’s approximately 2x real-time (i.e. 1 hour for 30 minutes of data).
 </sup></details>
 
-
+Please note that DeepLabCut Live, which is what AAA uses, is not compatible with Nvidia cards of the 5000 series or newer (for example the RTX 5060). If you have a GPU like this, you can still use DeepLabCut in AAA, it will just be slower because it will use your CPU instead.
 
 
 ***
