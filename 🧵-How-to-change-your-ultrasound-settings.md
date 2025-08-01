@@ -74,6 +74,8 @@ These controls affect the behavior of your ultrasound probe.
 > 
 > Decreasing Power reduces the brightness of ultrasound reflections.
 > 
+> <details><summary><img src="https://github.com/user-attachments/assets/02b6be42-56a3-49db-86cd-9afc2b7d8666"></summary><sup>Using ultrasound gel makes the image look much brighter and clearer! Check that you’re using enough gel across the whole probe surface for a clear image.</sup></details>
+> 
 > **You should set the Power as low as possible while still being able to get a viable ultrasound image for your research. If the image looks too dark you can use [Gain](#Gain) and [Dynamic Range](#Dynamic-Range) to make it brighter without increasing the Power.**
 
 ***
