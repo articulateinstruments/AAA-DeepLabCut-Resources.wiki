@@ -12,5 +12,10 @@ Getting everything set up is easy!
 <img src="https://github.com/user-attachments/assets/0cca8e3b-018d-4ab4-8bca-2b9a64305d5b" height="150">
 [<img src="https://github.com/user-attachments/assets/3c678f68-d7d7-4fdd-8c09-8dd153f84a3c" height="150">](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-Basics-of-Recording%2C-Analysis-and-Data-Export#welcome-to-articulate-assistant-advanced-aaa)
 
+## Additional guides
+
+[🧵 What to do if your Focusrite (soundcard) doesn't work](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-What-to-do-if-your-Focusrite-(soundcard)-doesn't-work)
+
+[[ Micro Ultrasound Installation Guide PDF]](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%5B-Micro-Ultrasound-Installation-Guide-PDF-from-2024-%5D)
 
 <sub>Royalty-free icons used on this page were made by <a href="https://www.flaticon.com/authors/leremy" title="Leremy">Leremy</a>.</sub>
