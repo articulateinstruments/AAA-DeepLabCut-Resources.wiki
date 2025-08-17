@@ -16,6 +16,6 @@ Getting everything set up is easy!
 
 [🧵 What to do if your Focusrite (soundcard) doesn't work](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-What-to-do-if-your-Focusrite-(soundcard)-doesn't-work)
 
-[[ Micro Ultrasound Installation Guide PDF ]](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%5B-Micro-Ultrasound-Installation-Guide-PDF-%5D)
+[[ Micro Ultrasound Installation Guide PDF ]](https://www.dropbox.com/scl/fi/qik5yiq2aujhjwc2od1jz/Installation-manual-for-Micro-Ultrasound-system-Rev10.pdf?rlkey=sanlt4axxokqqt4ss397cayiy&st=qzp2i0p7&dl=1)
 
 <sub>Royalty-free icons used on this page were made by <a href="https://www.flaticon.com/authors/leremy" title="Leremy">Leremy</a>.</sub>
