@@ -1,3 +1,5 @@
+## The default ultrasound settings are recommended and suitable for recording without requiring any change. Making changes to the settings as outlined below should be done with great care.
+
 ***
 1. **Run AAA** if it is not already running. 
 
