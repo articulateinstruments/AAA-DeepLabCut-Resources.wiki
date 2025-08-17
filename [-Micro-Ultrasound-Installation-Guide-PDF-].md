@@ -1,6 +1,4 @@
-# This is documentation from 2024. 
-### We are working to provide as much help as possible here on this Wiki, but it's not finished yet. 
-### This PDF documentation is here to help you with anything you can't find on this Wiki.
+### This PDF documentation is a printable version of information provided in this wiki.
 ## Click on the image below to read the documentation.
 
 | [![image](https://github.com/user-attachments/assets/a8992c8c-6a68-4f64-8216-a88d91436aa3)](Manuals/Installation_Micro_Ultrasound_system.pdf) |
