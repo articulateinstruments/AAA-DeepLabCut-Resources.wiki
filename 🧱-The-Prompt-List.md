@@ -37,12 +37,11 @@ Promptlists are stored within the database but they can be exported or imported 
 In the csv file
 * Column 1 contains the prompt text
 * Column 2 contains the name of any image bitmap
-* Column 3 contains the name of any audio wav 
-* _(Currently video .avi files are not saved – but will be in column 4 in future versions.)_
+* Column 3 contains the name of any audio wav or video avi
 
 ![image](https://github.com/user-attachments/assets/d7b6d638-67c4-4875-a450-d03c85d593e9)
 
-Csv files will be shown in the bottom panels of the promptlist editor if they are present in the **Prompts folder** under the application folder.
+Csv files will be shown in the bottom panels of the promptlist editor if they are present in the **Prompts folder** under the application folder. Any images, wav files or AVI files specified in a csv file must also be located in the Prompts folder.
 
 ![image](https://github.com/user-attachments/assets/138c953a-1fcc-4732-b101-114dbb41c7dd)
 
