@@ -27,6 +27,8 @@ Understanding the AAA user interface
 When you first start AAA, it will probably look something like this:
 
 [![Image showing a common layout of AAA](Pages/Basics-of-Recording-and-Analysis/task_window_record_ultrasonic.gif)](Pages/Basics-of-Recording-and-Analysis/task_window_record_ultrasonic.gif)
+<img width="950" height="684" alt="image" src="https://github.com/user-attachments/assets/bd6e3c33-40eb-49e8-be3c-fd4ba83c34db" />
+
 
 AAA uses a [[simple drag-and-drop system|🧱 Task Windows]] to clip together useful tools and displays into one big window we can work with easily. In the above image there are 5 tools present:
  - **Prompt List** _(Used to create and curate prompts and load recordings)_
