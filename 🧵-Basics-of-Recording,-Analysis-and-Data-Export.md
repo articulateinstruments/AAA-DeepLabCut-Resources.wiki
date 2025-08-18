@@ -26,7 +26,6 @@ Understanding the AAA user interface
 ------------------------------------
 When you first start AAA, it will probably look something like this:
 
-[![Image showing a common layout of AAA](Pages/Basics-of-Recording-and-Analysis/task_window_record_ultrasonic.gif)](Pages/Basics-of-Recording-and-Analysis/task_window_record_ultrasonic.gif)
 <img width="950" height="684" alt="image" src="https://github.com/user-attachments/assets/bd6e3c33-40eb-49e8-be3c-fd4ba83c34db" />
 
 
