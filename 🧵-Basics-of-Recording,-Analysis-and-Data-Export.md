@@ -184,7 +184,8 @@ To convert, right-click on the ultrasound or video image which has the spline yo
 In AAA you can automatically fit splines using powerful tools.
 <br>AAA natively supports DeepLabCut, a free open-source state-of-the-art machine learning tool, which can fit 2D splines to your data.
 
-### 🡒 [Click here for a simple tutorial on how to fit splines to your data using DeepLabCut](🧵-How-to-automatically-fit-Splines-to-your-recordings) 🡐
+### [🧵 How to automatically fit Splines using DeepLabCut](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources/wiki/%F0%9F%A7%B5-How-to-automatically-fit-Splines-using-DeepLabCut)
+
 
 You can also fit 2D splines using any other external tool of your choice and easily [[import them into your AAA project|Import Data]].
 
