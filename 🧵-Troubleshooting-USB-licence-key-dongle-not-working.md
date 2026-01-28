@@ -27,3 +27,5 @@ If it installed correctly you should see a message that says the Dinkey Dongle d
 > <img width="344" height="125" alt="The message appears when installation is complete." src="https://github.com/user-attachments/assets/edd1f1ea-1ee9-4152-b087-66c82486e246" />
 
 Now restart your computer.
+
+## If you have done both of the above steps and it still does not work, [contact us](https://articulateinstruments.com/contact-us/).
