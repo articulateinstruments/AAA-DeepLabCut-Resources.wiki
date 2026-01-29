@@ -29,3 +29,4 @@ If it installed correctly you should see a message that says the Dinkey Dongle d
 Now restart your computer.
 
 ## If you have done both of the above steps and it still does not work, [contact us](https://articulateinstruments.com/contact-us/).
+To help us understand what might be wrong with your USB licence key, please [click here to download a program that gives information about a USB licence key](https://www.dropbox.com/scl/fi/zg597ltxl65t53g7poarw/ddlook.exe?rlkey=19o2f654ae9gdozvr9uus5agt&st=0cpp09nl&dl=1) and run it. Please send us a picture of whatever information it shows on your screen.
