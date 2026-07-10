@@ -25,7 +25,7 @@ Please follow these steps:
 * Click **OK**.
 * Close the window and restart your computer.
 
-<br><sup>(Many thanks to linguist and SLP <i>J. Matthews</i> for this clever solution!)</sup>
+<br><sup>(Many thanks to <i>Jeannene Lang Matthews</i> for this clever solution!)</sup>
 
 ## How to revert your computer back to what it was like before you used this solution
 If you want your computer to use your GPU again, please follow these steps:
