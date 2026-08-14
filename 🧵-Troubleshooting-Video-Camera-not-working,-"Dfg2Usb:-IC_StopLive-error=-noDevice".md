@@ -2,6 +2,8 @@
 "https://github.com/user-attachments/assets/397e0858-60b9-4b88-8430-42433f168fc4"
 ></summary><sup>
 Dfg2Usb: IC_StopLive error= noDevice
+<br>Dfg 2 Usb IC Stop Live error = no Device
+<br>Dfg2 2Usb IC_Stop StopLive 
 </sup></details>
 
 ### This error can be caused by video conferencing software
