@@ -5,9 +5,9 @@ Dfg2Usb: IC_StopLive error= noDevice
 </sup></details>
 
 ### This error can be caused by video conferencing software
-If you get this error in AAA when you try to use the camera or select a [Task Window](https://github.com/search?q=org%3Aarticulateinstruments+task+OR+window&type=wikis) containing video, this can happen if you are using video conferencing or video recording software at the same time. For example, Zoom, Microsoft Teams and other video conferencing software causes this error to occur.
+If you get this error in AAA when you try to use the camera or select a [Task Window](https://github.com/search?q=org%3Aarticulateinstruments+task+OR+window&type=wikis) containing video, this can happen if you are using video conferencing or video recording software at the same time. For example, Zoom, Webex, Microsoft Teams, Discord and other video conferencing software causes this error to occur.
 
-Please close AAA then close all video conferencing and video recording software running on your computer. Then, open AAA and try again.
+Please close AAA then close all video conferencing and video recording software running on your computer. That means you need to leave any video call that you are in and shut the program down completely. Then, open AAA and try again.
 
 ### Other possible solutions
 If the above does not fix it, please try the following steps:
